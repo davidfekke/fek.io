@@ -1,5 +1,25 @@
 # Astro Starter Kit: Minimal
 
+## Cookie consent
+
+Google Analytics loads only in production with `GA_ID` set and a valid, explicit
+acceptance. `src/scripts/consent.ts` stores either choice for 180 days; increment
+`CONSENT_VERSION` when the purposes or vendors change to request consent again.
+Keep `src/pages/cookies.astro` in sync with any tracking changes. Fonts are local.
+External blog frames are held in inert templates until a per-embed consent click;
+X widget scripts are removed while their text and links remain readable.
+
+Run `npm run test:consent` and `npm run build` after changing this behavior. For
+manual checks, use a production preview with a test `GA_ID`: before accepting,
+and after rejecting, there must be no Google Analytics/tag requests. Check reload,
+footer settings, withdrawal, expired consent, blocked storage and blog embeds.
+Rebuild with the intended production environment before deployment.
+
+The banner handles browser consent, not the entire legal/privacy configuration.
+Review the Google Analytics property's retention, sharing and linked products,
+provider agreements/transfers, and the site's wider privacy notice and terms for
+the jurisdictions that apply. No Analytics account settings are changed by this code.
+
 ```sh
 npm create astro@latest -- --template minimal
 ```

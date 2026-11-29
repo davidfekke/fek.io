@@ -2,6 +2,7 @@
 const now = new Date();
 import { Icon } from 'astro-icon/components';
 import { url } from '../utils/url';
+import CookieConsent from './CookieConsent.astro';
 // @iconify-json/fa6-solid
 ---
 <footer class="bg-[#868e96] flex-grow">
@@ -85,6 +86,12 @@ import { url } from '../utils/url';
                   <a href={url('/terms')}>Terms and Conditions</a>
                 </li>
                 <li class="py-1">
+                  <a href={url('/cookies')}>Cookies and privacy</a>
+                </li>
+                <li class="py-1">
+                  <button type="button" data-cookie-settings hidden style="cursor: pointer;">Cookie settings</button>
+                </li>
+                <li class="py-1">
                     <a href={url('/rss.xml')}>RSS Feed</a>
                 </li>
             </ul>
@@ -96,3 +103,4 @@ import { url } from '../utils/url';
     </div>
   </div>
 </footer>
+<CookieConsent />

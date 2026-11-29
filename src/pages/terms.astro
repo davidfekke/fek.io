@@ -1,5 +1,6 @@
 ---
 import MyLayout from '../layouts/MyLayout.astro';
+import { url } from '../utils/url';
 const title = "Terms and Conditions"
 ---
 <MyLayout coverImage="/newcockpit-3x.jpg" title="Terms and Conditions">
@@ -28,7 +29,7 @@ const title = "Terms and Conditions"
       <br />
       <br /><strong>Privacy Policy</strong>
       <br />
-      <br />We do not do pop-ups and do not give a rat's ass about your personal information. And we are not going to protect it. If you are a jerk online and slander someone and they want your IP address they can have it. We're are not here to protect you from lawsuits. This may change, as noted above.
+      <br />See our <a href={url('/cookies')} style="text-decoration: underline;">Cookies and privacy notice</a> for information about Analytics, embedded content, browser storage and your choices. Using this website does not constitute consent to optional cookies. You can accept or reject Analytics separately and change your choice using Cookie settings in the footer.
       <br />
       <br /><strong>Confidentiality and Transmissions over the Internet</strong>
       <br />

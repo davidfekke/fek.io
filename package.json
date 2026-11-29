@@ -7,6 +7,7 @@
     "start": "astro dev",
     "build": "astro check && astro build && node scripts/rewrite-base.mjs",
     "preview": "astro preview",
+    "test:consent": "node --test tests/consent.test.mjs",
     "astro": "astro"
   },
   "dependencies": {
@@ -21,6 +22,7 @@
     "astro": "^7.1.1",
     "astro-icon": "^1.1.5",
     "markdown-it": "^14.1.0",
+    "parse5": "7.3.0",
     "remove-markdown": "^0.5.5",
     "sanitize": "^2.1.2",
     "sanitize-html": "^2.13.1",

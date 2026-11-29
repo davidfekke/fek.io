@@ -8,6 +8,9 @@ import { Icon } from 'astro-icon/components';
 import { url } from '../utils/url';
 import '../styles/global.css';
 import '../styles/blog-post.css';
+import { protectEmbeds } from '../utils/protect-embeds.mjs';
+
+const protectedContent = protectEmbeds(await Astro.slots.render('default'), url('/cookies'));
 
 type Props = CollectionEntry<'blog'>['data'];
 
@@ -89,7 +92,7 @@ const updatedDateAsString = updatedDate ? updatedDate.toDateString() : null;
 					<div class="markdown-content flex flex-col justify-center">
 						
 						<!-- <div class="prose"> -->
-							<slot />
+							<Fragment set:html={protectedContent} />
 						<!-- </div> -->
 					</div>
 				</main>
@@ -99,3 +102,28 @@ const updatedDateAsString = updatedDate ? updatedDate.toDateString() : null;
 		<Footer />
 	</body>
 </html>
+
+<script>
+  document.querySelectorAll<HTMLElement>('.external-embed').forEach(embed => {
+    const load = embed.querySelector<HTMLButtonElement>('[data-load-embed]')!;
+    const stop = embed.querySelector<HTMLButtonElement>('[data-stop-embed]')!;
+    const notice = embed.querySelector<HTMLElement>('.external-embed__notice')!;
+    const player = embed.querySelector<HTMLElement>('.external-embed__player')!;
+    const template = embed.querySelector<HTMLTemplateElement>('template')!;
+    load.hidden = false;
+    load.addEventListener('click', () => {
+      player.replaceChildren(template.content.cloneNode(true));
+      notice.hidden = true;
+      player.hidden = false;
+      stop.hidden = false;
+      stop.focus();
+    });
+    stop.addEventListener('click', () => {
+      player.replaceChildren();
+      player.hidden = true;
+      stop.hidden = true;
+      notice.hidden = false;
+      load.focus();
+    });
+  });
+</script>

@@ -1,0 +1,104 @@
+---
+import MyLayout from '../layouts/MyLayout.astro';
+import { url } from '../utils/url';
+---
+
+<MyLayout title="Cookies and privacy">
+  <article class="cookie-details">
+    <p>Last updated: November 29, 2026</p>
+    <p>
+      David Fekke operates FEK.IO. This notice explains the cookies and similar
+      browser storage used on this website, and the choices you have.
+      For questions or privacy requests, <a href={url('/contact')}>contact David Fekke</a>.
+    </p>
+
+    <h2>Your choices</h2>
+    <p>
+      Google Analytics is optional and is off until you select “Accept analytics.”
+      Selecting “Reject analytics” or continuing without choosing keeps it off.
+      Both choices let you use the site. You can change your choice or withdraw
+      consent using “Cookie settings” in the footer or the button below.
+      Withdrawing stops Analytics, removes its accessible cookies on this site,
+      and reloads the page to unload the Google script. It does not delete data
+      already sent to Google or affect the lawfulness of earlier processing.
+    </p>
+    <button type="button" data-cookie-settings hidden>Cookie settings</button>
+    <noscript><p>JavaScript is disabled, so Google Analytics and embedded players do not load.</p></noscript>
+
+    <h2>What is stored</h2>
+    <div class="table-scroll">
+      <table>
+        <thead><tr><th>Storage</th><th>Purpose and provider</th><th>Duration</th></tr></thead>
+        <tbody>
+          <tr>
+            <td><code>fekio-cookie-consent</code> (local storage)</td>
+            <td>FEK.IO remembers your accepted or rejected choice, the notice version and the time. This is necessary to respect your preference; it is not used for tracking.</td>
+            <td>Honored for 180 days, then we ask again. The record stays in browser storage until replaced or you clear site data.</td>
+          </tr>
+          <tr>
+            <td><code>_ga</code>, <code>_ga_*</code> (cookies)</td>
+            <td>Google Analytics distinguishes browsers and maintains visit/session information to measure use of the site. These are set only with your consent.</td>
+            <td>Configured for no longer than the remaining 180-day consent period, without extending on each visit. Removed from this site when you reject or withdraw.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h2>Google Analytics</h2>
+    <p>
+      If you consent, Google receives usage information such as pages viewed,
+      interactions, referring pages, browser and device information, and cookie
+      identifiers. Connecting to Google also transmits your IP address.
+      We use this service to understand readership and improve the site.
+      Our website tag disables Google signals and advertising personalization
+      and does not grant advertising consent.
+    </p>
+    <p>
+      Google may process information outside your country, including in the United States.
+      See <a href="https://policies.google.com/privacy">Google’s Privacy Policy</a>{' '}
+      and <a href="https://policies.google.com/technologies/partner-sites">how Google uses information from partner sites</a>{' '}
+      for its processing practices. Cookie expiry is separate from how long Google
+      retains information already collected.
+    </p>
+
+    <h2>Embedded content and fonts</h2>
+    <p>
+      Videos and other external players stay blocked until you choose “Allow and load”
+      beside a particular embed. This is separate from Analytics consent and applies
+      only to that embed on the current page. The named provider receives your IP address
+      and browser information and may use its own cookies or device storage.
+      For YouTube, see <a href="https://policies.google.com/technologies/cookies">Google’s cookie information</a>.
+      Choose “Stop external content” to remove the player and stop further interaction;
+      this website cannot erase cookies stored on another provider’s domain.
+      You can remove those using your browser’s site-data controls.
+    </p>
+    <p>
+      X posts are displayed as text and links without the X widget script.
+      Open Sans font files are hosted by this website, so displaying the site’s
+      fonts does not contact Google Fonts or require a separate consent choice.
+    </p>
+
+    <h2>Contact form and external links</h2>
+    <p>
+      The contact form sends the details you enter to Formspree when you submit it,
+      so your message can be delivered and answered. See{' '}
+      <a href="https://formspree.io/legal/privacy-policy/">Formspree’s Privacy Policy</a>.
+      Following an external link takes you to another provider’s website, whose own
+      privacy and cookie practices apply.
+    </p>
+  </article>
+</MyLayout>
+
+<style>
+  .cookie-details { padding: 1.5rem; max-width: 60rem; margin: 0 auto 3rem; line-height: 1.7; font-size: 1.125rem; }
+  h2 { font-size: 1.5rem; font-weight: 700; margin: 1.75rem 0 0.75rem; }
+  p { margin-bottom: 1rem; }
+  a { color: #1746a2; text-decoration: underline; }
+  button { border: 2px solid #17243b; border-radius: 0.375rem; padding: 0.65rem 1rem; background: #17243b; color: white; cursor: pointer; }
+  button[hidden] { display: none; }
+  button:focus-visible, a:focus-visible { outline: 3px solid #2563eb; outline-offset: 3px; }
+  .table-scroll { overflow-x: auto; }
+  table { width: 100%; border-collapse: collapse; font-size: 1rem; }
+  th, td { border: 1px solid #94a3b8; padding: 0.75rem; text-align: left; vertical-align: top; }
+  th { background: #e2e8f0; }
+</style>
