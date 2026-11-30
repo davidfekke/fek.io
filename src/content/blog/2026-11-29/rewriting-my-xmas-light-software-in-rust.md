@@ -214,7 +214,7 @@ You can view the whole program on my github [repo](https://github.com/davidfekke
 
 ## Summary
 
-Did I really need to rewrite my service in Rust? The answer is No. I run my lights off of a small computer in my house. I used to use a Raspberry Pi, but I have upgraded to a Mac that is always on in my office. I have plenty of resources to run this service using Node or Python. If I was still using a Raspberry Pi with limited resources and memory, possibly running many services at the ame time, this would have been a worth while experience outside of learning more about Rust.
+Did I really need to rewrite my service in Rust? The answer is No. I run my lights off of a small computer in my house. I used to use a Raspberry Pi, but I have upgraded to a Mac that is always on in my office. I have plenty of resources to run this service using Node or Python. If I was still using a Raspberry Pi with limited resources and memory, possibly running many services at the same time, this would have been a worth while experience outside of learning more about Rust.
 
 Node can use as little as 32 to 100 megabytes of RAM to run a typical application, but has been known to go as high as 1.5 gigabytes. The executable for this Rust service only uses 3 megabytes of RAM.
 
