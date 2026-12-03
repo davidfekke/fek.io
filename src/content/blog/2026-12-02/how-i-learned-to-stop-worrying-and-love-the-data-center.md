@@ -11,7 +11,7 @@ One of my favorite Stanley Kubrick films was *Dr. Strangelove, or How I Learned 
 
 ![Riding the bomb](./riding-the-bomb.jpg)
 
-This movie has some relevance to today because of the fear that many have of AI, and the comparisons to the creation of nuclear weapons. Much of the fear has been stoked by the creators and CEOs of todays frontier labs. At the same time that many in tech having been scaring us half to death with visions of SkyNet, they have also been lobbying to build more Data Centers.
+This movie has some relevance to today because of the fear that many have of AI, and the comparisons to the creation of nuclear weapons. Much of the fear has been stoked by the creators and CEOs of today's frontier labs. At the same time that many in tech having been scaring us half to death with visions of SkyNet, they have also been lobbying to build more Data Centers.
 
 ## The Politics of Data Centers
 
