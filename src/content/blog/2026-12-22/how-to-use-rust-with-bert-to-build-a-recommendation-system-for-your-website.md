@@ -7,13 +7,13 @@ date: 2026-12-22
 cover_image: "./how-to-use-rust-with-bert-to-build-a-recommendation-system-for-your-website.png"
 ---
 
-One of the first examples I saw of AI in a website was when I started seeing recommendation from Amazon when shopping for items on their site. Good recommendation systems do not get the attention they deserve. Netflix famously had a competition to come up with the best recommendation system for their site. It got a lot of contributors, including Geoffrey Hinton, the godfather of AI.
+One of the first examples I saw of AI in a website was when I started seeing recommendation from Amazon when shopping for items on their site. Good recommendation systems do not get the attention they deserve. Netflix famously had a competition to come up with the best recommendation system for their site. It got a lot of contributors, including [Geoffrey Hinton](https://en.wikipedia.org/wiki/Geoffrey_Hinton), the godfather of AI.
 
 The original recommendation systems used customer or user statistics to judge whether or not you would want to buy a product or view certain content. The idea is based on your tastes and interests which align with similar tastes and interests of others. One example might be if you watched Pulp Fiction on Netflix, and other users who watched Pulp Fiction also watched Once Upon a Time in Hollywood, you might want to watch the same movie.
 
 The original recommendation systems where based on two different approaches, Collaborative filtering and Content-based filtering. Collaborative filtering finds patterns based on the behavior of similar users while Content-based filtering finds items with similar characteristics. There are also approaches where you can combine the two into Hybrid filtering. Today's recommendation systems often use multiple different approaches in the same model.
 
-With the introduction of the Attention is all you Need paper back in 2017, many of these systems now incorporate models using transformers. Google uses similar technology as part of their search. Google developed the BERT model for being able to understand text in their index based on the transformer technology. Nowadays it is very common to use BERT in many NLP tasks. There is even a BERT model called Bert4Rec specifically made for recommendation systems.
+With the introduction of the [Attention is all you Need](https://en.wikipedia.org/wiki/Attention_Is_All_You_Need) paper back in 2017, many of these systems now incorporate models using transformers. Google uses similar technology as part of their search. Google developed the BERT model for being able to understand text in their index based on the transformer technology. Nowadays it is very common to use BERT in many NLP tasks. There is even a BERT model called Bert4Rec specifically made for recommendation systems.
 
 ## Adding BERT recommendations to my website
 
@@ -29,7 +29,7 @@ The nice thing about this model is that it is small enough that it can run commo
 
 To try to cut down on the amount of time it would take to run the training and provide inference with the model, I used Rust and the Candle crate. Candle is a crate created by Hugging Face to train and run safetensor models from PyTorch, but in Rust.
 
-I split my app into an encoder, a markdown parser and main entry point. I used the parser to gather text from my markdown posts.
+I split my app into an encoder, a markdown parser and main entry point. I used the parser below to gather text from my markdown posts that I could use for training the model for recommendations.
 
 ```rust
 use std::{collections::BTreeMap, fs, path::Path};
@@ -160,7 +160,7 @@ fn parse(path: &Path, source: &str) -> Result<Option<(String, String)>> {
 }
 ```
 
-I then encode the text into the model.
+I then used the following module to encode the text into the model. If you look at the code below you can see an Encoder struct that has two methods called `load` and `embed`. The load method loads the open weights from Hugging Face, and the `embed` method takes the text from the posts and fine tunes the model with those text embeddings.
 
 ```rust
 use std::{fs, path::Path};
@@ -269,7 +269,7 @@ pub fn valid_vector(v: &[f32]) -> bool {
 }
 ```
 
-I then create the embeddings and make the recommendations in the `main` entry point in the command line application.
+I then create the embeddings and make the recommendations in the `main` entry point in the command line application. The following `main` module is a command line application that can take arguments for the path to our posts and model.  
 
 ```rust
 use std::{
@@ -427,14 +427,21 @@ fn write_json(path: &Path, data: &impl Serialize) -> Result<()> {
 }
 ```
 
-With this Rust app added to my `tools/astro-related` I can add a recommendation building step to my npm scripts:
+With this Rust app added to my `tools/astro-related` directory, I can add a recommendation building step to my npm scripts:
 
 ```json
+  "scripts": {
+    "dev": "astro dev",
+    "start": "astro dev",
     "recommendations": "cargo run --release --locked --manifest-path tools/astro-related/Cargo.toml -- --input src/content/blog --output src/data/recommendations.json --cache-dir tools/astro-related/.related-cache",
     "build": "npm run recommendations && astro check && astro build && node scripts/rewrite-base.mjs",
+    "preview": "astro preview",
+    "test:consent": "node --test tests/consent.test.mjs",
+    "astro": "astro"
+  },
 ```
 
-The `recommendations` script runs the cargo run that will build the model and the recommendations. It is using Cargo, so I can run this locally and on the build server running Linux.
+The `recommendations` script runs the cargo release that will build the model and the recommendations. It is using Cargo, so I can run this locally and on the build server running Linux.
 
 Running the recommendations step will create a JSON file with output that looks like the following:
 

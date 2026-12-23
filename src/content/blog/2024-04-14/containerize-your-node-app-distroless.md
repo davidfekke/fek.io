@@ -78,7 +78,7 @@ For more examples and ideas, visit:
 
 Now that we have Docker running, we can add a new file to the same root directory as our Node.js application. Name the file `Dockerfile`. Once you have created this file, add the following lines to your file:
 
-```Dockerfile
+```dockerfile
 # specify the node base image with your desired version node:<version>
 FROM node:20
 # replace this with your application's default port

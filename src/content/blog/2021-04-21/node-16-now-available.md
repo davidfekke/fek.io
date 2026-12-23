@@ -43,7 +43,7 @@ doSomething();
 The Web Crypto API is the newer more well defined version of the Crypto library for JavaScript. All of the new Web Crypto methods are available on the `subtle` interface. 
 Many browsers used an interface called `Crypto` without having a specific specification. The Web Crypto API adds a standard to the `Crypto` library.
 
-```JavaScript
+```javascript
 import { webcrypto } from 'crypto';
 const { subtle } = webcrypto;
 
@@ -77,7 +77,7 @@ The Node API provides an interface for writing Native C++ add-ons as node module
 
 The AbortController Web API provides a global API that can be used to cancel select promised based APIs. Event listeners should use the `{ once: true }` option  ensure that the event listener is removed. Here is an example of the AbortController being used with a event listener;
 
-```JavaScript
+```javascript
 const abortC = new AbortController();
 abortC.signal.addEventListener('abort', () => {
     console.log('Just cancelled')
@@ -92,7 +92,7 @@ These methods for converting data into base64 encoded strings and back where add
 
 The preferred way to convert data into a base64 encoded string is to use the `Buffer.from(data, 'base64')` method or `buf.toString('base64')` to convert the buffer into a 'base64' string.
 
-```JavaScript
+```javascript
 const str = 'Hello JavaScript Developer!';
 
 const strBuf = Buffer.from(str, 'utf8');

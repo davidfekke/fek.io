@@ -18,7 +18,7 @@ JavaScript is not a traditional Object-Oriented language like Java or C#, it is 
 
 When I first started learning JavaScript, the way I learned for defining a new object was by using a function that returned 'this'. You can create a new object by using the 'new' keyword. Here is a simple example;
 
-```JavaScript
+```javascript
 function Thing(name) {
     this.thingName = name;
     return this;
@@ -29,7 +29,7 @@ const myThing = new Thing('My Thing');
 
 You can add functions to this object by using its 'prototype' property. You can add properties and functions by using the prototype property.
 
-```JavaScript
+```javascript
 Thing.prototype.getName = function() {
     return this.name;
 }
@@ -42,7 +42,7 @@ const currentName = myThing.getName();
 
 With the current versions of JavaScript in modern browsers and Node.js, there was a 'class' keyword that was added to the language. This was done mainly as way to make the language more familiar to the developers who use more general purpose languages like Java and C#. The 'class' keyword in Java and C# lets the developer create template for an object. It is not the same thing as a 'class' in JavaScript. In the example below we can see how the 'class' definition looks similar to a 'class' in C# or Java.
 
-```JavaScript
+```javascript
 class Thing {
     construtor(name) {
         this.thingName = name;
@@ -63,7 +63,7 @@ A key difference here is how we have to reference the 'this' keyword to access p
 
 The example that Crockford gave in his presentation on how to create objects is the way developers should use for creating objects. It does not require the 'class' keyword or the 'prototype' property for defining an object. It also does not require using the 'new' keyword for instantiating a new object.
 
-```JavaScript
+```javascript
 function createThing(name) {
     function getName() {
         return name;

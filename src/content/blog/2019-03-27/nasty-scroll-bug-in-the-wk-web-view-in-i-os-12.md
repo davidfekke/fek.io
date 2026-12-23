@@ -28,7 +28,7 @@ I came across this [issue](https://github.com/apache/cordova-ios/issues/417) on 
 
 We already had some code in our application for triggering methods when the keyboard is shown or dismissed;
 
-```objectivec
+```objc
         [[NSNotificationCenter defaultCenter] addObserver:self
                                                  selector:@selector(keyboardWillBeHidden:)
                                                      name:UIKeyboardWillHideNotification object:nil];
@@ -36,7 +36,7 @@ We already had some code in our application for triggering methods when the keyb
 
 We added some code from one of the examples for resetting the offsets on the WKWebView subviews once the keyboard has been dismissed.
 
-```objectivec
+```objc
 - (void)keyboardWillBeHidden:(NSNotification*)aNotification {
     ...
     

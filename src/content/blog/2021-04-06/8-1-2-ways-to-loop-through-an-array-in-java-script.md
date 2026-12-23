@@ -16,7 +16,7 @@ JavaScript as a language gives you many different ways of accomplishing the same
 
 For this example lets create an array with five elements in it using an array literal. We will also create a simple function for returning the results to a console.
 
-```JavaScript
+```javascript
 const arr = ['First', 2, 3.3, 'Foo', 'Bar'];
 const prn = item => console.log(item);
 ```
@@ -25,7 +25,7 @@ const prn = item => console.log(item);
 
 The original way of looping through an array in JavaScript is using the traditional 'for' loop statement which takes three expressions followed by the statement.
 
-```JavaScript
+```javascript
 // 1
 for (let i = 0; i < arr.length; i++) {
   prn(arr[i]);
@@ -48,7 +48,7 @@ Bar
 
 The next way of looping through an array is the for-in loop.
 
-```JavaScript
+```javascript
 // 2
 for (let index in arr) {
   prn(arr[index]);
@@ -61,7 +61,7 @@ In this second example we just iterate through the array. The variable before th
 
 The for-of loop is similar to the for-in loop, but it will actually return the value of each item in the array.
 
-```JavaScript
+```javascript
 // 3
 for (let item of arr) {
   prn(item);
@@ -74,7 +74,7 @@ As we can see in this example above, the 'item' variable is assigned the actual 
 
 The Do-while loop is similar to the original for loop in example 1, but the condition expression is passed at the end of the statement.
 
-```JavaScript
+```javascript
 // 4
 let i = 0;
 do {
@@ -89,7 +89,7 @@ In the forth example above we define an iterator variable 'i' before our loop. T
 
 The while loop is similar to the do-while loop, jut you set the condition expression at the beginning of the statement.
 
-```JavaScript
+```javascript
 // 5
 let j = 0;
 while (j < arr.length) {
@@ -106,14 +106,14 @@ The 'forEach' method on the array prototype was added in version 5 of JavaScript
 
 Here is the simplest way we can use the 'forEach' method for looping over an array.
 
-```JavaScript
+```javascript
 // 6
 arr.forEach(item => prn(item));
 ```
 
 In this sixth example we are passing in array function that prints the current item being iterated over in the array. We can also do it like the following;
 
-```JavaScript
+```javascript
 arr.forEach(function(item) {
     console.log(item);
 });
@@ -123,7 +123,7 @@ arr.forEach(function(item) {
 
 JavaScript at its heart is a functional programming language. In a lot of functional programming languages the way you loop through an array is by using recursion, or using a function that can call itself.
 
-```JavaScript
+```javascript
 // 7
 function recursive(array) {
   let item = arr.shift();
@@ -140,7 +140,7 @@ In this seventh example we defined a function calld 'recursive' that takes the a
 
 If you want to preserve the original array, you can make a copy of the array by using the spread operator '...' like the following example;
 
-```JavaScript
+```javascript
 
 const arr2 = [...arr];
 recursive(arr2);
@@ -150,7 +150,7 @@ recursive(arr2);
 
 Yet another way we can loop through our array is using a Symbol.iterator.
 
-```JavaScript
+```javascript
 // 9
 let it = arr[Symbol.iterator]();
 
@@ -169,7 +169,7 @@ We are using a do-while statement to check when the 'done' propety is false to e
 
 Generators are similar to the iterator we used before in example nine. Because of this I am only going to call this example 9 1/2. Generators are defined by using an '*' at the beginning of the function name. I personally do not like the way this is used because if you are coming from a 'C' based language this can be confused for a pointer.
 
-```JavaScript
+```javascript
 // 8 1/2
 function *myGenerator(array) {
   yield *array

@@ -126,7 +126,7 @@ The example above is a JavaScript module, so I can write my top level JavaScript
 
 The result of having refactored this is that I can actually use the `return` keyword to pass a result. This feature makes developers much more productive. It makes the code easier to read, and it also makes it easier to debug. Plus I can take any `async` function in JavaScript and execute it like it were a Promise.
 
-```JavaScript
+```javascript
 catFact().then(fact => { console.log(fact) });
 ```
 

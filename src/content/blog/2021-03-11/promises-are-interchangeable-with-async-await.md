@@ -48,7 +48,7 @@ The promise API is more elegant than the traditional error first callback, but t
 
 By adopting the `async` and `await` keywords, we can write our code so that it looks synchronous, but we can continue to use promises;
 
-```JavaScript
+```javascript
 import fetch from 'node-fetch';
 
 const apiurl = 'https://sampleapi.me/api/messages/10/';
@@ -63,7 +63,7 @@ const apiurl = 'https://sampleapi.me/api/messages/10/';
 
 As we can see in the example above we have replaced the `then` higher order functions with the `await` keyword.  The `await` keyword has to be used inside of a function that is annotated with the `async` keyword. If you are using Deno or Nodejs 15 or greater, you can use the `await` keyword at the top level of your progra without having to run it inside of a `async` function.
 
-```JavaScript
+```javascript
 import fetch from 'node-fetch';
 
 const apiurl = 'https://sampleapi.me/api/messages/10/';
@@ -79,7 +79,7 @@ console.log(json.message);
 
 We can define a promise by creating a new Promise. The constructor for the Promise simply takes a higher-order function with two parameters for resolving and rejecting. Here is an example of a promise that returns a string after a delay of 1000 miliseconds;
 
-```JavaScript
+```javascript
 function createWorker() {
     return new Promise((resolve, reject) => {
         try {
@@ -103,7 +103,7 @@ doWork.then((result) => {
 
 We can also rewrite this to use `async` and `await` with a Promise for handling the `setTimeout`.
 
-```JavaScript
+```javascript
 function oneSecondDelay() {
     return new Promise(resolve => setTimeout(resolve, 1000));
 }

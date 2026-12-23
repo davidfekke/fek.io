@@ -62,7 +62,7 @@ module.exports = create;
 
 While this worked, it turns out there is a much simpler and more elegant way of creating this service.
 
-```Javascript
+```javascript
 "use strict";
 
 function Service(meetupDataFN, twitterDataFN) {
