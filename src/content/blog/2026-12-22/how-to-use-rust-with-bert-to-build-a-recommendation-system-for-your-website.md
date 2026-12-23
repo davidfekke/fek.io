@@ -7,7 +7,7 @@ date: 2026-12-22
 cover_image: "./how-to-use-rust-with-bert-to-build-a-recommendation-system-for-your-website.png"
 ---
 
-One of the first examples I saw of AI in a website was when I started seeing recommendation from Amazon when shopping for items on their site. Good recommendation systems do not get the attention they deserve. Netflix famously had a competition to come up with the best recommendation system for their site. It got a lot of contributors, including [Geoffrey Hinton](https://en.wikipedia.org/wiki/Geoffrey_Hinton), the godfather of AI.
+One of the first examples I saw of AI in a website was when I started seeing recommendations from Amazon when shopping for items on their site. Good recommendation systems do not get the attention they deserve. Netflix famously had a competition to come up with the best recommendation system for their site. It got a lot of contributors, including [Geoffrey Hinton](https://en.wikipedia.org/wiki/Geoffrey_Hinton), the godfather of AI.
 
 The original recommendation systems used customer or user statistics to judge whether or not you would want to buy a product or view certain content. The idea is based on your tastes and interests which align with similar tastes and interests of others. One example might be if you watched Pulp Fiction on Netflix, and other users who watched Pulp Fiction also watched Once Upon a Time in Hollywood, you might want to watch the same movie.
 
@@ -27,9 +27,9 @@ The nice thing about this model is that it is small enough that it can run commo
 
 ## Training and the dataset and providing inference with Rust
 
-To try to cut down on the amount of time it would take to run the training and provide inference with the model, I used Rust and the Candle crate. Candle is a crate created by Hugging Face to train and run safetensor models from PyTorch, but in Rust.
+To try to cut down on the amount of time it would take to run the training and provide inference with the model, I used [Rust](https://rust-lang.org/) and the [Candle](https://docs.rs/candle-core/latest/candle_core/) crate. Candle is a crate created by Hugging Face to train and run safetensor models from PyTorch, but in Rust.
 
-I split my app into an encoder, a markdown parser and main entry point. I used the parser below to gather text from my markdown posts that I could use for training the model for recommendations.
+I split my app into an encoder, a markdown parser and a main entry point. I used the parser below to gather text from my markdown posts that I could use for training the model for recommendations.
 
 ```rust
 use std::{collections::BTreeMap, fs, path::Path};
@@ -427,7 +427,7 @@ fn write_json(path: &Path, data: &impl Serialize) -> Result<()> {
 }
 ```
 
-With this Rust app added to my `tools/astro-related` directory, I can add a recommendation building step to my npm scripts:
+With this Rust app added to my `tools/astro-related` directory, I can add a recommendation building step to my NPM scripts:
 
 ```json
   "scripts": {
@@ -478,7 +478,7 @@ Running the recommendations step will create a JSON file with output that looks 
 
 The recommendations will include three posts that have a similar cosine similarity to the parent post in the key portion of the JSON.
 
-I also added a recommended blog posts component to my blog slug page show that each post will show three cards at the bottom of the page with similar content. I added the following Astro component to render these recommendations.
+I also added a recommended blog posts component to my blog slug page that shows each post with three cards at the bottom of the page with similar content. I added the following Astro component to render these recommendations.
 
 ```javascript
 ---
@@ -631,3 +631,5 @@ const { Content } = await render(post);
 By leveraging open source and open weight NLP models to your applications, you can add a lot of useful functionality. Most AI and ML models do not require a lot of raw computing power.
 
 The `all-MiniLM-L6-v2` sentence transformer is an example of one of these models. Models like these can be trained and run on commodity hardware with standard CPUs. 
+
+The content feeds that we see on sites like Linkedin and Netflix now all combine transformers in their recommendation systems.
