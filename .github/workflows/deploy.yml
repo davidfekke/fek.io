@@ -17,6 +17,8 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
+    env:
+      RUSTUP_TOOLCHAIN: "1.100.1"
     steps:
       - name: Checkout
         uses: actions/checkout@v4
@@ -29,6 +31,29 @@ jobs:
 
       - name: Install dependencies
         run: npm ci
+
+      - name: Set up Rust for blog recommendations
+        run: rustup toolchain install "$RUSTUP_TOOLCHAIN" --profile minimal --no-self-update
+
+      - name: Cache Cargo dependencies, Rust build and MiniLM model
+        uses: actions/cache@v6
+        with:
+          path: |
+            ~/.cargo/registry/index
+            ~/.cargo/registry/cache
+            tools/astro-related/target
+            ~/.cache/huggingface/hub/models--sentence-transformers--all-MiniLM-L6-v2
+          key: astro-related-${{ runner.os }}-${{ runner.arch }}-${{ env.RUSTUP_TOOLCHAIN }}-${{ hashFiles('tools/astro-related/Cargo.*', 'tools/astro-related/src/**/*.rs') }}
+
+      # Restore earlier vectors when content changes. The CLI checks each excerpt
+      # and recalculates every ranking, even on an exact cache hit.
+      - name: Cache post embeddings
+        uses: actions/cache@v6
+        with:
+          path: tools/astro-related/.related-cache
+          key: post-vectors-${{ hashFiles('tools/astro-related/src/**/*.rs') }}-${{ hashFiles('src/content/blog/**/*.md', 'src/content/blog/**/*.markdown', 'src/content/blog/**/*.mdx') }}
+          restore-keys: |
+            post-vectors-${{ hashFiles('tools/astro-related/src/**/*.rs') }}-
 
       - name: Configure Pages
         uses: actions/configure-pages@v5

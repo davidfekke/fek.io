@@ -5,7 +5,8 @@
   "scripts": {
     "dev": "astro dev",
     "start": "astro dev",
-    "build": "astro check && astro build && node scripts/rewrite-base.mjs",
+    "recommendations": "cargo run --release --locked --manifest-path tools/astro-related/Cargo.toml -- --input src/content/blog --output src/data/recommendations.json --cache-dir tools/astro-related/.related-cache",
+    "build": "npm run recommendations && astro check && astro build && node scripts/rewrite-base.mjs",
     "preview": "astro preview",
     "test:consent": "node --test tests/consent.test.mjs",
     "astro": "astro"

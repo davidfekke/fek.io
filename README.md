@@ -1,5 +1,27 @@
 # Astro Starter Kit: Minimal
 
+## Building with blog recommendations
+
+Use Node from `.nvmrc` and a recent stable Rust toolchain with Cargo. The Pages
+workflow uses Rust 1.100.1. From the repository root, run `npm ci` and then
+`npm run build`.
+
+The build first runs `npm run recommendations`. Cargo builds the CLI under
+`tools/astro-related` with its committed lockfile. The CLI reads
+`src/content/blog` and writes `src/data/recommendations.json` before Astro
+checks and builds the site. A failed generation stops the build. Run
+`npm run recommendations` on its own to refresh the file during development.
+
+The first run needs access to crates.io and Hugging Face for the public
+`sentence-transformers/all-MiniLM-L6-v2` model. Inference runs on the CPU.
+GitHub Actions caches Cargo files, the model and per-post embeddings. The CLI
+still ranks all posts each time, so a new post can appear on older pages.
+Remove `tools/astro-related/.related-cache` to recompute all local embeddings.
+
+Commit the Rust sources, `Cargo.toml`, and `Cargo.lock` with the site. Git
+ignores the compiled files, embeddings and generated JSON. The JSON is build
+input for Astro components. Only `dist/` is deployed to Pages.
+
 ## Cookie consent
 
 Google Analytics loads only in production with `GA_ID` set and a valid, explicit

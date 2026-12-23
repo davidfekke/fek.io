@@ -2,6 +2,8 @@
 dist/
 # generated types
 .astro/
+# Generated on each build by tools/astro-related
+/src/data/recommendations.json
 
 # dependencies
 node_modules/
