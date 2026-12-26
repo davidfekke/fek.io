@@ -2,7 +2,7 @@ use std::{collections::BTreeMap, fs, path::Path};
 
 use anyhow::{Context, Result, bail, ensure};
 use pulldown_cmark::{Event, Parser, Tag, TagEnd};
-use serde::Deserialize;
+use serde::{Deserialize, Serialize};
 use walkdir::WalkDir;
 
 #[derive(Deserialize)]
@@ -10,11 +10,24 @@ struct Frontmatter {
     title: Option<String>,
     description: Option<String>,
     slug: Option<String>,
+    date: Option<String>,
+    tags: Option<Vec<String>>,
     #[serde(default)]
     draft: bool,
 }
 
-pub fn read(root: &Path) -> Result<BTreeMap<String, String>> {
+#[derive(Debug, Serialize)]
+pub struct Post {
+    pub title: String,
+    pub date: Option<String>,
+    pub tags: Vec<String>,
+    pub body: String,
+    pub code: String,
+    #[serde(skip)]
+    pub excerpt: String,
+}
+
+pub fn read(root: &Path) -> Result<BTreeMap<String, Post>> {
     ensure!(root.is_dir(), "missing blog directory {}", root.display());
     let mut posts = BTreeMap::new();
     for entry in WalkDir::new(root).sort_by_file_name() {
@@ -30,12 +43,12 @@ pub fn read(root: &Path) -> Result<BTreeMap<String, String>> {
         }
         let source =
             fs::read_to_string(path).with_context(|| format!("reading {}", path.display()))?;
-        let Some((id, text)) = parse(path.strip_prefix(root)?, &source)
+        let Some((id, post)) = parse(path.strip_prefix(root)?, &source)
             .with_context(|| format!("parsing {}", path.display()))?
         else {
             continue;
         };
-        if posts.insert(id.clone(), text).is_some() {
+        if posts.insert(id.clone(), post).is_some() {
             bail!(
                 "duplicate /blog/{id}/ at {}. Give one post a unique slug",
                 path.display()
@@ -50,7 +63,7 @@ pub fn read(root: &Path) -> Result<BTreeMap<String, String>> {
     Ok(posts)
 }
 
-fn parse(path: &Path, source: &str) -> Result<Option<(String, String)>> {
+fn parse(path: &Path, source: &str) -> Result<Option<(String, Post)>> {
     let source = source.trim_start_matches('\u{feff}').replace("\r\n", "\n");
     let mut lines = source.split_inclusive('\n');
     ensure!(
@@ -104,12 +117,20 @@ fn parse(path: &Path, source: &str) -> Result<Option<(String, String)>> {
                 || s.trim_start().starts_with("export "))
         })
         .collect::<String>();
-    let mut skip = false;
+    let mut in_code = false;
+    let mut in_image = false;
+    let mut code = String::new();
     for event in Parser::new(&body) {
         match event {
-            Event::Start(Tag::CodeBlock(_) | Tag::Image { .. }) => skip = true,
-            Event::End(TagEnd::CodeBlock | TagEnd::Image) => skip = false,
-            Event::Text(s) | Event::Code(s) if !skip => {
+            Event::Start(Tag::CodeBlock(_)) => in_code = true,
+            Event::End(TagEnd::CodeBlock) => in_code = false,
+            Event::Start(Tag::Image { .. }) => in_image = true,
+            Event::End(TagEnd::Image) => in_image = false,
+            Event::Text(s) if in_code => {
+                code.push(' ');
+                code.push_str(&s);
+            }
+            Event::Text(s) | Event::Code(s) if !in_image => {
                 text.push(' ');
                 text.push_str(&s);
             }
@@ -122,7 +143,20 @@ fn parse(path: &Path, source: &str) -> Result<Option<(String, String)>> {
         .take(256)
         .collect::<Vec<_>>()
         .join(" ");
-    Ok(Some((id, excerpt)))
+    Ok(Some((
+        id,
+        Post {
+            title: title.to_owned(),
+            date: meta.date,
+            tags: meta.tags.unwrap_or_default(),
+            body: text[title.len()..]
+                .split_whitespace()
+                .collect::<Vec<_>>()
+                .join(" "),
+            code,
+            excerpt,
+        },
+    )))
 }
 
 #[cfg(test)]
@@ -133,7 +167,10 @@ mod tests {
     fn supports_yaml_and_ignores_code_images_and_mdx_imports() -> Result<()> {
         let md = "\u{feff}---\r\ntitle: 'Rust: paths'\r\ndescription: >\r\n  File paths\r\n  in Rust\r\n---\r\nimport Demo from './Demo.astro';\n\nRead [paths](https://example.org) with ";
         let md = format!("{md}`Path`.\n\n![alt](photo.png)\n\n~~~rs\npanic!()\n~~~\n\nDone.");
-        let (id, text) = parse(Path::new("2026/Paths.in-Rust!.mdx"), &md)?.unwrap();
+        let (id, post) = parse(Path::new("2026/Paths.in-Rust!.mdx"), &md)?.unwrap();
+        let text = post.excerpt;
+        assert!(post.code.contains("panic"));
+        assert!(!post.body.contains("panic"));
         assert_eq!(id, "pathsin-rust");
         assert!(text.contains("File paths in Rust Read paths with Path"));
         assert!(text.ends_with("Done."));

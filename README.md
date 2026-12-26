@@ -1,26 +1,39 @@
 # Astro Starter Kit: Minimal
 
-## Building with blog recommendations
+## Blog recommendations and hybrid search
 
-Use Node from `.nvmrc` and a recent stable Rust toolchain with Cargo. The Pages
-workflow uses Rust 1.100.1. From the repository root, run `npm ci` and then
-`npm run build`.
+Use Node from `.nvmrc` and a recent Rust toolchain with Cargo. Pages uses
+Rust 1.100.1. From the repository root, run `npm ci`, then `npm run dev`.
+Open **Search blog** or press **⌘K** or **Ctrl+K**. Try `IOHIDManager` and
+then a question like “How do I build a recommendation engine in Rust?”
 
-The build first runs `npm run recommendations`. Cargo builds the CLI under
-`tools/astro-related` with its committed lockfile. The CLI reads
-`src/content/blog` and writes `src/data/recommendations.json` before Astro
-checks and builds the site. A failed generation stops the build. Run
-`npm run recommendations` on its own to refresh the file during development.
+`npm run dev`, `npm start` and `npm run build` run `npm run index` before Astro.
+Run `npm run index` again after editing posts during a development session,
+then refresh the page. A generation failure stops the build.
 
-The first run needs access to crates.io and Hugging Face for the public
-`sentence-transformers/all-MiniLM-L6-v2` model. Inference runs on the CPU.
-GitHub Actions caches Cargo files, the model and per-post embeddings. The CLI
-still ranks all posts each time, so a new post can appear on older pages.
-Remove `tools/astro-related/.related-cache` to recompute all local embeddings.
+1. `npm run recommendations` runs the Rust CLI in `tools/astro-related`.
+   It reads published posts from `src/content/blog`, embeds one excerpt per post
+   with Candle and writes `src/data/recommendations.json`. The optional
+   `--search-dir tools/astro-related/.search` flag exports `documents.json` and
+   `embeddings.bin` in matching row order. Each row holds 384 little-endian
+   float32 values. The full-text document export stays in the build directory.
+2. `scripts/build-search.mjs` builds the BM25 index, checks the vector count
+   and prepares the local model and runtime under `public/blog-search/`.
+   On a cold build, Cargo and the two MiniLM model formats require network
+   access. GitHub Actions caches the Rust build, model files and post vectors.
+   Remove `tools/astro-related/.related-cache` to force fresh post embeddings.
+3. On opening the dialog, the browser loads the keyword index. BM25 searches
+   titles, tags, prose and code. With semantic search enabled, the first query
+   of at least two characters loads about 38 MiB of uncompressed assets from
+   this site. A worker uses Transformers.js to embed the query locally.
+   `src/utils/search.mjs` combines the keyword and cosine rankings with
+   reciprocal rank fusion. BM25 continues working if the model fails to load.
 
-Commit the Rust sources, `Cargo.toml`, and `Cargo.lock` with the site. Git
-ignores the compiled files, embeddings and generated JSON. The JSON is build
-input for Astro components. Only `dist/` is deployed to Pages.
+Run `npm run test:search` to check ranking and
+`cargo test --release --locked --manifest-path tools/astro-related/Cargo.toml`
+to check the CLI. Use `npm run build` and `npm run preview` for a production
+preview. Commit source and lockfiles. Generated indexes and caches are ignored.
+Only `dist/` is deployed to Pages.
 
 ## Cookie consent
 

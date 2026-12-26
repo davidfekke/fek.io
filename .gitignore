@@ -4,6 +4,7 @@ dist/
 .astro/
 # Generated on each build by tools/astro-related
 /src/data/recommendations.json
+/public/blog-search/
 
 # dependencies
 node_modules/

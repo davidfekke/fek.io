@@ -1,5 +1,6 @@
 ---
 import { url } from '../utils/url';
+import BlogSearch from './BlogSearch.astro';
 
 type menuItem = {
   title: string;
@@ -31,6 +32,8 @@ const menuData: menuItem[] = [
             ))}
           </div>
   
+          <BlogSearch />
+
           <!-- Mobile Menu Button -->
           <div class="md:hidden justify-items-center">
               <!-- Hamburger Icon -->

@@ -1,0 +1,107 @@
+<button id="open-blog-search" class="search-trigger" type="button" aria-haspopup="dialog" aria-controls="blog-search" aria-label="Search blog" aria-keyshortcuts="Meta+k Control+k">
+  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+    <circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/>
+  </svg>
+  Search blog
+  <kbd>⌘ K</kbd>
+</button>
+
+<dialog id="blog-search" aria-label="Search blog">
+  <div class="panel">
+    <div class="search-bar">
+      <svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+        <circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/>
+      </svg>
+      <input type="search" aria-label="Search blog posts" placeholder="Search posts or ask a question" autocomplete="off" maxlength="256" spellcheck="false" />
+      <button type="button" class="close" aria-label="Close search">Close</button>
+    </div>
+    <div class="summary">
+      <span role="status" aria-live="polite"></span>
+      <label><input type="checkbox" checked /> Semantic search</label>
+    </div>
+    <div class="results">
+      <ul aria-label="Blog posts"></ul>
+      <div class="empty" hidden>No posts found. Try a shorter phrase or another term.</div>
+    </div>
+    <div class="foot">
+      <span class="detail"></span>
+      <span class="hint"><kbd>↑</kbd> <kbd>↓</kbd> Navigate &nbsp; <kbd>Esc</kbd> Close</span>
+    </div>
+    <template>
+      <li>
+        <a>
+          <div class="heading"><strong></strong><time></time></div>
+          <span class="excerpt"></span>
+        </a>
+      </li>
+    </template>
+  </div>
+</dialog>
+
+<script>
+  import { setupSearch } from '../scripts/search';
+  setupSearch();
+</script>
+
+<style>
+  .search-trigger, .close { display: flex; align-items: center; justify-content: center; cursor: pointer; }
+  .search-trigger {
+    gap: .55rem; margin-left: auto; border: 1px solid #c5d0dc; border-radius: .55rem;
+    min-height: 2.4rem; padding: .35rem .75rem; background: #f8fafc;
+    color: #334155; font: 600 .89rem/1.25 'Open Sans Variable', sans-serif;
+  }
+  .search-trigger:hover { background: #eff6ff; border-color: #90b8d9; }
+  kbd { border: 1px solid #d5dce5; border-radius: .25rem; background: white; padding: .1rem .32rem; color: #475569; font: 500 .76rem/1.35 system-ui; }
+  .search-trigger kbd { margin-left: .75rem; }
+  dialog {
+    position: fixed; margin: 0 auto; inset: min(10dvh, 6rem) 0 auto; width: min(43rem, 94vw);
+    max-width: none; max-height: none; border: 0; padding: 0; border-radius: 1rem;
+    background: white; color: #14253d; text-align: left; box-shadow: 0 20px 96px #00102e55;
+    font: 400 1rem/1.45 'Open Sans Variable', 'Open Sans', sans-serif;
+  }
+  dialog::backdrop { background: rgb(10 24 43 / 56%); backdrop-filter: blur(4px); }
+  :global(html:has(#blog-search[open])) { overflow: hidden; }
+  .panel { display: flex; flex-direction: column; max-height: 80dvh; }
+  .search-bar, .summary, .foot, .heading { display: flex; align-items: center; justify-content: space-between; gap: .8rem; }
+  .search-bar { padding: .65rem .85rem .65rem 1.3rem; color: #1266a6; border-bottom: 1px solid #dbe3ed; }
+  .search-bar input { flex: 1; min-width: 0; font-size: 1.12rem; color: #132139; outline: none; min-height: 44px; }
+  .search-bar:focus-within { border-color: #247fc3; }
+  .search-bar input::placeholder { color: #64748b; opacity: 1; }
+  .close { padding-inline: .55rem; height: 44px; color: #075e96; border-radius: .5rem; font-size: .86rem; font-weight: 600; }
+  .close:hover { background: #e9eff6; }
+  .summary, .foot { padding: 0 1.35rem; color: #475569; flex-wrap: wrap; font-size: .8rem; }
+  .summary { background: #f6f9fc; font-weight: 600; }
+  .summary label { display: inline-flex; align-items: center; gap: .42rem; min-height: 44px; cursor: pointer; }
+  .summary input { width: 1rem; height: 1rem; accent-color: #0071bc; }
+  .results { overflow-y: auto; overscroll-behavior: contain; min-height: 0; }
+  .results ul { margin: 0; padding: 0 .6rem; list-style: none; }
+  .results li + li { border-top: 1px solid #e9edf3; }
+  .results a { display: block; color: inherit; text-decoration: none; padding: 1.02rem .75rem; border-radius: .45rem; }
+  .results a:hover, .results a:focus-visible { color: #00588f; background: #edf6ff; }
+  .results a:focus-visible { outline: 2px solid #277ab5; outline-offset: -2px; }
+  .results :global(mark) { color: inherit; background: #dbeeff; border-radius: .13rem; }
+  .heading { align-items: baseline; }
+  strong { font-size: 1rem; line-height: 1.38; overflow-wrap: anywhere; }
+  time { flex-shrink: 0; color: #52657b; font-size: .78rem; }
+  .excerpt { color: #4b5f76; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; overflow-wrap: anywhere; font-size: .9rem; line-height: 1.5; margin-top: .3rem; }
+  .excerpt:empty { display: none; }
+  .empty { text-align: center; color: #475569; padding: 2.5rem 1.2rem; }
+  .foot { padding-block: .85rem; border-top: 1px solid #dbe3ed; font-size: .76rem; }
+  .hint { white-space: nowrap; }
+  @media (max-width: 830px) {
+    .search-trigger kbd { display: none; }
+    .search-trigger { min-height: 44px; margin-right: .7rem; }
+  }
+  @media (max-width: 600px) {
+    .search-trigger { padding: .3rem .5rem; font-size: .81rem; gap: .35rem; }
+    dialog { inset-block-start: 3dvh; }
+    .panel { max-height: 91dvh; }
+    .search-bar { gap: .4rem; padding: .42rem .28rem .42rem .85rem; }
+    .search-bar input { font-size: 1rem; }
+    .summary, .foot { font-size: .75rem; padding-inline: .9rem; gap: .25rem; }
+    .results a { padding: .8rem .3rem; }
+    .heading { display: block; }
+    time { display: block; margin-top: .25rem; }
+    .hint { display: none; }
+  }
+</style>

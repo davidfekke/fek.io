@@ -1,3 +1,4 @@
 /target/
+/.search/
 /.related-cache/
 /recommendations.json

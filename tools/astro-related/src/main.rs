@@ -1,5 +1,6 @@
 mod encoder;
 mod posts;
+mod search;
 
 use std::{
     collections::BTreeMap,
@@ -29,6 +30,9 @@ struct Args {
     /// Optional local directory for reusing unchanged post embeddings.
     #[arg(long)]
     cache_dir: Option<PathBuf>,
+    /// Export the searchable documents and aligned float32 vectors here.
+    #[arg(long)]
+    search_dir: Option<PathBuf>,
 }
 
 #[derive(Serialize)]
@@ -46,6 +50,9 @@ fn main() -> Result<()> {
     let posts = posts::read(&args.input)?;
     eprintln!("Found {} published posts.", posts.len());
     let vectors = embeddings(&posts, &args)?;
+    if let Some(dir) = &args.search_dir {
+        search::export(dir, &posts, &vectors)?;
+    }
     let rankings = recommend(&vectors);
     write_json(&args.output, &rankings)?;
     eprintln!(
@@ -68,12 +75,13 @@ fn cache_path(dir: &Path, text: &str) -> PathBuf {
 }
 
 fn embeddings<'a>(
-    posts: &'a BTreeMap<String, String>,
+    posts: &'a BTreeMap<String, posts::Post>,
     args: &Args,
 ) -> Result<BTreeMap<&'a str, Vec<f32>>> {
     let mut vectors = BTreeMap::new();
     let mut pending = Vec::new();
-    for (slug, text) in posts {
+    for (slug, post) in posts {
+        let text = &post.excerpt;
         let cache = args.cache_dir.as_ref().map(|d| cache_path(d, text));
         let cached = cache
             .as_ref()
@@ -141,15 +149,19 @@ fn recommend<'a>(vectors: &BTreeMap<&'a str, Vec<f32>>) -> BTreeMap<&'a str, Vec
 
 // Only replace the previous file after all bytes have been written successfully.
 fn write_json(path: &Path, data: &impl Serialize) -> Result<()> {
+    let mut bytes = serde_json::to_vec_pretty(data)?;
+    bytes.push(b'\n');
+    write_bytes(path, &bytes)
+}
+
+fn write_bytes(path: &Path, bytes: &[u8]) -> Result<()> {
     let parent = path
         .parent()
         .filter(|p| !p.as_os_str().is_empty())
         .unwrap_or(Path::new("."));
     fs::create_dir_all(parent).with_context(|| format!("creating {}", parent.display()))?;
     let mut tmp = tempfile::NamedTempFile::new_in(parent)?;
-    let bytes = serde_json::to_vec_pretty(data)?;
-    tmp.write_all(&bytes)?;
-    tmp.write_all(b"\n")?;
+    tmp.write_all(bytes)?;
     tmp.persist(path)
         .with_context(|| format!("writing {}", path.display()))?;
     Ok(())
