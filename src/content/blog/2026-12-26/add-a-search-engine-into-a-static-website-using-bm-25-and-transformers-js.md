@@ -47,7 +47,7 @@ write_json(&args.output, &rankings)?;
 I also added a `search` module to my Rust app to create the ONNX model and the JSON file that the BM25 search would use. Here is the full module below that produces the weights and JSON needed for the search.
 
 ```rust
-se std::{collections::BTreeMap, path::Path};
+use std::{collections::BTreeMap, path::Path};
 
 use anyhow::{Context, Result, ensure};
 use serde::Serialize;
