@@ -15,9 +15,9 @@ cover_image: "./add-a-search-engine-into-a-static-website-using-bm-25-and-transf
 
 I recently [wrote](/blog/how-to-use-rust-with-bert-to-build-a-recommendation-system-for-your-website/) about how to add a recommendation system to your astro site using [Sentence-BERT](https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2) and [Rust](https://rust-lang.org/). While I was researching adding this recommendation system I started thinking about adding search to my blog using the same model. While I could have used the BERT based model for doing this, I was only indexing the first 256 tokens for my model. I wanted the search to be able to use the whole post for it's index.
 
-Something else I wanted to be able to is have everything run statically off of the website without having to use the server. You would be amazed by the powerful functionality you can run on just one webpage.
+Something else I wanted to be able to do is have everything run statically off of the website without having to use the server. You would be amazed by the powerful functionality you can run on just one webpage.
 
-One of the great tools that Hugging Face has developed is the [Transformers.js](https://huggingface.co/docs/transformers.js/en/index) module. Transformers.js allows you to run ONNX models using web assembly in the browser. You can combine this feature with a web worker to have the same functionality that would normally require a separate web server.
+One of the great tools that Hugging Face has developed is the [Transformers.js](https://huggingface.co/docs/transformers.js/en/index) module. Transformers.js allows you to run ONNX models in the browser. You can combine this feature with a web worker to have the same functionality that would normally require a separate web server.
 
 The Transformers.js module is able to maximize the performance of your browser using [Webassembly](https://webassembly.org/). Webassembly or WASM will let you compile statically typed native languages like Rust or C++ into a byte code that can run at near native speeds in a web browser or Node.js.
 
@@ -99,7 +99,7 @@ Here are the following two files that are created by the export:
 | `documents.json` | Each post's slug, title, date, tags, prose and code. Only the build reads this file. |
 | `embeddings.bin` | A headerless matrix of 384 little-endian float32 values per post. Each row has unit length. |
 
-The documents.json file creates all of the records that are needed as part of the build process for build process. The embeddings.bin file contains all of the weights that are needed for the build process.
+The `documents.json` file creates all of the records that are needed as part of the build process for build process. The `embeddings.bin` file contains all of the weights that are needed for the build process.
 
 ## Add the web worker
 
