@@ -53,6 +53,24 @@ pre {
 	padding: 1rem;
 }
 
+.expressive-code code {
+	counter-reset: code-line;
+}
+
+.expressive-code .ec-line {
+	counter-increment: code-line;
+}
+
+.expressive-code .ec-line::before {
+	content: counter(code-line);
+	grid-area: gutter;
+	min-width: 2ch;
+	padding-inline: 1ch;
+	color: var(--ec-gtrFg);
+	text-align: right;
+	user-select: none;
+}
+
 .markdown-content ul {
 	list-style-type: disc;
 	margin: 0 0 1.25rem 1.5rem;

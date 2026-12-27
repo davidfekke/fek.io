@@ -24,6 +24,7 @@
     "@tailwindcss/postcss": "^4.3.3",
     "@tailwindcss/typography": "^0.5.20",
     "astro": "^7.1.1",
+    "astro-expressive-code": "^0.44.4",
     "astro-icon": "^1.1.5",
     "markdown-it": "^14.1.0",
     "onnxruntime-web": "1.31.0-dev.20260914-8d85527a0",
