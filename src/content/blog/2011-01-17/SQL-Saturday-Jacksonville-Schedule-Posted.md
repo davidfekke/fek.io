@@ -2,6 +2,7 @@
 title: "SQL Saturday Jacksonville Schedule Posted"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./SQL-Saturday-Jacksonville-Schedule-Posted.png"
 ---
 
 

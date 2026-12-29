@@ -1,8 +1,9 @@
 ---
 title: "JQuery 1.5 Released"
 category: "Blog"
-tags: [JQuery]
+tags: [ JQuery ]
 date: 2011-02-01
+cover_image: "./jquery-1.5-released.png"
 ---
 
 

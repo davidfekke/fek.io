@@ -2,6 +2,7 @@
 title: "What does Serialized CFCs Mean for Enterprise ColdFusion Developers"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./What-does-Serialized-CFCs-Mean-for-Enterprise-ColdFusion-Developers.png"
 ---
 
 

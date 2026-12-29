@@ -2,6 +2,7 @@
 title: "Ben Forta coming to speak in Orlando on January 21st"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./Ben-Forta-coming-to-speak-in-Orlando-on-January-21st.png"
 ---
 
 

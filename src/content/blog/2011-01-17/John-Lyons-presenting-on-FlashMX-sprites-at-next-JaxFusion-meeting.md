@@ -2,6 +2,7 @@
 title: "John Lyons presenting on FlashMX sprites at next JaxFusion meeting"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./John-Lyons-presenting-on-FlashMX-sprites-at-next-JaxFusion-meeting.png"
 ---
 
 

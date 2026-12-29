@@ -2,6 +2,7 @@
 title: "Flex 2.0 can not load MessageBrokerServlet"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./Flex20cannotloadMessageBrokerServlet.png"
 ---
 
 

@@ -2,6 +2,7 @@
 title: "Next JaxFusion meeting August 7th, Maybe?"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./Next-JaxFusion-meeting-August-7th-Maybe.png"
 ---
 
 

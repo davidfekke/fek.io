@@ -2,6 +2,7 @@
 title: "Apple iPhone and Flash"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./Apple-iPhone-and-Flash.png"
 ---
 
 

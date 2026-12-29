@@ -2,6 +2,7 @@
 title: "Microsoft Shipping jQuery with Visual Studio"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./Microsoft-Shipping-jQuery-with-Visual-Studio.png"
 ---
 
 

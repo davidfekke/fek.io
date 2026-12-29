@@ -2,6 +2,7 @@
 title: "Interviewed on webdevdesign podcast"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./Interviewed-on-webdevdesign-podcast.png"
 ---
 
 

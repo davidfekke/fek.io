@@ -2,6 +2,7 @@
 title: "Using SOAP Request Headers in CFMX 6.1"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./UsingSOAPRequestHeadersinCFMX61.png"
 ---
 
 

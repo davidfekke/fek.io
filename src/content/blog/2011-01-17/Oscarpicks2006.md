@@ -2,6 +2,7 @@
 title: "My Oscar picks for this weekend"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./Oscarpicks2006.png"
 ---
 
 

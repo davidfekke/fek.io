@@ -2,6 +2,7 @@
 title: "Judges and local politicians need to get on the net"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./Judges-and-local-politicians-need-to-get-on-the-net.png"
 ---
 
 

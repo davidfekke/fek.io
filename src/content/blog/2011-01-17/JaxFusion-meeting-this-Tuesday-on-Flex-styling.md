@@ -2,6 +2,7 @@
 title: "JaxFusion meeting this Tuesday on Flex styling"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./JaxFusion-meeting-this-Tuesday-on-Flex-styling.png"
 ---
 
 

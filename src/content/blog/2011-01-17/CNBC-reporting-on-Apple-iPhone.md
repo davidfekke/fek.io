@@ -2,6 +2,7 @@
 title: "CNBC reporting on Apple iPhone"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./CNBC-reporting-on-Apple-iPhone.png"
 ---
 
 

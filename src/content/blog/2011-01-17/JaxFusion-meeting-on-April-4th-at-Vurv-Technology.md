@@ -2,6 +2,7 @@
 title: "JaxFusion meeting on April 4th at Vurv Technology"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./JaxFusion-meeting-on-April-4th-at-Vurv-Technology.png"
 ---
 
 

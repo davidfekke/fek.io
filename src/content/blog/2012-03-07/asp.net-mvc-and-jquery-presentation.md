@@ -1,8 +1,9 @@
 ---
 title: "ASP.NET MVC and JQuery presentation"
 category: "Blog"
-tags: [ASP.NET MVC,JQuery,MVC3]
+tags: [ ASP.NET MVC, JQuery, MVC3 ]
 date: 2012-03-07
+cover_image: "./asp.net-mvc-and-jquery-presentation.png"
 ---
 
 

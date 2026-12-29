@@ -2,6 +2,7 @@
 title: "iPhone is Almost Here, and I am Still not Getting One"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./iPhone-is-Almost-Here-and-I-am-Still-not-Getting-One.png"
 ---
 
 

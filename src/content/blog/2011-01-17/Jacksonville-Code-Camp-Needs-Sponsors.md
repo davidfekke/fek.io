@@ -2,6 +2,7 @@
 title: "Jacksonville Code Camp Needs Sponsors"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./Jacksonville-Code-Camp-Needs-Sponsors.png"
 ---
 
 

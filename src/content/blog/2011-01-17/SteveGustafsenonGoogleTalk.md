@@ -2,6 +2,7 @@
 title: "Steve Gustafsen on Google Talk"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./SteveGustafsenonGoogleTalk.png"
 ---
 
 

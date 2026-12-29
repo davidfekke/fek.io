@@ -2,6 +2,7 @@
 title: "Blue Ray vs. HDDVD: Why Sony will lose"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./SonyWillLoseHDDVDWar.png"
 ---
 
 

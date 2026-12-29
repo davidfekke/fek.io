@@ -2,6 +2,7 @@
 title: "IE 10 years old and Open Standards"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./IE10yearsoldandOpenStandards.png"
 ---
 
 

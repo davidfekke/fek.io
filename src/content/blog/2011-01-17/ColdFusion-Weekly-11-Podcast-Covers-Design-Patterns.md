@@ -2,6 +2,7 @@
 title: "ColdFusion Weekly 1.1 Podcast Covers Design Patterns"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./ColdFusion-Weekly-11-Podcast-Covers-Design-Patterns.png"
 ---
 
 

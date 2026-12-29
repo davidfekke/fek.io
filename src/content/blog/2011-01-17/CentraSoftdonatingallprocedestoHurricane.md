@@ -2,6 +2,7 @@
 title: "CentraSoft donating all procedes to Hurricane relief"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./CentraSoftdonatingallprocedestoHurricane.png"
 ---
 
 

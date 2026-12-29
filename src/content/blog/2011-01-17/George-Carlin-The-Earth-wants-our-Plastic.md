@@ -2,6 +2,7 @@
 title: "George Carlin \"The Earth wants our Plastic\""
 category: "Blog"
 date: 2008-06-22
+cover_image: "./George-Carlin-The-Earth-wants-our-Plastic.png"
 ---
 
 ## Bye Bye George :-(

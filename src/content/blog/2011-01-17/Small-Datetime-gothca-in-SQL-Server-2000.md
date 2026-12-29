@@ -2,6 +2,7 @@
 title: "Small Datetime gothca in SQL Server 2000"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./Small-Datetime-gothca-in-SQL-Server-2000.png"
 ---
 
 

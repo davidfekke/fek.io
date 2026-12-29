@@ -2,6 +2,7 @@
 title: "Giant SQL Injection Spider Attack"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./Giant-SQL-Injection-Spider-Attack.png"
 ---
 
 

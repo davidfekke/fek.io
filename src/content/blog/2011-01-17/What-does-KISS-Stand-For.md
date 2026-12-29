@@ -2,6 +2,7 @@
 title: "What does K.I.S.S. Stand For"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./What-does-KISS-Stand-For.png"
 ---
 
 

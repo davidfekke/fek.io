@@ -2,6 +2,7 @@
 title: "Switch to Linux Flash animation"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./SwitchToLinux.png"
 ---
 
 

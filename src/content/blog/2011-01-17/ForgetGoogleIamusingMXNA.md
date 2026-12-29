@@ -2,6 +2,7 @@
 title: "Forget Google, I am using MXNA"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./ForgetGoogleIamusingMXNA.png"
 ---
 
 

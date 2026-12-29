@@ -2,6 +2,7 @@
 title: "Next JaxMUG meeting September 24th on the Unity 3D IDE."
 category: "Blog"
 date: 2012-09-12
+cover_image: "./next-jaxmug-meeting-september-24th-on-the-unity-3d-ide.png"
 ---
 
 

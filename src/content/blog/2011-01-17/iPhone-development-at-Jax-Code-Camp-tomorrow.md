@@ -2,6 +2,7 @@
 title: "iPhone development at Jax Code Camp tomorrow"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./iPhone-development-at-Jax-Code-Camp-tomorrow.png"
 ---
 
 

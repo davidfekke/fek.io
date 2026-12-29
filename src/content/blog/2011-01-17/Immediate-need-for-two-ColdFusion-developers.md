@@ -2,6 +2,7 @@
 title: "Immediate need for two ColdFusion developers"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./Immediate-need-for-two-ColdFusion-developers.png"
 ---
 
 

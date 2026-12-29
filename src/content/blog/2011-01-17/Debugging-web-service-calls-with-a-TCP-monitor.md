@@ -2,6 +2,7 @@
 title: "Debugging web service calls with a TCP monitor"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./Debugging-web-service-calls-with-a-TCP-monitor.png"
 ---
 
 

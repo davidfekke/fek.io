@@ -2,6 +2,7 @@
 title: "JQuery 1.4 Presentation Slides from Jax Code Camp now Online"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./JQuery-14-Presentation-Slides-from-Jax-Code-Camp-now-Online.png"
 ---
 
 

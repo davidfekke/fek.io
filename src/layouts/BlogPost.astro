@@ -5,6 +5,7 @@ import BlogHeader from '../components/BlogHeader.astro';
 import NavBar from '../components/NavBar.astro';
 import GoogleAnalytics from '../components/GoogleAnalytics.astro';
 import { Icon } from 'astro-icon/components';
+import { DEFAULT_BLOG_COVER_IMAGE } from '../utils/blog';
 import { url } from '../utils/url';
 import '../styles/global.css';
 import '../styles/blog-post.css';
@@ -25,13 +26,8 @@ const dateOptions: object = {
 const formattedPublishDate = new Date(date).toLocaleDateString("en-US", dateOptions);
 const slug = Astro.params.slug;
 const currentUrl = `https://fek.io/blog/${slug}`;
-let ogImage = "/images/blogheadergraphic-3x.jpg";
-if (typeof cover_image === 'string') {
-	ogImage = `https://fek.io/${cover_image}`;
-} else if (cover_image && 'src' in cover_image) {
-	ogImage = `https://fek.io/${cover_image.src}`;
-}
-// ogImage = typeof cover_image === 'string' ? `https://fek.io/${cover_image?.src}` : (cover_image?.src ?? '/images/blogheadergraphic-3x.jpg'); // fallback image if no cover image
+const ogImagePath = cover_image?.src ?? url(DEFAULT_BLOG_COVER_IMAGE);
+const ogImage = new URL(ogImagePath, 'https://fek.io').href;
 const dateAsString = date.toDateString();
 const updatedDateAsString = updatedDate ? updatedDate.toDateString() : null;
 ---

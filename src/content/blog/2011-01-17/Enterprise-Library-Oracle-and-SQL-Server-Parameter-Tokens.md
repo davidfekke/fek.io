@@ -2,6 +2,7 @@
 title: "Enterprise Library Oracle and SQL Server Parameter Tokens"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./Enterprise-Library-Oracle-and-SQL-Server-Parameter-Tokens.png"
 ---
 
 

@@ -2,6 +2,7 @@
 title: "Linq presentation tomorrow at the JAXDUG .NET meeting"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./Linq-presentation-tomorrow-at-the-JAXDUG-NET-meeting.png"
 ---
 
 

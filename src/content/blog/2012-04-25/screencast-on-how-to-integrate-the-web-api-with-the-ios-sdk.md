@@ -1,8 +1,9 @@
 ---
 title: "Screencast on how to integrate the Web API with the iOS SDK"
 category: "Blog"
-tags: [Screencast,iOS,Web API,WebAPI,ASP.NET MVC]
+tags: [ Screencast, iOS, Web API, WebAPI, ASP.NET MVC ]
 date: 2012-04-25
+cover_image: "./screencast-on-how-to-integrate-the-web-api-with-the-ios-sdk.png"
 ---
 
 

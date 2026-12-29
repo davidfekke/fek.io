@@ -2,6 +2,7 @@
 title: "Playing with the Google Map API"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./Google-APIs.png"
 ---
 
 

@@ -2,6 +2,7 @@
 title: "WMF Windows fix"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./WMF-Windows-fix.png"
 ---
 
 

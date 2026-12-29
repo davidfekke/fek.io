@@ -2,6 +2,7 @@
 title: "Mercury New Media in Tampa is hiring a ColdFusion developer"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./Mercury-New-Media-in-Tampa-is-hiring-a-ColdFusion-developer.png"
 ---
 
 

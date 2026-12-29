@@ -2,6 +2,7 @@
 title: "JaxFusion meeting tonight on AIR/Flex Drag and Drop"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./JaxFusion-meeting-tonight-on-AIRFlex-Drag-and-Drop.png"
 ---
 
 

@@ -1,8 +1,9 @@
 ---
 title: "ColdFusion positions in Palm Coast, Fl"
 category: "Blog"
-tags: [ColdFusion]
+tags: [ ColdFusion ]
 date: 2011-01-17
+cover_image: "./ColdFusion-positions-in-Palm-Coast-Fl.png"
 ---
 
 

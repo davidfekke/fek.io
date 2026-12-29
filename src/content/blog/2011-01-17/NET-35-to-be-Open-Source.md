@@ -2,6 +2,7 @@
 title: ".NET 3.5 to be Open Source?"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./NET-35-to-be-Open-Source.png"
 ---
 
 

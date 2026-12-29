@@ -2,6 +2,8 @@
 title: "Vince Bonfanti speaking at the next JaxFusion meeting on Tuesday March 6th"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./Vince-Bonfanti-speaking-at-the-next-JaxFusion-meeting-on-Tuesda\
+  y-March-6th.png"
 ---
 
 

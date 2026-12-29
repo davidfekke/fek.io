@@ -2,6 +2,7 @@
 title: "StAX XML  presentation and code on fekke.com"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./StAX-XML-presentation-and-code-on-fekkecom.png"
 ---
 
 

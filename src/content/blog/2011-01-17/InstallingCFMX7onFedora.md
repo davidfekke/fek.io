@@ -2,6 +2,7 @@
 title: "Running CFMX 7 on the Fedora core"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./InstallingCFMX7onFedora.png"
 ---
 
 

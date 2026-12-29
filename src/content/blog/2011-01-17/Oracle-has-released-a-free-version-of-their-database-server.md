@@ -2,6 +2,7 @@
 title: "Oracle has released a free version of their database server"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./Oracle-has-released-a-free-version-of-their-database-server.png"
 ---
 
 

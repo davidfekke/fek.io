@@ -1,8 +1,9 @@
 ---
 title: "JaxDUG meeting tonight at LPS on SilverLight"
 category: "Blog"
-tags: [.NET,SilverLight,JAXDUG]
+tags: [ .NET, SilverLight, JAXDUG ]
 date: 2011-06-01
+cover_image: "./jaxdug-meeting-tonight-at-lps.png"
 ---
 
 

@@ -2,6 +2,7 @@
 title: "How Apollo/Flex/Flash will help Java and ASPs"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./How-ApolloFlexFlash-will-help-Java-and-ASPs.png"
 ---
 
 

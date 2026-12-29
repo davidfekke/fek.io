@@ -2,6 +2,7 @@
 title: "Flex 2 presentation at JaxFusion August 1st meeting"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./Flex-2-presentation-at-JaxFusion-August-1st-meeting.png"
 ---
 
 

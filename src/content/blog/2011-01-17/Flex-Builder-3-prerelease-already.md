@@ -2,6 +2,7 @@
 title: "Flex Builder 3 prerelease already?"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./Flex-Builder-3-prerelease-already.png"
 ---
 
 

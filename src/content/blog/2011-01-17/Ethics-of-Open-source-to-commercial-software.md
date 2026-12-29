@@ -2,6 +2,7 @@
 title: "Ethics of Open source to commercial software"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./Ethics-of-Open-source-to-commercial-software.png"
 ---
 
 

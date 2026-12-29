@@ -2,6 +2,7 @@
 title: "Fedora Core 4 ColdFusion shutdown problems"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./FedoraCore4ColdFusionshutdownproblems.png"
 ---
 
 

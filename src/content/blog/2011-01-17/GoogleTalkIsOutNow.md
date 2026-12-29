@@ -2,6 +2,7 @@
 title: "Google Talk IM Client is out, and why this is really important"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./GoogleTalkIsOutNow.png"
 ---
 
 

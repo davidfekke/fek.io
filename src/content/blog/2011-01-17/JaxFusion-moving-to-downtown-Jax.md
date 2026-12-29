@@ -2,6 +2,7 @@
 title: "JaxFusion moving to downtown Jax"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./JaxFusion-moving-to-downtown-Jax.png"
 ---
 
 

@@ -2,6 +2,7 @@
 title: "Host header files and other Dev annoyances"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./HostheaderfilesDevAnnoyances.png"
 ---
 
 

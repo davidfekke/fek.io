@@ -2,6 +2,7 @@
 title: "What is the greatest movie ever made?"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./Whatisthegreatestmovieevermade.png"
 ---
 
 

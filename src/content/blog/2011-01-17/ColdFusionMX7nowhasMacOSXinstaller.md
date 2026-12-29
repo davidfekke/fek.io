@@ -2,6 +2,7 @@
 title: "ColdFusion MX 7 now has Mac OS X installer"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./ColdFusionMX7nowhasMacOSXinstaller.png"
 ---
 
 

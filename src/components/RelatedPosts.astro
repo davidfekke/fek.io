@@ -2,7 +2,8 @@
 import { Image } from 'astro:assets';
 import { getCollection } from 'astro:content';
 import recommendations from '../data/recommendations.json';
-import { getBlogPath, getBlogSlug } from '../utils/blog';
+import { DEFAULT_BLOG_COVER_IMAGE, getBlogPath, getBlogSlug } from '../utils/blog';
+import { url } from '../utils/url';
 
 interface Props { slug: string }
 type Match = { slug: string; similarity: number };
@@ -33,7 +34,7 @@ const related = (bySlug[slug] ?? []).flatMap(match => {
                   class="related-post-image-content"
                 />
               : <img
-                  src="/images/blogheadergraphic-3x.jpg"
+                  src={url(DEFAULT_BLOG_COVER_IMAGE)}
                   alt=""
                   width="720"
                   height="405"

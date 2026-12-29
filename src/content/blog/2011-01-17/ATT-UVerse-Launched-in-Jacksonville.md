@@ -2,6 +2,7 @@
 title: "AT&T U-Verse Launched in Jacksonville"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./ATT-UVerse-Launched-in-Jacksonville.png"
 ---
 
 

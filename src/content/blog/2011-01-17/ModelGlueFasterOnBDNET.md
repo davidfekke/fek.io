@@ -2,6 +2,7 @@
 title: "Model Glue Framework much faster on BlueDragon.NET"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./ModelGlueFasterOnBDNET.png"
 ---
 
 

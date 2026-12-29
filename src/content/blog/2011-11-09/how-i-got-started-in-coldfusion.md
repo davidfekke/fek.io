@@ -1,8 +1,9 @@
 ---
 title: "How I Got Started in ColdFusion"
 category: "Blog"
-tags: [ColdFusion,ASP.NET MVC]
+tags: [ ColdFusion, ASP.NET MVC ]
 date: 2011-11-09
+cover_image: "./how-i-got-started-in-coldfusion.png"
 ---
 
 

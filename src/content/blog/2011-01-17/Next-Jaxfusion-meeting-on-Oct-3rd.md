@@ -2,6 +2,7 @@
 title: "Next Jaxfusion meeting on Oct. 3rd"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./Next-Jaxfusion-meeting-on-Oct-3rd.png"
 ---
 
 

@@ -2,6 +2,7 @@
 title: "Google calendar and Ajax"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./GoogleCalendarAndAjax.png"
 ---
 
 

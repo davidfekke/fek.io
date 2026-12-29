@@ -2,6 +2,7 @@
 title: "Getting just the XML retruned from a Web Service"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./Getting-just-the-XML-retruned-from-a-Web-Service.png"
 ---
 
 

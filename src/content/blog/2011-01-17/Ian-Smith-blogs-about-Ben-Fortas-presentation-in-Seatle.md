@@ -2,6 +2,7 @@
 title: "Ian Smith blogs about Ben Forta's presentation in Seattle"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./Ian-Smith-blogs-about-Ben-Fortas-presentation-in-Seatle.png"
 ---
 
 

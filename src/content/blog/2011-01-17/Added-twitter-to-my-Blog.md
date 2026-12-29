@@ -2,6 +2,7 @@
 title: "Added twitter to my Blog"
 category: "Blog"
 date: 2007-03-17
+cover_image: "./Added-twitter-to-my-Blog.png"
 ---
 
 

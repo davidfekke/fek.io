@@ -2,6 +2,7 @@
 title: "Serialize name value pairs into XML in SQL Server"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./Serialize-name-value-pairs-into-XML-in-SQL-Server.png"
 ---
 
 

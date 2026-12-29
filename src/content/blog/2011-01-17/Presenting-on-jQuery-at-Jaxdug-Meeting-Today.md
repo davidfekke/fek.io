@@ -2,6 +2,7 @@
 title: "Presenting on jQuery at Jaxdug Meeting Today"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./Presenting-on-jQuery-at-Jaxdug-Meeting-Today.png"
 ---
 
 

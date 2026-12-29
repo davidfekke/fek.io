@@ -2,6 +2,7 @@
 title: "NetBeans 5.0, cross platform development and Web services"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./cross-platform-development-and-Web-services.png"
 ---
 
 

@@ -2,6 +2,7 @@
 title: "Mac OS X on x86"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./MacOSXOnIntelvmware.png"
 ---
 
 

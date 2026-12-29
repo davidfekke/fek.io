@@ -2,6 +2,7 @@
 title: "Vince Bonfanti speaking at the JaxFusion meeting tonight"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./Vince-Bonfanti-speaking-at-the-JaxFusion-meeting-tonight.png"
 ---
 
 

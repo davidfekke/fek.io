@@ -2,6 +2,7 @@
 title: "Ben Forta responds to the Computerworld's shoddy journalism"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./Ben-Forta-responds-to-the-Computerworlds-shoddy-journalism.png"
 ---
 
 

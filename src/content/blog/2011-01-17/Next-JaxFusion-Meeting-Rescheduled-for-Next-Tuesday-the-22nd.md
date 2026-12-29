@@ -2,6 +2,7 @@
 title: "Next JaxFusion Meeting Rescheduled for Next Tuesday the 22nd."
 category: "Blog"
 date: 2011-01-17
+cover_image: "./Next-JaxFusion-Meeting-Rescheduled-for-Next-Tuesday-the-22nd.png"
 ---
 
 

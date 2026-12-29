@@ -2,6 +2,7 @@
 title: "Adobe Air goes 1.0 today"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./Adobe-Air-goes-10-today.png"
 ---
 
 

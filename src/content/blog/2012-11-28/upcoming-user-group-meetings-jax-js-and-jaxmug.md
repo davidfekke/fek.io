@@ -1,8 +1,9 @@
 ---
 title: "Upcoming User Group Meetings: Jax-js and JaxMUG"
 category: "Blog"
-tags: [Javascript,Jax-js,JaxMUG,MonoTouch]
+tags: [ Javascript, Jax-js, JaxMUG, MonoTouch ]
 date: 2012-11-28
+cover_image: "./upcoming-user-group-meetings-jax-js-and-jaxmug.png"
 ---
 
 

@@ -2,6 +2,7 @@
 title: "Scorpio Demo today at the JaxFusion User Group"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./Scorpio-Demo-today-at-the-JaxFusion-User-Group.png"
 ---
 
 

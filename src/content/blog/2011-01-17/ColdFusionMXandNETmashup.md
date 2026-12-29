@@ -2,6 +2,7 @@
 title: "ColdFusion MX and .NET mashup"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./ColdFusionMXandNETmashup.png"
 ---
 
 

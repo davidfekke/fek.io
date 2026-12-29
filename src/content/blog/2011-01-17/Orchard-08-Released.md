@@ -2,6 +2,7 @@
 title: "Orchard 0.8 Released"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./Orchard-08-Released.png"
 ---
 
 

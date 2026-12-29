@@ -1,8 +1,9 @@
 ---
 title: "Presentation on ASP.NET MVC3 and JQuery this Wednesday"
 category: "Blog"
-tags: [ASP.NET,ASP.NET MVC,MVC3,JQuery,JAXDUG]
+tags: [ ASP.NET, ASP.NET MVC, MVC3, JQuery, JAXDUG ]
 date: 2012-03-02
+cover_image: "./presentation-on-asp.net-mvc3-and-jquery-this-wednesday.png"
 ---
 
 

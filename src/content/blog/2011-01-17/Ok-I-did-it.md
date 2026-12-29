@@ -2,6 +2,7 @@
 title: "Ok, I did it"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./Ok-I-did-it.png"
 ---
 
 

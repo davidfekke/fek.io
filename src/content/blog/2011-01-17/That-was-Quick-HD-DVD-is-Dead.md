@@ -2,6 +2,7 @@
 title: "That was Quick, HD DVD is Dead"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./That-was-Quick-HD-DVD-is-Dead.png"
 ---
 
 

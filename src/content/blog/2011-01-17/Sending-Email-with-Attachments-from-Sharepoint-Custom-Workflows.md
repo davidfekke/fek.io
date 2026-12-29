@@ -2,6 +2,7 @@
 title: "Sending Email with Attachments from Sharepoint Custom Workflows"
 category: "Blog"
 date: 2007-08-17
+cover_image: "./Sending-Email-with-Attachments-from-Sharepoint-Custom-Workflows.png"
 ---
 
 

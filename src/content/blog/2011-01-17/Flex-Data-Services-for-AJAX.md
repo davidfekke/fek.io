@@ -2,6 +2,7 @@
 title: "Flex Data Services for AJAX"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./Flex-Data-Services-for-AJAX.png"
 ---
 
 

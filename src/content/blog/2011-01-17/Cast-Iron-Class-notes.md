@@ -2,6 +2,7 @@
 title: "Cast Iron Class notes"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./Cast-Iron-Class-notes.png"
 ---
 
 

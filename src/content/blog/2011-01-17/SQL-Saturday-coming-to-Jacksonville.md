@@ -2,6 +2,7 @@
 title: "SQL Saturday coming to Jacksonville"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./SQL-Saturday-coming-to-Jacksonville.png"
 ---
 
 

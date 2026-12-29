@@ -2,6 +2,7 @@
 title: "Oscars: You were right, I was wrong"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./OscarsFlashPollResult.png"
 ---
 
 

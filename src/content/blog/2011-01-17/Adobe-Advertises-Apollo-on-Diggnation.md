@@ -2,6 +2,7 @@
 title: "Adobe Advertises Apollo on Diggnation"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./Adobe-Advertises-Apollo-on-Diggnation.png"
 ---
 
 

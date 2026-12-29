@@ -1,8 +1,9 @@
 ---
 title: "Scott Guthrie on MVC 2 Model Validation"
 category: "Blog"
-tags: [ASP.NET MVC]
+tags: [ ASP.NET MVC ]
 date: 2011-01-19
+cover_image: "./Scott-Guthrie-on-MVC-2-Model-Validation.png"
 ---
 
 

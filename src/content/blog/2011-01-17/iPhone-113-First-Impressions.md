@@ -2,6 +2,7 @@
 title: "iPhone 1.1.3 First Impressions"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./iPhone-113-First-Impressions.png"
 ---
 
 

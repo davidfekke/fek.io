@@ -2,6 +2,7 @@
 title: "API documentation: RTFM please!"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./API-documentation-RTFM-please!.png"
 ---
 
 

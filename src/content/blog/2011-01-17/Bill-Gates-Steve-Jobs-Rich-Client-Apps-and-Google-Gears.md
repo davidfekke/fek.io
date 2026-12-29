@@ -2,6 +2,7 @@
 title: "Bill Gates, Steve Jobs, Rich Client Apps and Google Gears"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./Bill-Gates-Steve-Jobs-Rich-Client-Apps-and-Google-Gears.png"
 ---
 
 

@@ -2,6 +2,7 @@
 title: "Quote Service not working on BlueDragon.NET"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./SOAP.png"
 ---
 
 

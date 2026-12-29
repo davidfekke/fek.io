@@ -2,6 +2,7 @@
 title: "Available for Consulting"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./Available-for-Consulting.png"
 ---
 
 

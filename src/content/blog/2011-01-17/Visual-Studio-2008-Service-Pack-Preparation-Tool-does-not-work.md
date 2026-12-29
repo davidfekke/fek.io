@@ -2,6 +2,7 @@
 title: "Visual Studio 2008 Service Pack Preparation Tool does not work"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./Visual-Studio-2008-Service-Pack-Preparation-Tool-does-not-work.png"
 ---
 
 

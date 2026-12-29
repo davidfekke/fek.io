@@ -2,6 +2,7 @@
 title: "Flash developers needed in Fernandina Beach, Fl."
 category: "Blog"
 date: 2011-01-17
+cover_image: "./Flash-developers-needed-in-Fernandina-Beach-Fl.png"
 ---
 
 

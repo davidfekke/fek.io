@@ -2,6 +2,7 @@
 title: "Fixing 'unstable indexes' on Oracle 10g database servers"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./Fixing-unstable-indexes-on-Oracle-10g-database-servers.png"
 ---
 
 

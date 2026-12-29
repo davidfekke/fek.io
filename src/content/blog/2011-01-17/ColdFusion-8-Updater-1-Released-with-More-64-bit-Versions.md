@@ -2,6 +2,7 @@
 title: "ColdFusion 8 Updater 1 Released with More 64 bit Versions"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./ColdFusion-8-Updater-1-Released-with-More-64-bit-Versions.png"
 ---
 
 

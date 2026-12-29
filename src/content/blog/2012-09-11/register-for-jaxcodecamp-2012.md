@@ -2,6 +2,7 @@
 title: "Register for JaxCodeCamp 2012"
 category: "Blog"
 date: 2012-09-11
+cover_image: "./register-for-jaxcodecamp-2012.png"
 ---
 
 

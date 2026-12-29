@@ -2,6 +2,7 @@
 title: "I just got my MacBook Pro"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./I-just-got-my-MacBook-Pro.png"
 ---
 
 

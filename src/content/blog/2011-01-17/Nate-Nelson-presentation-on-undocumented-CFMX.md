@@ -2,6 +2,7 @@
 title: "Nate Nelson presentation on undocumented CFMX"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./Nate-Nelson-presentation-on-undocumented-CFMX.png"
 ---
 
 

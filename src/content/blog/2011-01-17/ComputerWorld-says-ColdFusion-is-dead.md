@@ -2,6 +2,7 @@
 title: "ComputerWorld says ColdFusion is dead!"
 category: "Blog"
 date: 2007-05-24
+cover_image: "./ComputerWorld-says-ColdFusion-is-dead.png"
 ---
 
 

@@ -2,6 +2,7 @@
 title: "I am going to the Darkside . . ."
 category: "Blog"
 date: 2011-01-17
+cover_image: "./I-am-going-to-the-Darkside-.png"
 ---
 
 

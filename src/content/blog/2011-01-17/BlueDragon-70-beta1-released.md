@@ -2,6 +2,7 @@
 title: "BlueDragon 7.0 beta1 released"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./BlueDragon-70-beta1-released.png"
 ---
 
 

@@ -2,6 +2,7 @@
 title: "TBAUG meeting to be held on Thursday"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./TBAUG-meeting-to-be-held-on-Thursday.png"
 ---
 
 

@@ -2,6 +2,7 @@
 title: "jQuery 1.4: 14 Days of jQuery"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./jQuery-14-14-Days-of-jQuery.png"
 ---
 
 January 14 –28th are the 14 days of [jQuery](http://jquery14.com/). If you are not familiar with jQuery, it is a highly popular open source Javascript framework. Microsoft is now including jQuery with new editions of Visual Studio. John Resig and other developers are giving presentations on new features that are being included with version 1.4 at the [14 days of jQuery](http://jquery14.com/) site.

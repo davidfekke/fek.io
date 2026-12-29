@@ -2,6 +2,7 @@
 title: "Ben Forta's keynote heavy on Flex"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./Ben-Fortas-keynote-heavy-on-Flex.png"
 ---
 
 

@@ -2,6 +2,7 @@
 title: "TRUNCATE_ONLY option is being deprecated in SQL Server 2007"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./TRUNCATEONLY-option-is-being-deprecated-in-SQL-Server-2007.png"
 ---
 
 

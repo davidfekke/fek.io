@@ -1,8 +1,9 @@
 ---
 title: "Presentation on new iOS 6 features for developers tomorrow at CoWorkJax"
 category: "Blog"
-tags: [iOS,iOS 6,JaxMUG,iPhone,iPad,iPod Touch]
+tags: [ iOS, iOS 6, JaxMUG, iPhone, iPad, iPod Touch ]
 date: 2012-10-29
+cover_image: "./presentation-on-new-ios-6-features-tomorrow.png"
 ---
 
 

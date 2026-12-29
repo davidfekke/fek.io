@@ -2,6 +2,7 @@
 title: "CFCs ease adoption of C#"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./CFCs-ease-adoption-of-CSharp.png"
 ---
 
 

@@ -2,6 +2,7 @@
 title: "The reports of my demise have been greatly exaggerated"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./Thereportsofmydemisehavebeengreatlyexaggerated.png"
 ---
 
 

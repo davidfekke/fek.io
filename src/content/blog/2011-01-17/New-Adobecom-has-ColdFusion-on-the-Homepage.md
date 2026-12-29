@@ -2,6 +2,7 @@
 title: "New Adobe.com has ColdFusion on the Homepage"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./New-Adobecom-has-ColdFusion-on-the-Homepage.png"
 ---
 
 

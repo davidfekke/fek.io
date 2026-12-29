@@ -1,8 +1,9 @@
 ---
 title: "I Will Be Doing a Presentation on the Latest .NET Goodies at JAXDUG"
 category: "Blog"
-tags: [JAXDUG,.NET,NuGet,MVC]
+tags: [ JAXDUG, .NET, NuGet, MVC ]
 date: 2011-04-07
+cover_image: "./i-will-doing-a-presentation-on-the-latest-.net-goodies-at-jaxdug.png"
 ---
 
  

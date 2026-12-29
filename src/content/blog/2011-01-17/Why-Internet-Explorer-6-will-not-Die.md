@@ -2,6 +2,7 @@
 title: "Why Internet Explorer 6 will not Die"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./Why-Internet-Explorer-6-will-not-Die.png"
 ---
 
 

@@ -2,6 +2,7 @@
 title: "Auto Documenting SQL Server 2005 Stored Procedures"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./Auto-Documenting-SQL-Server-2005-Stored-Procedures.png"
 ---
 
 

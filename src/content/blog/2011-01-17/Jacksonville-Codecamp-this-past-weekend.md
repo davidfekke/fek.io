@@ -2,6 +2,7 @@
 title: "Jacksonville Codecamp this past weekend"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./Jacksonville-Codecamp-this-past-weekend.png"
 ---
 
 

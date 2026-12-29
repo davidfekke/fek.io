@@ -2,6 +2,7 @@
 title: "Microsoft: Update Your Documentation in Your SDKs"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./Microsoft-Update-Your-Documentation-in-Your-SDKs.png"
 ---
 
 

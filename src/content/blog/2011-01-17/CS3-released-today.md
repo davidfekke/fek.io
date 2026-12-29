@@ -2,6 +2,7 @@
 title: "CS3 released today"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./CS3-released-today.png"
 ---
 
 

@@ -2,6 +2,7 @@
 title: "The rest of my Oscar picks"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./Oscarpicks2006continued.png"
 ---
 
 

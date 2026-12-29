@@ -1,8 +1,9 @@
 ---
 title: "ASP.NET View Helper presentation tomorrow at JAXDUG"
 category: "Blog"
-tags: [NET]
+tags: [ NET ]
 date: 2011-01-17
+cover_image: "./ASPNET-View-Helper-presentation-tomorrow-at-JAXDUG.png"
 ---
 
 

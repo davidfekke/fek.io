@@ -2,6 +2,7 @@
 title: "Adobe open sources Flash avm2 to Mozilla organization"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./Adobe-open-sources-Flash-avm2-to-Mozilla-organization.png"
 ---
 
 

@@ -2,6 +2,7 @@
 title: "Does ColdFusion need 64 bit Support? Short answer: Yes!"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./Does-ColdFusion-need-64-bit-Support-Short-answer-Yes.png"
 ---
 
 

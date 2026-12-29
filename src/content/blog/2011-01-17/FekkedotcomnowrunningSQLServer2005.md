@@ -2,6 +2,7 @@
 title: "Fekke.com now running SQL Server 2005"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./FekkedotcomnowrunningSQLServer2005.png"
 ---
 
 

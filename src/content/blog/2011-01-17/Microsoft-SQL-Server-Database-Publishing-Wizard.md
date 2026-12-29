@@ -2,6 +2,7 @@
 title: "Microsoft SQL Server Database Publishing Wizard"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./Microsoft-SQL-Server-Database-Publishing-Wizard.png"
 ---
 
 

@@ -2,6 +2,7 @@
 title: "Steve Robinson and Brian Merrill now on the Sunshine Drenchy Podcast"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./Steve-Robinson-and-Brian-Merrill-now-on-the-Sunshine-Drenchy-Podcast.png"
 ---
 
 

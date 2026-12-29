@@ -2,6 +2,7 @@
 title: "Microsoft Yahoo Hostile Takeover"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./Microsoft-Yahoo-Hostile-Takeover.png"
 ---
 
 

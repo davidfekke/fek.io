@@ -2,6 +2,7 @@
 title: "iPod Nano day One"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./iPodNanodayOne.png"
 ---
 
 

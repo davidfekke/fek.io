@@ -2,6 +2,7 @@
 title: "Consuming ColdFusion Web Services in Microsoft InfoPath"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./Consuming-ColdFusion-Web-Services-in-Microsoft-InfoPath.png"
 ---
 
 

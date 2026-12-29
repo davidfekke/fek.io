@@ -2,6 +2,7 @@
 title: "What Jar files do I need to use Stax?"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./What-Jar-files-do-I-need-to-use-Stax.png"
 ---
 
 

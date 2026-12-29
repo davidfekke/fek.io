@@ -2,6 +2,7 @@
 title: "XML will be the topic at the next JaxFusion User Group meeting"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./XML-will-be-the-topic-at-the-next-JaxFusion-User-Group-meeting.png"
 ---
 
 

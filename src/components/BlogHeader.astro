@@ -1,13 +1,14 @@
 ---
+import { DEFAULT_BLOG_COVER_IMAGE } from '../utils/blog';
 import { url } from '../utils/url';
 
 type Props = {
 	title?: string;
-	coverImage?: any;
+	coverImage?: string | { src: string };
 }
 
 const title = Astro.props.title || 'FEK.IO';
-const coverImage = Astro.props.coverImage || '/mooney-3x.jpg';
+const coverImage = Astro.props.coverImage || DEFAULT_BLOG_COVER_IMAGE;
 const coverImageSrc =
 	typeof coverImage === 'string' ? url(coverImage) : coverImage.src;
 const headerStyle = `mb-50px`;

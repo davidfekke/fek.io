@@ -2,6 +2,7 @@
 title: "Java on Mac OS X: The Silence is deafening"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./Java-on-Mac-OS-X-The-Silence-is-deafening.png"
 ---
 
 

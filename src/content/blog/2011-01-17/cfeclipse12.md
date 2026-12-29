@@ -2,6 +2,7 @@
 title: "cfeclipse updated to version 1.2"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./cfeclipse12.png"
 ---
 
 

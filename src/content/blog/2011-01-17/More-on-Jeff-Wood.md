@@ -2,6 +2,7 @@
 title: "More on Jeff Wood"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./More-on-Jeff-Wood.png"
 ---
 
 

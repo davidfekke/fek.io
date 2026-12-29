@@ -2,6 +2,7 @@
 title: "Jacksonville - North East Florida CFUG Meeting this Tuesday"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./Jacksonville-North-East-Florida-CFUG-Meeting-this-Tuesday.png"
 ---
 
 

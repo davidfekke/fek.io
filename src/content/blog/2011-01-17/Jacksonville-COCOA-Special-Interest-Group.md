@@ -2,6 +2,7 @@
 title: "Jacksonville COCOA Special Interest Group"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./Jacksonville-COCOA-Special-Interest-Group.png"
 ---
 
 

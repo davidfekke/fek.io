@@ -2,6 +2,7 @@
 title: "Bulk transformations in SQL Server"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./BulktransformationsinSQLServer.png"
 ---
 
 

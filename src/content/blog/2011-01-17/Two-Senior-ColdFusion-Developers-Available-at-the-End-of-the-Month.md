@@ -2,6 +2,7 @@
 title: "Two Senior ColdFusion Developers Available at the End of the Month"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./Two-Senior-ColdFusion-Developers-Available-at-the-End-of-the-Month.png"
 ---
 
 

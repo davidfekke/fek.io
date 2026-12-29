@@ -2,6 +2,7 @@
 title: "Hal Helms Jeff Peter's podcast"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./Helmsandpetersdotcom.png"
 ---
 
 

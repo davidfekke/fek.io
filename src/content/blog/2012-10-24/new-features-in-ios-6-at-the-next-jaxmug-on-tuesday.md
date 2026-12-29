@@ -1,8 +1,9 @@
 ---
 title: "New Features in iOS 6 at the next JaxMUG on Tuesday"
 category: "Blog"
-tags: [iOS,JaxMUG,Objective-C,Obj-C]
+tags: [ iOS, JaxMUG, Objective-C, Obj-C ]
 date: 2012-10-24
+cover_image: "./new-features-in-ios-6-at-the-next-jaxmug-on-tuesday.png"
 ---
 
 

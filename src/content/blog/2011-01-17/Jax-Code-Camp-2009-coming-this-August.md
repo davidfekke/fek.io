@@ -2,6 +2,7 @@
 title: "Jax Code Camp 2009 coming this August"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./Jax-Code-Camp-2009-coming-this-August.png"
 ---
 
 

@@ -2,6 +2,7 @@
 title: "CDs infected with the Sony-BMG RootKit"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./CDs-infected-with-the-Sony-BMG-RootKit.png"
 ---
 
 

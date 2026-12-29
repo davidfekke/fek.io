@@ -2,6 +2,7 @@
 title: "Bruce Chizen likes the developer community"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./Bruce-Chizen-likes-the-developer-community.png"
 ---
 
 

@@ -2,6 +2,7 @@
 title: "Congratulations to Apple for turning 30"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./Congratulations-to-Apple-for-turning-30.png"
 ---
 
 

@@ -2,6 +2,7 @@
 title: "Jacksonville SQL Server 2008 Launch this Friday"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./Jacksonville-SQL-Server-2008-Launch-this-Friday.png"
 ---
 
 

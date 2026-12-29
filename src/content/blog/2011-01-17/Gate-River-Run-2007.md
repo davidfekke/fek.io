@@ -2,6 +2,7 @@
 title: "Gate River Run 2007"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./Gate-River-Run-2007.png"
 ---
 
 

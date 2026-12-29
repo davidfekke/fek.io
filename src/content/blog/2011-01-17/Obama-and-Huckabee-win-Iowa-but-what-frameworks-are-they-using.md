@@ -2,6 +2,7 @@
 title: "Obama and Huckabee win Iowa, but what frameworks are they using"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./Obama-and-Huckabee-win-Iowa-but-what-frameworks-are-they-using.png"
 ---
 
 

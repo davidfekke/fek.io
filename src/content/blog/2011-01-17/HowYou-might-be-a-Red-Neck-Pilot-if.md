@@ -2,6 +2,7 @@
 title: "HowYou might be a Red Neck Pilot if"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./HowYou-might-be-a-Red-Neck-Pilot-if.png"
 ---
 
 

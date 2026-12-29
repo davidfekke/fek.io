@@ -2,6 +2,7 @@
 title: "Branch target offset too large for short?"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./Branch-target-offset-too-large-for-short.png"
 ---
 
 

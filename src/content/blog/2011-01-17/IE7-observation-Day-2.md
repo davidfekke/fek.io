@@ -2,6 +2,7 @@
 title: "IE7 observation: Day 2"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./IE7-observation-Day-2.png"
 ---
 
 

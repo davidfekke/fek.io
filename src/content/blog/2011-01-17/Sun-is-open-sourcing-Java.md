@@ -2,6 +2,7 @@
 title: "Sun is open sourcing Java"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./Sun-is-open-sourcing-Java.png"
 ---
 
 

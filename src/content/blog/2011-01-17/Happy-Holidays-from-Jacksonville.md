@@ -2,6 +2,7 @@
 title: "Happy Holidays from Jacksonville"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./Happy-Holidays-from-Jacksonville.png"
 ---
 
 

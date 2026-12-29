@@ -2,6 +2,7 @@
 title: "Beware of hosting providers without server admins"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./Beware-of-hosting-providers-without-server-admins.png"
 ---
 
 

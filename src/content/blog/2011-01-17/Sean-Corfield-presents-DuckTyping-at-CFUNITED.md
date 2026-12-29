@@ -2,6 +2,7 @@
 title: "Sean Corfield presents Duck-Typing at CFUNITED"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./Sean-Corfield-presents-DuckTyping-at-CFUNITED.png"
 ---
 
 

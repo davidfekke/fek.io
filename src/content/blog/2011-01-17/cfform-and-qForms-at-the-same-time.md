@@ -2,6 +2,7 @@
 title: "cfform and qForms at the same time"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./cfform-and-qForms-at-the-same-time.png"
 ---
 
 

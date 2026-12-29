@@ -2,6 +2,7 @@
 title: "Dave Ross presentation on ColdSpring"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./Dave-Ross-presentation-on-ColdSpring.png"
 ---
 
 

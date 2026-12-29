@@ -2,6 +2,7 @@
 title: "My New  Blog"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./My-New-Blog.png"
 ---
 
 

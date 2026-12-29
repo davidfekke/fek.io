@@ -2,6 +2,7 @@
 title: "File Watcher Event gateway CFC for Jpeg thumbnail resizing"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./FileWatcherEventgatewayCFCforJpegthumbnailresizing.png"
 ---
 
 

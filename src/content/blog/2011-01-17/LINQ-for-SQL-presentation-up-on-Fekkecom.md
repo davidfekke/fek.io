@@ -2,6 +2,7 @@
 title: "LINQ for SQL presentation up on Fekke.com"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./LINQ-for-SQL-presentation-up-on-Fekkecom.png"
 ---
 
 

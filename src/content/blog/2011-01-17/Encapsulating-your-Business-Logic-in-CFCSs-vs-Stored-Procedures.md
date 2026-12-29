@@ -2,6 +2,7 @@
 title: "Encapsulating your Business Logic in CFCs vs Stored Procedures"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./Encapsulating-your-Business-Logic-in-CFCSs-vs-Stored-Procedures.png"
 ---
 
 

@@ -2,6 +2,7 @@
 title: "JaxFusion meeting tomorrow on CFMX 7 Reporting"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./JaxFusion-meeting-tomorrow-on-CFMX-7-Reporting.png"
 ---
 
 

@@ -2,6 +2,7 @@
 title: "Microsoft adds Dynamic Language Runtime support to .NET"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./Microsoft-adds-Dynamic-Language-Runtime-support-to-NET.png"
 ---
 
 

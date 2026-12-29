@@ -2,6 +2,7 @@
 title: "JaxFusion Roundtable meeting last night"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./JaxFusion-Roundtable-meeting-last-night.png"
 ---
 
 

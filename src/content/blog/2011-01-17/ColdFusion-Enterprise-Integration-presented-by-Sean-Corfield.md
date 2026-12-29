@@ -2,6 +2,7 @@
 title: "ColdFusion Enterprise Integration presented by Sean Corfield at MAX"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./ColdFusion-Enterprise-Integration-presented-by-Sean-Corfield.png"
 ---
 
 

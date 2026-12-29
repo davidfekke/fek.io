@@ -2,6 +2,7 @@
 title: "Adobe has released ColdFusion 8"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./Adobe-has-released-ColdFusion-8.png"
 ---
 
 

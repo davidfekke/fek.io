@@ -2,6 +2,7 @@
 title: "Fekke.com now on MXNA"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./MXNA.png"
 ---
 
 

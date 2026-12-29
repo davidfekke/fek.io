@@ -2,6 +2,7 @@
 title: "Ben Forta coming to Speak at Tampa Adobe User Group"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./Ben-Forta-coming-to-Speak-at-Tampa-Adobe-User-Group.png"
 ---
 
 

@@ -1,8 +1,9 @@
 ---
 title: "Nice Piece on UNF Game and Mobile Development Program"
 category: "Blog"
-tags: [Misc]
+tags: [ Misc ]
 date: 2011-01-17
+cover_image: "./Nice-Piece-on-UNF-Game-and-Mobile-Development-Program.png"
 ---
 
 

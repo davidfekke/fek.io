@@ -2,6 +2,7 @@
 title: "Adobe pulls out all the stops"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./Adobe-pulls-out-all-the-stops.png"
 ---
 
 

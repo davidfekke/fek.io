@@ -1,8 +1,9 @@
 ---
 title: "First JaxMUG meeting next Thursday June 21st."
 category: "Blog"
-tags: [JaxMUG,iOS,iPhone,iPad,Android,Mobile]
+tags: [ JaxMUG, iOS, iPhone, iPad, Android, Mobile ]
 date: 2012-06-12
+cover_image: "./first-jaxmug-meeting-next-thursday.png"
 ---
 
 

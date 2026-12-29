@@ -1,8 +1,9 @@
 ---
 title: "Jax Code Camp Sessions Times have been Posted"
 category: "Blog"
-tags: [.NET,JaxCodeCamp]
+tags: [ .NET, JaxCodeCamp ]
 date: 2011-08-26
+cover_image: "./jax-code-camp-sessions-times-have-been-posted.png"
 ---
 
 

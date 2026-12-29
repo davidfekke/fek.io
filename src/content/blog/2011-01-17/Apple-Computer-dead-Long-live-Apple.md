@@ -2,6 +2,7 @@
 title: "Apple Computer dead? Long live Apple."
 category: "Blog"
 date: 2011-01-17
+cover_image: "./Apple-Computer-dead-Long-live-Apple.png"
 ---
 
 

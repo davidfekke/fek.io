@@ -1,8 +1,9 @@
 ---
 title: "ASP.NET MVC 3 (Preview 1) Released"
 category: "Blog"
-tags: [Unity]
+tags: [ Unity ]
 date: 2011-01-17
+cover_image: "./ASPNET-MVC-3-(Preview-1)-Released.png"
 ---
 
 

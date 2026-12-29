@@ -1,8 +1,9 @@
 ---
 title: "CF9 Web Application Construction Kit Volume 1 Out Now"
 category: "Blog"
-tags: [ColdFusion]
+tags: [ ColdFusion ]
 date: 2011-01-17
+cover_image: "./CF9-Web-Application-Construction-Kit-Volume-1-Out-Now.png"
 ---
 
 

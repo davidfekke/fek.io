@@ -2,6 +2,7 @@
 title: "Flex to be Open Sourced"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./Flex-to-be-Open-Sourced.png"
 ---
 
 

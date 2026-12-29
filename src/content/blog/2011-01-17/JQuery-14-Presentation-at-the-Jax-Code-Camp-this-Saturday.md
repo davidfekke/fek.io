@@ -1,8 +1,9 @@
 ---
 title: "JQuery 1.4 Presentation at the Jax Code Camp this Saturday"
 category: "Blog"
-tags: [Microsoft]
+tags: [ Microsoft ]
 date: 2011-01-17
+cover_image: "./JQuery-14-Presentation-at-the-Jax-Code-Camp-this-Saturday.png"
 ---
 
 

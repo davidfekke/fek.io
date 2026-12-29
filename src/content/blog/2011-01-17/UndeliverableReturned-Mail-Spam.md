@@ -2,6 +2,7 @@
 title: "Undeliverable/Returned Mail Spam"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./UndeliverableReturned-Mail-Spam.png"
 ---
 
 

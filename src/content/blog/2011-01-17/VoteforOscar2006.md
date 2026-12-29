@@ -2,6 +2,7 @@
 title: "Vote for who you think should win the Oscar for Best Picture"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./VoteforOscar2006.png"
 ---
 
 

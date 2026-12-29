@@ -1,8 +1,20 @@
 ---
 title: "5 Days until Jacksonville Code Camp 2012"
 category: "Blog"
-tags: [jaxcodecamp2012,Objective-C,iOS,iPhone,iPad,iPod Touch,.NET,C#,Java]
+tags:
+  [
+    jaxcodecamp2012,
+    Objective-C,
+    iOS,
+    iPhone,
+    iPad,
+    iPod Touch,
+    .NET,
+    C#,
+    Java
+  ]
 date: 2012-10-01
+cover_image: "./5-days-until-jacksonville-code-camp-2012.png"
 ---
 
 

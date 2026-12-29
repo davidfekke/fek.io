@@ -2,6 +2,7 @@
 title: "Damon Cooper on new CFMX 7.0.1 features"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./Damon-Cooper-on-new-CFMX-701-features.png"
 ---
 
 

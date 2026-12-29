@@ -2,6 +2,7 @@
 title: "Flex Builder 2 on the Mac"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./Flex-Builder-2-on-the-Mac.png"
 ---
 
 

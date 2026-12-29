@@ -2,6 +2,7 @@
 title: "SouthWest Signal Needs ColdFusion Developer"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./SouthWest-Signal-Needs-ColdFusion-Developer.png"
 ---
 
 

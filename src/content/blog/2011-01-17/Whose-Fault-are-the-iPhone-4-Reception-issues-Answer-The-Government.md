@@ -1,8 +1,9 @@
 ---
 title: "Whose Fault are the iPhone 4 Reception issues;  Answer: The Government"
 category: "Blog"
-tags: [ATampT]
+tags: [ ATampT ]
 date: 2011-01-17
+cover_image: "./Whose-Fault-are-the-iPhone-4-Reception-issues-Answer-The-Government.png"
 ---
 
 

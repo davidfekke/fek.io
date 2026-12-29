@@ -2,6 +2,7 @@
 title: "Two New Powerpoint Presentations Added to my Main Site"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./Two-New-Powerpoint-Presentations-Added-to-my-Main-Site.png"
 ---
 
 

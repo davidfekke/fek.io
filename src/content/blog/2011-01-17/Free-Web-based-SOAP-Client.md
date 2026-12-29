@@ -2,6 +2,7 @@
 title: "Free Web based SOAP Client"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./Free-Web-based-SOAP-Client.png"
 ---
 
 

@@ -2,6 +2,7 @@
 title: "ASP .NET MVC framework presentation at May 5th JAXDUG meeting"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./ASP-NET-MVC-framework-presentation-at-May-5th-JAXDUG-meeting.png"
 ---
 
 

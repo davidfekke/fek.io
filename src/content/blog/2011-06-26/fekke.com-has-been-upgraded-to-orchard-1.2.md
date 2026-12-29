@@ -1,8 +1,9 @@
 ---
 title: "Fekke.com has been upgraded to Orchard 1.2"
 category: "Blog"
-tags: [orchard,MVC,.NET]
+tags: [ orchard, MVC, .NET ]
 date: 2011-06-26
+cover_image: "./fekke.com-has-been-upgraded-to-orchard-1.2.png"
 ---
 
 

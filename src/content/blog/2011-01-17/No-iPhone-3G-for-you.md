@@ -2,6 +2,7 @@
 title: "No iPhone 3G for you"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./No-iPhone-3G-for-you.png"
 ---
 
 

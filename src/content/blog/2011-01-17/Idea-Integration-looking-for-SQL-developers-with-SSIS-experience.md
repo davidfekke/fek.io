@@ -2,6 +2,7 @@
 title: "Idea Integration looking for SQL developers with SSIS experience"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./Idea-Integration-looking-for-SQL-developers-with-SSIS-experience.png"
 ---
 
 

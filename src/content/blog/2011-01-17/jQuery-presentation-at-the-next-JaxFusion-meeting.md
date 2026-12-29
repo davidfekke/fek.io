@@ -2,6 +2,7 @@
 title: "jQuery presentation at the next JaxFusion meeting"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./jQuery-presentation-at-the-next-JaxFusion-meeting.png"
 ---
 
 

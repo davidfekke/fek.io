@@ -2,6 +2,7 @@
 title: "SAP ABAP will not generate Proxy to ColdFusion SOAP Web Service"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./SAPABAPwillnotgenerateProxytoColdFusionSOAPWebService.png"
 ---
 
 

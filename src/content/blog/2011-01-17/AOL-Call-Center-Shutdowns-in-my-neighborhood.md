@@ -2,6 +2,7 @@
 title: "AOL Call Center Shutdowns in my neighborhood"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./AOL-Call-Center-Shutdowns-in-my-neighborhood.png"
 ---
 
 

@@ -2,6 +2,7 @@
 title: "JaxFusion meeting tonight on Flex/Air ColdFusion integration"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./JaxFusion-meeting-tonight-on-FlexAir-ColdFusion-integration.png"
 ---
 
 

@@ -2,6 +2,7 @@
 title: "Tim Buntel is back at Adobe"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./Tim-Buntel-is-back-at-Adobe.png"
 ---
 
 

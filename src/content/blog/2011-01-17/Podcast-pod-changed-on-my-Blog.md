@@ -2,6 +2,7 @@
 title: "Podcast pod changed on my Blog"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./Podcast-pod-changed-on-my-Blog.png"
 ---
 
 

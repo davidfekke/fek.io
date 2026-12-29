@@ -2,6 +2,7 @@
 title: "Converting Image files in InfoPath to gifs once submitted"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./Converting-Image-files-in-InfoPath-to-gifs-once-submitted.png"
 ---
 
 

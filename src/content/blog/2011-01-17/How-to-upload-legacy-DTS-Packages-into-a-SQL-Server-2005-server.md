@@ -2,6 +2,7 @@
 title: "How to upload legacy DTS Packages into a SQL Server 2005 server"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./How-to-upload-legacy-DTS-Packages-into-a-SQL-Server-2005-server.png"
 ---
 
 

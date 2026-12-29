@@ -2,6 +2,7 @@
 title: "SQL Saturday registration almost capped"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./SQL-Saturday-registration-almost-capped.png"
 ---
 
 

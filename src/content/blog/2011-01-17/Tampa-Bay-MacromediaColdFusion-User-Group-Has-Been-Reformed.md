@@ -2,6 +2,7 @@
 title: "Tampa Bay Macromedia/ColdFusion User Group Has Been Reformed"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./Tampa-Bay-MacromediaColdFusion-User-Group-Has-Been-Reformed.png"
 ---
 
 

@@ -2,6 +2,7 @@
 title: "Wikipedia moving from the Bay area to the other Bay Area"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./Wikipedia-moving-from-the-Bay-area-to-the-other-Bay-Area.png"
 ---
 
 

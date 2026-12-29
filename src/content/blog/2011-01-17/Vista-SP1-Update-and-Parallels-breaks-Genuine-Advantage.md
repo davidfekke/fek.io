@@ -2,6 +2,7 @@
 title: "Vista SP1 Update and Parallels breaks Genuine Advantage"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./Vista-SP1-Update-and-Parallels-breaks-Genuine-Advantage.png"
 ---
 
 

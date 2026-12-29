@@ -2,6 +2,7 @@
 title: "Duck typing is not about performance"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./Duck-typing-is-not-about-performance.png"
 ---
 
 

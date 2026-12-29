@@ -2,6 +2,7 @@
 title: "Computerworld, Is ColdFusion Dead, lets analyze the facts"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./Computerworld-Is-ColdFusion-Dead-lets-analyze-the-facts.png"
 ---
 
 

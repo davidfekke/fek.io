@@ -2,6 +2,7 @@
 title: "Jason Delmore shows off ColdFusion MX 8 features"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./Jason-Delmore-shows-off-ColdFusion-MX-8-features.png"
 ---
 
 

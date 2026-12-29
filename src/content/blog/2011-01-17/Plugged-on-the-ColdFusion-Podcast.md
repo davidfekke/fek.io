@@ -2,6 +2,7 @@
 title: "Plugged on the ColdFusion Podcast"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./Plugged-on-the-ColdFusion-Podcast.png"
 ---
 
 

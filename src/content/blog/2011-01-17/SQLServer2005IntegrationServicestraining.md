@@ -2,6 +2,7 @@
 title: "SQL Server 2005 Integration Services training"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./SQLServer2005IntegrationServicestraining.png"
 ---
 
 

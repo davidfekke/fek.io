@@ -2,6 +2,7 @@
 title: "Next JaxFusion meeting at Dave and Busters"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./Next-JaxFusion-meeting-at-Dave-and-Busters-2.png"
 ---
 
 

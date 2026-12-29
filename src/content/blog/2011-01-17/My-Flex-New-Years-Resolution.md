@@ -2,6 +2,7 @@
 title: "My Flex New Year's Resolution"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./My-Flex-New-Years-Resolution.png"
 ---
 
 

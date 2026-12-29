@@ -2,6 +2,7 @@
 title: "Microsoft now have their own version of Eclipse"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./Microsoft-now-have-their-own-version-of-Eclipse.png"
 ---
 
 

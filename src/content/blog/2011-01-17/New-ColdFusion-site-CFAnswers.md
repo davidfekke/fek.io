@@ -2,6 +2,7 @@
 title: "New ColdFusion site CFAnswers"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./New-ColdFusion-site-CFAnswers.png"
 ---
 
 

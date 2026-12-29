@@ -2,6 +2,7 @@
 title: "Using Microsoft Sharepoint Business Data Catalog (BDC) with Web Services"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./Using-Microsoft-Sharepoint-Business-Data-Catalog-BDC-with-Web-Services.png"
 ---
 
 

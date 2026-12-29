@@ -2,6 +2,7 @@
 title: "Cffile file error shows wrong attribute as cause"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./Cffile-file-error-shows-wrong-attribute-as-cause.png"
 ---
 
 

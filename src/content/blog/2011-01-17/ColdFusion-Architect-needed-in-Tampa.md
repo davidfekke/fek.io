@@ -2,6 +2,7 @@
 title: "ColdFusion Architect needed in Tampa"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./ColdFusion-Architect-needed-in-Tampa.png"
 ---
 
 

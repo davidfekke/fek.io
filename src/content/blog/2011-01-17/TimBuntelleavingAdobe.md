@@ -2,6 +2,7 @@
 title: "Tim Buntel leaving Adobe"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./TimBuntelleavingAdobe.png"
 ---
 
 

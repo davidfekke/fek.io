@@ -1,7 +1,10 @@
 ---
-title: "Sharepoint Workflow and the System.ArgumentNullException when referenceing the WorkflowProperties"
+title: "Sharepoint Workflow and the System.ArgumentNullException when
+  referenceing the WorkflowProperties"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./Sharepoint-Workflow-and-the-SystemArgumentNullException-when-re\
+  ferenceing-the-WorkflowProperties.png"
 ---
 
 

@@ -2,6 +2,7 @@
 title: "Microsoft SQL Server 2005 running on Mac OS X"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./Microsoft-SQL-Server-2005-running-on-Mac-OS-X.png"
 ---
 
 

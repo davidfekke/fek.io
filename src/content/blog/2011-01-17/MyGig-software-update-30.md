@@ -2,6 +2,7 @@
 title: "MyGig software update 3.0"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./MyGig-software-update-30.png"
 ---
 
  I recently received a software update for my MyGig audio navigation system in my Dodge. I am still getting used to the idea of giving my car software updates.

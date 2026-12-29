@@ -1,8 +1,9 @@
 ---
 title: "I am on the Local News, and it was not Perp Walk"
 category: "Blog"
-tags: [Misc]
+tags: [ Misc ]
 date: 2011-01-17
+cover_image: "./I-am-on-the-Local-News-and-it-was-not-Perp-Walk.png"
 ---
 
 

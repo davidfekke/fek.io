@@ -2,6 +2,7 @@
 title: "Old and Busted: 32 bit hardware; New Hotness 64 bit hardware"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./Old-and-Busted-32-bit-hardware-New-Hotness-64-bit-hardware.png"
 ---
 
 

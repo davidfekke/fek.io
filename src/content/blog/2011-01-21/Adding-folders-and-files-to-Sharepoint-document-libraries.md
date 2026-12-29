@@ -2,6 +2,7 @@
 title: "Adding folders and files to Sharepoint document libraries"
 category: "Blog"
 date: 2011-01-21
+cover_image: "./Adding-folders-and-files-to-Sharepoint-document-libraries.png"
 ---
 
 

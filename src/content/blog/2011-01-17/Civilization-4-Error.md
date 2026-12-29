@@ -2,6 +2,7 @@
 title: "Civilization 4 Error"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./Civilization-4-Error.png"
 ---
 
 

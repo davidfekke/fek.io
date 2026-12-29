@@ -2,6 +2,7 @@
 title: "A lot of content available for XML presentation"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./A-lot-of-content-available-for-XML-presentation.png"
 ---
 
 

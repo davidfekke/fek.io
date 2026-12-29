@@ -2,6 +2,7 @@
 title: "World Cup Observations"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./World-Cup-Observations.png"
 ---
 
 

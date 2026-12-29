@@ -2,6 +2,7 @@
 title: "iPhone Presentation up on he main site"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./iPhone-Presentation-up-on-he-main-site.png"
 ---
 
 

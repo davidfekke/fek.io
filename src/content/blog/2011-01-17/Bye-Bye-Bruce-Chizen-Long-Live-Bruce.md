@@ -2,6 +2,7 @@
 title: "Bye Bye Bruce Chizen, Long Live Bruce!"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./Bye-Bye-Bruce-Chizen-Long-Live-Bruce.png"
 ---
 
 

@@ -2,6 +2,7 @@
 title: "File Explorer changes in CFEclipse causes problems in Flex Builder"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./File-Explorer-changes-in-CFEclipse-causes-problems-in-Flex-Builder.png"
 ---
 
 

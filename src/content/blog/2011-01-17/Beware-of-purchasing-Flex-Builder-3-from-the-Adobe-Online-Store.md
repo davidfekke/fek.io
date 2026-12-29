@@ -2,6 +2,7 @@
 title: "Beware of purchasing Flex Builder 3 from the Adobe Online Store"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./Beware-of-purchasing-Flex-Builder-3-from-the-Adobe-Online-Store.png"
 ---
 
 

@@ -2,6 +2,7 @@
 title: "Flex Data Services now LiveCycle Data Services"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./Flex-Data-Services-now-LiveCycle-Data-Services.png"
 ---
 
 

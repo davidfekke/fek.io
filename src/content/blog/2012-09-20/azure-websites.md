@@ -1,8 +1,9 @@
 ---
 title: "Azure Websites"
 category: "Blog"
-tags: [Azure,ASP.NET,.NET,ASP.NET MVC,PHP,Node.js]
+tags: [ Azure, ASP.NET, .NET, ASP.NET MVC, PHP, Node.js ]
 date: 2012-09-20
+cover_image: "./azure-websites.png"
 ---
 
 

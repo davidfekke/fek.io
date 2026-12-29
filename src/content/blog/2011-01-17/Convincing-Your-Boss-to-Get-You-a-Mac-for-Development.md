@@ -2,6 +2,7 @@
 title: "Convincing Your Boss to Get You a Mac for Development"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./Convincing-Your-Boss-to-Get-You-a-Mac-for-Development.png"
 ---
 
 

@@ -2,6 +2,7 @@
 title: "Jacksonville Code Camp sessions updated"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./Jacksonville-Code-Camp-sessions-updated.png"
 ---
 
 

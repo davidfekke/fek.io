@@ -1,8 +1,9 @@
 ---
 title: "How not to Protest 101"
 category: "Blog"
-tags: [Legal]
+tags: [ Legal ]
 date: 2011-01-17
+cover_image: "./How-not-to-Protest-101.png"
 ---
 
 

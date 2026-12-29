@@ -2,6 +2,7 @@
 title: "Make SOAP based Web service calls with Spry"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./Make-SOAP-based-Web-service-calls-with-Spry.png"
 ---
 
 

@@ -2,6 +2,7 @@
 title: "The trainwreck is over, Blu-ray and HDDVD together"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./The-trainwreck-is-over-Bluray-and-HDDVD-together.png"
 ---
 
 

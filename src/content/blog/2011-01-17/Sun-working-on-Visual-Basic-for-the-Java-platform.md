@@ -2,6 +2,7 @@
 title: "Sun working on Visual Basic for the Java platform"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./Sun-working-on-Visual-Basic-for-the-Java-platform.png"
 ---
 
 

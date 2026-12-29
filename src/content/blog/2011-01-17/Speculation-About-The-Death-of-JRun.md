@@ -2,6 +2,7 @@
 title: "Speculation About The Death of JRun"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./Speculation-About-The-Death-of-JRun.png"
 ---
 
 

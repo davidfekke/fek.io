@@ -1,8 +1,9 @@
 ---
 title: "ASP.NET MVC 3 PowerPoint Presentation and Notes from Jax Code Camp"
 category: "Blog"
-tags: [ASP.NET MVC,JaxCodeCamp]
+tags: [ ASP.NET MVC, JaxCodeCamp ]
 date: 2011-08-27
+cover_image: "./asp.net-mvc-3-powerpoint-presentation-and-notes-from-jax-code-camp.png"
 ---
 
 

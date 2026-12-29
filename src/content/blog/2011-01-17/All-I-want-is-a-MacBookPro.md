@@ -2,6 +2,7 @@
 title: "All I want is a MacBookPro"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./All-I-want-is-a-MacBookPro.png"
 ---
 
 

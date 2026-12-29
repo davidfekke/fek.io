@@ -2,6 +2,7 @@
 title: "Sony installing RootKit on PCs with some of their music CDs"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./Sony-installing-RootKit-on-some-of-their-music-CDs.png"
 ---
 
 

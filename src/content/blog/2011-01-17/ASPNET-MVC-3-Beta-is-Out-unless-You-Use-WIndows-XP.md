@@ -1,8 +1,9 @@
 ---
 title: "ASP.NET MVC 3 Beta is Out unless You Use Windows XP"
 category: "Blog"
-tags: [Visual-Studio]
+tags: [ Visual-Studio ]
 date: 2011-01-17
+cover_image: "./ASPNET-MVC-3-Beta-is-Out-unless-You-Use-WIndows-XP.png"
 ---
 
 

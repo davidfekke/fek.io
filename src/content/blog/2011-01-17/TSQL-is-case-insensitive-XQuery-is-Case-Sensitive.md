@@ -2,6 +2,7 @@
 title: "T-SQL is case insensitive, XQuery is Case Sensitive"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./TSQL-is-case-insensitive-XQuery-is-Case-Sensitive.png"
 ---
 
 

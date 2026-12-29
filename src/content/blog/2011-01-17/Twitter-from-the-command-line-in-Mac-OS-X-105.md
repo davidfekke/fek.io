@@ -2,6 +2,7 @@
 title: "Twitter from the command line in Mac OS X 10.5"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./Twitter-from-the-command-line-in-Mac-OS-X-105.png"
 ---
 
 

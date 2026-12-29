@@ -2,6 +2,7 @@
 title: "The rumors of JRun's death have been greatly exaggerated"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./The-rumors-of-JRuns-death-have-been-greatly-exaggerated.png"
 ---
 
 

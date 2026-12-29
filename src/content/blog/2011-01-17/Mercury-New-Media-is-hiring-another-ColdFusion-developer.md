@@ -2,6 +2,7 @@
 title: "Mercury New Media is hiring another ColdFusion developer"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./Mercury-New-Media-is-hiring-another-ColdFusion-developer.png"
 ---
 
 

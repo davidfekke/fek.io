@@ -2,6 +2,7 @@
 title: "New JaxFusion User Group Manager"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./NewJaxFusionUserGroupManager.png"
 ---
 
 

@@ -2,6 +2,7 @@
 title: "Making Soap based web service calls with Ajax"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./Making-Soap-based-web-service-calls-with-Ajax.png"
 ---
 
 

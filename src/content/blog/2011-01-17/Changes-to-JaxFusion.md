@@ -2,6 +2,7 @@
 title: "Changes to JaxFusion"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./Changes-to-JaxFusion.png"
 ---
 
 

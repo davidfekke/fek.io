@@ -2,6 +2,7 @@
 title: "ColdFusion MX 6.1 SOAP Client WSDL url is case sensitive"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./ColdFusionMX61SOAPClientWSDLurliscasesensitive.png"
 ---
 
 

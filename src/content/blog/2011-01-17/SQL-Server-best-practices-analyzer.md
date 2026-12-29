@@ -2,6 +2,7 @@
 title: "SQL Server best practices analyzer"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./SQL-Server-best-practices-analyzer.png"
 ---
 
 

@@ -2,6 +2,7 @@
 title: "MVC for you and me presentation by Joe Rinehart"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./MVC-for-you-and-me-presentation-by-Joe-Rinehart.png"
 ---
 
 

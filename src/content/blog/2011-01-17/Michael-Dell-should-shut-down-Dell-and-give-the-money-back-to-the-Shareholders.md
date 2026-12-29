@@ -1,7 +1,10 @@
 ---
-title: "Michael Dell should shut down Dell, and give the money back to the Shareholders"
+title: "Michael Dell should shut down Dell, and give the money back to the
+  Shareholders"
 category: "Blog"
 date: 2008-01-17
+cover_image: "./Michael-Dell-should-shut-down-Dell-and-give-the-money-back-to-t\
+  he-Shareholders.png"
 ---
 
 

@@ -2,6 +2,7 @@
 title: "Sharepoint 2007 Custom Workflow Initiation form Gotcha"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./Sharepoint-2007-Custom-Workflow-Initiation-form-Gotcha.png"
 ---
 
 

@@ -1,8 +1,20 @@
 ---
 title: "Objective-C for C# Developers at Jax Code Camp on October 6th"
 category: "Blog"
-tags: [JaxCodeCamp,jaxcodecamp2012,C#,Objective-C,Java,iOS,iPhone,iPad,iPod Touch]
+tags:
+  [
+    JaxCodeCamp,
+    jaxcodecamp2012,
+    C#,
+    Objective-C,
+    Java,
+    iOS,
+    iPhone,
+    iPad,
+    iPod Touch
+  ]
 date: 2012-09-26
+cover_image: "./objective-c-for-csharp-developers-at-jaxcodecamp.png"
 ---
 
 

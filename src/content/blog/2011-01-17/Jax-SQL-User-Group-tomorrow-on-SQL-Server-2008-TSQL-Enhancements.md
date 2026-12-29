@@ -2,6 +2,7 @@
 title: "Jax SQL User Group tomorrow on SQL Server 2008 T-SQL Enhancements"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./Jax-SQL-User-Group-tomorrow-on-SQL-Server-2008-TSQL-Enhancements.png"
 ---
 
 

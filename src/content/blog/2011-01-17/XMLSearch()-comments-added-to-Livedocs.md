@@ -2,6 +2,7 @@
 title: "XMLSearch() comments added to Livedocs"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./XMLSearch()-comments-added-to-Livedocs.png"
 ---
 
 

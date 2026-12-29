@@ -2,6 +2,7 @@
 title: "Spry 1.1 adds DataSet explorer tool"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./Spry-11-adds-DataSet-explorer-tool.png"
 ---
 
 

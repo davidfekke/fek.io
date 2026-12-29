@@ -1,8 +1,9 @@
 ---
 title: "ColdFusion Builder Released, Only 8 Years too Late"
 category: "Blog"
-tags: [ColdFusion]
+tags: [ ColdFusion ]
 date: 2011-01-17
+cover_image: "./ColdFusion-Builder-Released-Only-8-Years-too-Late.png"
 ---
 
 

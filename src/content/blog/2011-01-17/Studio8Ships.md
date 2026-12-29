@@ -2,6 +2,7 @@
 title: "Macromedia ships Studio 8"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./Studio8Ships.png"
 ---
 
 

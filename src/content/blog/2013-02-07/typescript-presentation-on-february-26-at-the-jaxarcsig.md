@@ -1,8 +1,9 @@
 ---
 title: "TypeScript Presentation on February 26 at the JaxArcSig "
 category: "Blog"
-tags: [JaxARCSIG,TypeScript,Javascript,JQuery]
+tags: [ JaxARCSIG, TypeScript, Javascript, JQuery ]
 date: 2013-02-07
+cover_image: "./typescript-presentation-on-february-26-at-the-jaxarcsig.png"
 ---
 
 

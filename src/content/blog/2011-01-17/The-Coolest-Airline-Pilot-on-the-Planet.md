@@ -2,6 +2,7 @@
 title: "The Coolest Airline Pilot on the Planet"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./The-Coolest-Airline-Pilot-on-the-Planet.png"
 ---
 
 

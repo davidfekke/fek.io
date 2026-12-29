@@ -1,7 +1,8 @@
 ---
 title: "Ben says ColdFusion is much faster"
 category: "Blog"
-date: 2011-01-17
+date: 2007-06-27
+cover_image: "./Ben-says-ColdFusion-is-much-faster.png"
 ---
 
 

@@ -2,6 +2,7 @@
 title: "From Zero to App Store"
 category: "Blog"
 date: 2012-06-21
+cover_image: "./from-zero-to-app-store.png"
 ---
 
 

@@ -2,6 +2,7 @@
 title: "Sean Corfield comments on ColdFusion as an OO language"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./Sean-Corfield-comments-on-ColdFusion-as-an-OO-language.png"
 ---
 
 

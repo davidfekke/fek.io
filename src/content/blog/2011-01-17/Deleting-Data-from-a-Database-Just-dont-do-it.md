@@ -2,6 +2,7 @@
 title: "Deleting Data from a Database, Just don't do it"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./Deleting-Data-from-a-Database-Just-dont-do-it.png"
 ---
 
 

@@ -2,6 +2,7 @@
 title: "Animation and User Interfaces"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./Animation-and-User-Interfaces.png"
 ---
 
 

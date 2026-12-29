@@ -2,6 +2,7 @@
 title: "Brian Knight Shows Off New Tool for Migrating DTS packages to SSIS"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./Brian-Knight-Shows-Off-New-Tool-for-Migrating-DTS-packages-to-SSIS.png"
 ---
 
 

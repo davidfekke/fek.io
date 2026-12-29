@@ -2,6 +2,7 @@
 title: "SQL Server to .net data type equivalents"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./SQL-Server-to-net-data-type-equivalents.png"
 ---
 
 

@@ -2,6 +2,7 @@
 title: "Running SVN 1.5 on Mac OS X 10.5 with Apache 2.2"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./Running-SVN-15-on-Mac-OS-X-105-with-Apache-22.png"
 ---
 
 

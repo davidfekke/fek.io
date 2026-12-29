@@ -2,6 +2,7 @@
 title: "Apple launches Mac OS forge"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./Apple-launches-Mac-OS-forge.png"
 ---
 
 

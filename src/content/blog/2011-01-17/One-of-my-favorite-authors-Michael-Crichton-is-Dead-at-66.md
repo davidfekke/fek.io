@@ -2,6 +2,7 @@
 title: "One of my favorite authors, Michael Crichton, is Dead at 66"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./One-of-my-favorite-authors-Michael-Crichton-is-Dead-at-66.png"
 ---
 
 

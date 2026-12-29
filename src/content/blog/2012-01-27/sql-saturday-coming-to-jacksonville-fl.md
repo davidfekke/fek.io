@@ -1,8 +1,9 @@
 ---
 title: "SQL Saturday coming to Jacksonville, FL on Apr 28, 2012"
 category: "Blog"
-tags: [SQLSaturday,Microsoft,SQL Server]
+tags: [ SQLSaturday, Microsoft, SQL Server ]
 date: 2012-01-27
+cover_image: "./sql-saturday-coming-to-jacksonville-fl.png"
 ---
 
 

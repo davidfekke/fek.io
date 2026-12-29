@@ -2,6 +2,7 @@
 title: "Visual Studio 2005 Attach to Debugger Access is Denied Error"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./Visual-Studio-2005-Attach-to-Debugger-Access-is-Denied-Error.png"
 ---
 
 

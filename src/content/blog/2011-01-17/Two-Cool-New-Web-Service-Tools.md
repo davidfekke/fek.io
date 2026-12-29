@@ -2,6 +2,7 @@
 title: "Two Cool New Web Service Tools"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./Two-Cool-New-Web-Service-Tools.png"
 ---
 
 

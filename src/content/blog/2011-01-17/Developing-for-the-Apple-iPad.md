@@ -1,8 +1,9 @@
 ---
 title: "Developing for the Apple iPad"
 category: "Blog"
-tags: [COCOA]
+tags: [ COCOA ]
 date: 2011-01-17
+cover_image: "./Developing-for-the-Apple-iPad.png"
 ---
 
 

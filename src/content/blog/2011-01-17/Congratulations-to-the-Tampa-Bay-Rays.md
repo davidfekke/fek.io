@@ -2,6 +2,7 @@
 title: "Congratulations to the Tampa Bay Rays"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./Congratulations-to-the-Tampa-Bay-Rays.png"
 ---
 
 

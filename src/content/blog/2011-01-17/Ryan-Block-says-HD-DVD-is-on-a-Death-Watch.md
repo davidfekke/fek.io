@@ -2,6 +2,7 @@
 title: "Ryan Block says HD DVD is on a Death Watch"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./Ryan-Block-says-HD-DVD-is-on-a-Death-Watch.png"
 ---
 
 

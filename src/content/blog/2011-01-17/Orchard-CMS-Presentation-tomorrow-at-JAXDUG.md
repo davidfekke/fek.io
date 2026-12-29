@@ -2,6 +2,7 @@
 title: "Orchard CMS Presentation tomorrow at JAXDUG"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./Orchard-CMS-Presentation-tomorrow-at-JAXDUG.png"
 ---
 
 

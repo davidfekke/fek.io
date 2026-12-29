@@ -1,7 +1,8 @@
 ---
 title: "Ben Forta asking for ColdFusion 8 beta testers"
 category: "Blog"
-date: 2011-01-17
+date: 2007-01-22
+cover_image: "./Ben-Forta-asking-for-ColdFusion-8-beta-testers.png"
 ---
 
 

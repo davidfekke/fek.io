@@ -2,6 +2,7 @@
 title: "Microsoft goes ColdFusion crazy at CFUNITED"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./Microsoft-goes-ColdFusion-crazy-at-CFUNITED.png"
 ---
 
 

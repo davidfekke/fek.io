@@ -2,6 +2,7 @@
 title: "Jason Delmore the new Product Manager for ColdFusion"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./Jason-Delmore-the-new-Product-Manager-for-ColdFusion.png"
 ---
 
 

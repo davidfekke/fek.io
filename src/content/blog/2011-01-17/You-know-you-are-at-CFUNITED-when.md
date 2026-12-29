@@ -2,6 +2,7 @@
 title: "You know you are at CFUNITED when..."
 category: "Blog"
 date: 2011-01-17
+cover_image: "./You-know-you-are-at-CFUNITED-when.png"
 ---
 
 

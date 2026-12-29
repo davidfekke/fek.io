@@ -2,6 +2,7 @@
 title: "No reason to give up on JRun"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./No-reason-to-give-up-on-JRun.png"
 ---
 
 

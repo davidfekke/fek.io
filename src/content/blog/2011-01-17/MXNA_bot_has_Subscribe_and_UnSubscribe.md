@@ -2,6 +2,7 @@
 title: "MXNA bot has Subscribe and UnSubscribe"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./MXNA_bot_has_Subscribe_and_UnSubscribe.png"
 ---
 
 

@@ -2,6 +2,7 @@
 title: "Jacksonville Code Camp Location Moved Due to TS Fay"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./Jacksonville-Code-Camp-Location-Moved-Due-to-TS-Fay.png"
 ---
 
 

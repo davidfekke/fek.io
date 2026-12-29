@@ -2,6 +2,7 @@
 title: "Converting WMF files to Gif files in ColdFusion 8 using the .NET interop"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./Converting-WMF-files-to-Gif-files-in-ColdFusion-8-using-the-NET-interop.png"
 ---
 
 

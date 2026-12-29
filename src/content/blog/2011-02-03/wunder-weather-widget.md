@@ -1,8 +1,9 @@
 ---
 title: "Wunder Weather Widget"
 category: "Blog"
-tags: [Widget,orchard,Weather,WunderWeather]
+tags: [ Widget, orchard, Weather, WunderWeather ]
 date: 2011-02-03
+cover_image: "./wunder-weather-widget.png"
 ---
 
 

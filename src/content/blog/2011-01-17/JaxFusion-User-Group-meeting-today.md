@@ -2,6 +2,7 @@
 title: "JaxFusion User Group meeting today"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./JaxFusion-User-Group-meeting-today.png"
 ---
 
 

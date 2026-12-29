@@ -2,6 +2,7 @@
 title: "ColdFusion 8 beta on Adobe Labs"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./ColdFusion-8-beta-on-Adobe-Labs.png"
 ---
 
 

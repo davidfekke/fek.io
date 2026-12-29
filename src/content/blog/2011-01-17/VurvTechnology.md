@@ -2,6 +2,7 @@
 title: "Recruitmax now Vurv Technology"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./VurvTechnology.png"
 ---
 
 

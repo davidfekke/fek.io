@@ -2,6 +2,7 @@
 title: "XMLSearch is not broken"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./XMLSearch-is-not-broken.png"
 ---
 
 

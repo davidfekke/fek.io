@@ -2,6 +2,7 @@
 title: "Fekke.com is now hosted on Orchard 1.0"
 category: "Blog"
 date: 2011-01-19
+cover_image: "./fekke.com-is-now-hosted-on-orchard-1.0.png"
 ---
 
 

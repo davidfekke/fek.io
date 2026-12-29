@@ -2,6 +2,7 @@
 title: "Really Free Cool XML Editor"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./Really-Free-Cool-XML-Editor.png"
 ---
 
 

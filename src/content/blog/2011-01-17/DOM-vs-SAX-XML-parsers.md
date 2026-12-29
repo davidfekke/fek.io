@@ -2,6 +2,7 @@
 title: "DOM vs. SAX XML parsers"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./DOM-vs-SAX-XML-parsers.png"
 ---
 
 

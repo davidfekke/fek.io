@@ -2,6 +2,7 @@
 title: "Jacksonville Codecamp Site 2011 is Now Up for Registration "
 category: "Blog"
 date: 2011-06-09
+cover_image: "./jacksonville-codecamp-site-2011-is-now-up-for-registration.png"
 ---
 
 

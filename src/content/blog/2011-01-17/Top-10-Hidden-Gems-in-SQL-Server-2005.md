@@ -2,6 +2,7 @@
 title: "Top 10 Hidden Gems in SQL Server 2005"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./Top-10-Hidden-Gems-in-SQL-Server-2005.png"
 ---
 
 

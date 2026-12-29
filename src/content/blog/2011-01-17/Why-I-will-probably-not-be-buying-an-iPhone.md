@@ -2,6 +2,7 @@
 title: "Why I will probably not be buying an iPhone"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./Why-I-will-probably-not-be-buying-an-iPhone.png"
 ---
 
 

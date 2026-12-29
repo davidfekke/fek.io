@@ -2,6 +2,7 @@
 title: ".NET being ported to Mac OS X?"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./DOTNETbeingportedtoMacOSX.png"
 ---
 
 

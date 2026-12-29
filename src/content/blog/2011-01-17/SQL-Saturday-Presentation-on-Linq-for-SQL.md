@@ -2,6 +2,7 @@
 title: "SQL Saturday Presentation on Linq for SQL"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./SQL-Saturday-Presentation-on-Linq-for-SQL.png"
 ---
 
 

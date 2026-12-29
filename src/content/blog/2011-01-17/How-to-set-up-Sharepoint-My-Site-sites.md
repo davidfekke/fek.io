@@ -2,6 +2,7 @@
 title: "How to set up Sharepoint My Site sites"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./How-to-set-up-Sharepoint-My-Site-sites.png"
 ---
 
 

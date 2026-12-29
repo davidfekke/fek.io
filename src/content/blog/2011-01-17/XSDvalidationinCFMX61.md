@@ -2,6 +2,7 @@
 title: "XSD validation in CFMX 6.1"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./XSDvalidationinCFMX61.png"
 ---
 
 

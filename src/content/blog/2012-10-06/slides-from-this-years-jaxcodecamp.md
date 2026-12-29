@@ -1,8 +1,9 @@
 ---
 title: "Slides from this years JaxCodeCamp"
 category: "Blog"
-tags: [JaxMUG,JaxCodeCamp,Objective-C,.NET,C#,Java]
+tags: [ JaxMUG, JaxCodeCamp, Objective-C, .NET, C#, Java ]
 date: 2012-10-06
+cover_image: "./slides-from-this-years-jaxcodecamp.png"
 ---
 
 

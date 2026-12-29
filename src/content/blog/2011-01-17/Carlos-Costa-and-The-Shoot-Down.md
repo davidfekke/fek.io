@@ -2,6 +2,7 @@
 title: "Carlos Costa and The Shoot Down"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./Carlos-Costa-and-The-Shoot-Down.png"
 ---
 
 

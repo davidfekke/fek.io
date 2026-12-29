@@ -2,6 +2,7 @@
 title: "Just added a PodCast Pod to my blog"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./Just-added-a-PodCast-Pod-to-my-blog.png"
 ---
 
 

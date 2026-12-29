@@ -2,6 +2,7 @@
 title: "JaxFusion meeting on November 7th"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./JaxFusion-meeting-on-November-7th.png"
 ---
 
 

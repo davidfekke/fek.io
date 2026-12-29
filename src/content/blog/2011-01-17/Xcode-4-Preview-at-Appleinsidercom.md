@@ -1,8 +1,9 @@
 ---
 title: "Xcode 4 Preview at Appleinsider.com"
 category: "Blog"
-tags: [Subversion]
+tags: [ Subversion ]
 date: 2011-01-17
+cover_image: "./Xcode-4-Preview-at-Appleinsidercom.png"
 ---
 
 

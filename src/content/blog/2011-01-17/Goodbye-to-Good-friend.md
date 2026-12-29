@@ -2,6 +2,7 @@
 title: "Goodbye to Good friend"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./Goodbye-to-Good-friend.png"
 ---
 
 

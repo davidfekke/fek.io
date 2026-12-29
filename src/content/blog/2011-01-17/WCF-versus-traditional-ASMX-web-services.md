@@ -2,6 +2,7 @@
 title: "WCF versus traditional ASMX web services"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./WCF-versus-traditional-ASMX-web-services.png"
 ---
 
 

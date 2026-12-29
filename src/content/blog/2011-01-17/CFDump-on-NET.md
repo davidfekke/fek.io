@@ -2,6 +2,7 @@
 title: "CFDump on .NET"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./CFDump-on-NET.png"
 ---
 
 

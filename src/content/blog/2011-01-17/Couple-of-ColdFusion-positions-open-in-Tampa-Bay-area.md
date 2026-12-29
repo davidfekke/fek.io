@@ -2,6 +2,7 @@
 title: "Couple of ColdFusion positions open in Tampa Bay area"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./Couple-of-ColdFusion-positions-open-in-Tampa-Bay-area.png"
 ---
 
 

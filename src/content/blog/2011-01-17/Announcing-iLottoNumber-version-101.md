@@ -1,8 +1,9 @@
 ---
 title: "Announcing iLottoNumber version 1.0.1"
 category: "Blog"
-tags: [Apple]
+tags: [ Apple ]
 date: 2011-01-17
+cover_image: "./Announcing-iLottoNumber-version-101.png"
 ---
 
 

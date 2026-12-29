@@ -2,6 +2,7 @@
 title: "RTFM and Why I Should not be Allowed Inside a Computer Anymore"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./RTFM-and-Why-I-Should-not-be-Allowed-Inside-a-Computer-Anymore.png"
 ---
 
 

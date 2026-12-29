@@ -2,6 +2,8 @@
 title: "John Lyons presenting on Game development using Mono, Unity3d and Blender"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./John-Lyons-presenting-on-Game-development-using-Mono-Unity3d-an\
+  d-Blender.png"
 ---
 
 

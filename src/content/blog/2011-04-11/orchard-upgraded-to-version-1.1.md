@@ -1,8 +1,9 @@
 ---
 title: "Orchard Upgraded to version 1.1"
 category: "Blog"
-tags: [orchard,MVC,.NET]
+tags: [ orchard, MVC, .NET ]
 date: 2011-04-11
+cover_image: "./orchard-upgraded-to-version-1.1.png"
 ---
 
 

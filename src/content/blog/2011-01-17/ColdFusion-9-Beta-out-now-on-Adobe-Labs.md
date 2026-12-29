@@ -2,6 +2,7 @@
 title: "ColdFusion 9 Beta out now on Adobe Labs"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./ColdFusion-9-Beta-out-now-on-Adobe-Labs.png"
 ---
 
 

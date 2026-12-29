@@ -2,6 +2,7 @@
 title: "Flash, Flex and more Flash at MAX"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./Flash-Flex-and-more-Flash-at-MAX.png"
 ---
 
 

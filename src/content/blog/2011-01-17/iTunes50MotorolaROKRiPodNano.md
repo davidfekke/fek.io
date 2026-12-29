@@ -2,6 +2,7 @@
 title: "iTunes 5.0 + Motorola ROKR + iPod Nano"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./iTunes50MotorolaROKRiPodNano.png"
 ---
 
 

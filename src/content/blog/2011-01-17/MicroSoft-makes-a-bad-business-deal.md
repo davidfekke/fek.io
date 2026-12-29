@@ -2,6 +2,7 @@
 title: "Microsoft makes a bad business deal?"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./MicroSoft-makes-a-bad-business-deal.png"
 ---
 
 

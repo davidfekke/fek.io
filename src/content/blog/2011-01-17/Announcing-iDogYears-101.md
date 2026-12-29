@@ -1,8 +1,9 @@
 ---
 title: "Announcing iDogYears 1.0.1"
 category: "Blog"
-tags: [COCOA]
+tags: [ COCOA ]
 date: 2011-01-17
+cover_image: "./Announcing-iDogYears-101.png"
 ---
 
 

@@ -1,8 +1,9 @@
 ---
 title: "Come to SQL Saturday in Jacksonville on April 30th"
 category: "Blog"
-tags: [SQLSaturday,SQLSaturday74,SQLSERVERCE,SQLSERVERCE4]
+tags: [ SQLSaturday, SQLSaturday74, SQLSERVERCE, SQLSERVERCE4 ]
 date: 2011-04-23
+cover_image: "./come-to-sql-saturday-in-jacksonville-on-april-30th.png"
 ---
 
 

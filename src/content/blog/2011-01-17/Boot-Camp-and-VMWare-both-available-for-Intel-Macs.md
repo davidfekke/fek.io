@@ -2,6 +2,7 @@
 title: "Boot Camp and VMWare both available for Intel Macs"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./Boot-Camp-and-VMWare-both-available-for-Intel-Macs.png"
 ---
 
 

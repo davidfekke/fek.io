@@ -2,6 +2,7 @@
 title: "Next JaxFusion pits Fusebox 5 against Model-Glue."
 category: "Blog"
 date: 2011-01-17
+cover_image: "./Next-JaxFusion-pits-Fusebox-5-against-ModelGlue.png"
 ---
 
 

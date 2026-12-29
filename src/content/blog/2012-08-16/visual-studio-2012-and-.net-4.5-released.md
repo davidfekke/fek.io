@@ -1,8 +1,9 @@
 ---
 title: "Visual Studio 2012 and .NET 4.5 released"
 category: "Blog"
-tags: [.NET,Visual Studio 2012,MVC4,ASP.NET MVC,ASP.NET MVC4]
+tags: [ .NET, Visual Studio 2012, MVC4, ASP.NET MVC, ASP.NET MVC4 ]
 date: 2012-08-16
+cover_image: "./visual-studio-2012-and-.net-4.5-released.png"
 ---
 
 

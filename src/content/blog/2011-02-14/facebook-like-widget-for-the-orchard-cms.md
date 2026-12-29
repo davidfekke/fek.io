@@ -1,8 +1,9 @@
 ---
 title: "Facebook Like Widget for the Orchard CMS"
 category: "Blog"
-tags: [orchard,Widget,Facebook]
+tags: [ orchard, Widget, Facebook ]
 date: 2011-02-14
+cover_image: "./facebook-like-widget-for-the-orchard-cms.png"
 ---
 
 

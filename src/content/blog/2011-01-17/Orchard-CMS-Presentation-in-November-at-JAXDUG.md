@@ -1,8 +1,9 @@
 ---
 title: "Orchard CMS Presentation in November at JAXDUG"
 category: "Blog"
-tags: [Visual-Studio]
+tags: [ Visual-Studio ]
 date: 2011-01-17
+cover_image: "./Orchard-CMS-Presentation-in-November-at-JAXDUG.png"
 ---
 
 

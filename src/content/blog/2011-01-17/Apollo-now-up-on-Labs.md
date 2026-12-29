@@ -2,6 +2,7 @@
 title: "Apollo now up on Labs"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./Apollo-now-up-on-Labs.png"
 ---
 
 

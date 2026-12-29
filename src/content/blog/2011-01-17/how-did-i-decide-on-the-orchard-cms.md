@@ -1,8 +1,9 @@
 ---
 title: "How did I decide on the Orchard CMS"
 category: "Blog"
-tags: [orchard,ASP.NET MVC]
+tags: [ orchard, ASP.NET MVC ]
 date: 2011-01-17
+cover_image: "./how-did-i-decide-on-the-orchard-cms.png"
 ---
 
 

@@ -2,6 +2,7 @@
 title: "Need a ColdFusion/C# developer"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./Need-a-ColdFusionC-developer.png"
 ---
 
 

@@ -1,8 +1,9 @@
 ---
 title: "My MVC Presentation this Saturday at the Jax Code Camp"
 category: "Blog"
-tags: [ASP.NET MVC,JaxCodeCamp]
+tags: [ ASP.NET MVC, JaxCodeCamp ]
 date: 2011-08-21
+cover_image: "./my-mvc-presentation-this-saturday-at-the-jax-code-camp.png"
 ---
 
 

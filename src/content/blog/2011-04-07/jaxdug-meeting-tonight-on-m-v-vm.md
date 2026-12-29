@@ -1,8 +1,9 @@
 ---
 title: "JAXDUG meeting tonight on M-V-VM"
 category: "Blog"
-tags: [DOT NET,JAXDUG,MVVM]
+tags: [ DOT NET, JAXDUG, MVVM ]
 date: 2011-04-07
+cover_image: "./jaxdug-meeting-tonight-on-m-v-vm.png"
 ---
 
 

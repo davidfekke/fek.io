@@ -2,6 +2,7 @@
 title: "BlogCFC v5 just released"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./BlogCFC-v5-just-released.png"
 ---
 
 

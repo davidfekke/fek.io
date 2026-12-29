@@ -2,6 +2,7 @@
 title: "North East Florida CFUG Meeting tonight at Ventureplex"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./North-East-Florida-CFUG-Meeting-tonight-at-Ventureplex.png"
 ---
 
 

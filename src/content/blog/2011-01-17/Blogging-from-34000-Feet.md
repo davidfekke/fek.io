@@ -1,8 +1,9 @@
 ---
 title: "Blogging from 34000 Feet"
 category: "Blog"
-tags: [Airlines]
+tags: [ Airlines ]
 date: 2011-01-17
+cover_image: "./Blogging-from-34000-Feet.png"
 ---
 
 

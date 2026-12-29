@@ -2,6 +2,7 @@
 title: "Warning about Microsoft SQL Server 2000 DTS Designer Components"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./Warning-about-Microsoft-SQL-Server-2000-DTS-Designer-Components.png"
 ---
 
 

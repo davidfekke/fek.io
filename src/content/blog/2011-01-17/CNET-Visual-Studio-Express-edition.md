@@ -2,6 +2,7 @@
 title: "C#.NET Visual Studio Express edition"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./CNET-Visual-Studio-Express-edition.png"
 ---
 
 

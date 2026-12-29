@@ -1,8 +1,9 @@
 ---
 title: "Privacy Policy added to Fekke.com"
 category: "Blog"
-tags: [terms,privacy]
+tags: [ terms, privacy ]
 date: 2011-01-19
+cover_image: "./PrivacyPolicyaddedtoFekkecom.png"
 ---
 
 

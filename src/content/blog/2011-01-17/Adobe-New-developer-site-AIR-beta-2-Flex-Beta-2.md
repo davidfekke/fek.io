@@ -2,6 +2,7 @@
 title: "Adobe New Developer Site, AIR beta 2, Flex Beta 2"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./Adobe-New-developer-site-AIR-beta-2-Flex-Beta-2.png"
 ---
 
 

@@ -1,8 +1,9 @@
 ---
 title: "Michael Gidron Speaking Tomorrow on Developing for Android at JaxMUG Meeting"
 category: "Blog"
-tags: [JaxMUG,Android,Zero to AppStore]
+tags: [ JaxMUG, Android, Zero to AppStore ]
 date: 2012-08-29
+cover_image: "./michael-gidron-speaking-at-jaxmug.png"
 ---
 
 

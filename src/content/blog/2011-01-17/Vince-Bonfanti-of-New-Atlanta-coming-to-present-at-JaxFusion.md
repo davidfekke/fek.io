@@ -2,6 +2,7 @@
 title: "Vince Bonfanti of New Atlanta coming to present at JaxFusion"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./Vince-Bonfanti-of-New-Atlanta-coming-to-present-at-JaxFusion.png"
 ---
 
 

@@ -1,8 +1,10 @@
 ---
 title: "All of our iOS applications will be native on the iPad when iOS 5 is released"
 category: "Blog"
-tags: [iOS,iPad,iPhone]
+tags: [ iOS, iPad, iPhone ]
 date: 2011-08-01
+cover_image: "./all-of-our-ios-applications-will-be-native-on-the-ipad-when-ios\
+  -5-is-released.png"
 ---
 
 

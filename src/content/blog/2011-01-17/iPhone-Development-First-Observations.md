@@ -2,6 +2,7 @@
 title: "iPhone Development First Observations"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./iPhone-Development-First-Observations.png"
 ---
 
 

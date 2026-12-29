@@ -2,6 +2,7 @@
 title: "XMLSearch() function still broken in ColdFusion 7.0.1"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./XMLSearchFunctionstillbrokeninColdFusion701.png"
 ---
 
 

@@ -2,6 +2,7 @@
 title: "Amazon Web Services funkiness with BlueDragon.NET"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./AmazonWebServicesOnBDNET.png"
 ---
 
 

@@ -1,8 +1,9 @@
 ---
 title: "Steve Jobs blogs about Flash"
 category: "Blog"
-tags: [W3C Standards]
+tags: [ W3C Standards ]
 date: 2011-01-17
+cover_image: "./Steve-Jobs-blogs-about-Flash.png"
 ---
 
 

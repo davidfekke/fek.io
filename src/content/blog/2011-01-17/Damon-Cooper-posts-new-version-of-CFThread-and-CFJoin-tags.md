@@ -2,6 +2,7 @@
 title: "Damon Cooper posts new version of CFThread and CFJoin tags"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./Damon-Cooper-posts-new-version-of-CFThread-and-CFJoin-tags.png"
 ---
 
 

@@ -2,6 +2,7 @@
 title: "Apache and ColdFusion MX 7.0.1 on Mac OS X 10.4"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./Apache-and-ColdFusion-MX-701-on-Mac-OS-X-104.png"
 ---
 
 

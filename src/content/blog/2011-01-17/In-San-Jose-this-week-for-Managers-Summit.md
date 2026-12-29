@@ -2,6 +2,7 @@
 title: "In San Jose this week for Managers Summit"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./In-San-Jose-this-week-for-Managers-Summit.png"
 ---
 
 

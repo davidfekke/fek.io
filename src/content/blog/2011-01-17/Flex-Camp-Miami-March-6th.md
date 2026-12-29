@@ -2,6 +2,7 @@
 title: "Flex Camp Miami March 6th"
 category: "Blog"
 date: 2011-01-17
+cover_image: "./Flex-Camp-Miami-March-6th.png"
 ---
 
 
