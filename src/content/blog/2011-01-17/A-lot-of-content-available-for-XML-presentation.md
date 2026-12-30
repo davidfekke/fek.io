@@ -12,6 +12,6 @@ Even with all of the XML features in ColdFusion, there are still some shortcomin
 
 One of the issues I have run into with using large XML files in ColdFusion is you have to load the whole file into memory in order for the DOM parser to work.
 
-Using a stream based parser is much more effecient when dealing with large XML files because it does not have to load the whole file into memory.
+Using a stream based parser is much more efficient when dealing with large XML files because it does not have to load the whole file into memory.
 
 I am plugging the JaxFusion meeting this Tuesday for the JaxFusion user group because this will be covered at the meeting.

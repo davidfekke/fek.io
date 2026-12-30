@@ -1,7 +1,7 @@
 {
   "name": "fek.io",
   "type": "module",
-  "version": "0.0.7",
+  "version": "0.0.8",
   "scripts": {
     "dev": "npm run index && astro dev",
     "start": "npm run index && astro dev",
@@ -14,16 +14,16 @@
     "astro": "astro"
   },
   "dependencies": {
-    "@astrojs/check": "^0.9.9",
-    "@astrojs/mdx": "^8.0.3",
-    "@astrojs/rss": "^4.0.19",
+    "@astrojs/check": "^0.9.12",
+    "@astrojs/mdx": "^8.2.1",
+    "@astrojs/rss": "^4.0.20",
     "@fontsource-variable/open-sans": "^5.1.0",
     "@huggingface/transformers": "4.3.2",
     "@iconify-json/fa6-solid": "^1.2.0",
     "@iconify-json/mdi": "^1.2.0",
     "@tailwindcss/postcss": "^4.3.3",
     "@tailwindcss/typography": "^0.5.20",
-    "astro": "^7.1.1",
+    "astro": "^7.5.5",
     "astro-expressive-code": "^0.44.4",
     "astro-icon": "^1.1.5",
     "markdown-it": "^14.1.0",
