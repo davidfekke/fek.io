@@ -11,7 +11,7 @@ export default {
 		},
 		extend: {
 			fontFamily: {
-				sans: ['Open Sans', ...defaultTheme.fontFamily.sans],
+				sans: ['Open Sans Variable', 'Open Sans', ...defaultTheme.fontFamily.sans],
 			},
 		},
 		screens: {

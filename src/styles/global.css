@@ -1,4 +1,7 @@
-@import "@fontsource-variable/open-sans/index.css";
 @import "tailwindcss/index.css";
 @config "../../tailwind.config.mjs";
 @plugin "@tailwindcss/typography";
+
+html {
+	font-family: 'Open Sans Variable', 'Open Sans', 'Helvetica Neue', sans-serif;
+}

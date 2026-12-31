@@ -1,0 +1,22 @@
+---
+import HomeIcon from './home/HomeIcon.astro';
+import { url } from '../utils/url';
+---
+
+<section class="page-cta" aria-labelledby="page-cta-heading">
+	<div class="page-cta-glow" aria-hidden="true"></div>
+	<div class="page-container" data-reveal>
+		<p class="page-cta-eyebrow">Available for consulting &amp; projects</p>
+		<h2 id="page-cta-heading" class="page-cta-title">Have a product to build or an AI initiative to ship?</h2>
+		<p class="page-cta-lead">
+			Let&apos;s talk about your goals, your stack, and the fastest path to a production-ready release.
+		</p>
+		<div class="page-cta-actions">
+			<a class="page-btn page-btn-light" href={url('/contact')}>
+				Start a Project
+				<span class="page-btn-icon"><HomeIcon name="arrow-right" /></span>
+			</a>
+			<a class="page-btn page-btn-glass" href={url('/blog/1')}>Read the Blog</a>
+		</div>
+	</div>
+</section>

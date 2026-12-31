@@ -1,33 +1,184 @@
 ---
 import MyLayout from '../../layouts/MyLayout.astro';
-import PageH1 from '../../components/PageH1.astro';
+import HomeIcon from '../../components/home/HomeIcon.astro';
+import PageCta from '../../components/PageCta.astro';
+import PageReveal from '../../components/PageReveal.astro';
 import productData from '../../data/products.json';
 import { url } from '../../utils/url';
+import '../../styles/inner-page.css';
 
 const title = "Products"
 ---
-<MyLayout coverImage="/garmin-3x.jpg" title="Products">
-  <PageH1>Products</PageH1>
-  <div class="bg-white flex flex-col">
-    {productData.map((product) => (
-      <div class="flex flex-col md:flex-row md:items-center md:justify-between md:space-x-4 p-4 border-b border-gray-200">
-        {/* <div class="flex flex-col md:flex-row md:items-center md:space-x-4"> */}
-          
-          <a href={url(`/products/${product.name.toLocaleLowerCase()}`)} class="w-24 h-24 md:w-32 md:h-32 flex-none">
-            <img src={url(product.icon)} alt={product.name} class="rounded-lg drop-shadow-lg" />
+<MyLayout title={title} showBanner={false} fullWidthMain={true}>
+  <div class="page-shell">
+    <section class="page-hero">
+      <div class="page-hero-grid" aria-hidden="true"></div>
+      <div class="page-hero-orb page-hero-orb-one" aria-hidden="true"></div>
+      <div class="page-hero-orb page-hero-orb-two" aria-hidden="true"></div>
+      <div class="page-container" data-reveal>
+        <p class="page-hero-eyebrow">
+          <span class="page-hero-eyebrow-dot" aria-hidden="true"></span>
+          FEK.IO | App Catalog
+        </p>
+        <h1 class="page-title">Products</h1>
+        <div class="page-cta-row">
+          <a class="page-btn page-btn-glass" href={url('/contact')}>
+            Start a Project
+            <span class="page-btn-icon"><HomeIcon name="arrow-right" /></span>
           </a>
-
-          <div class="flex flex-col flex-1">
-            <h2 class="text-xl font-bold"><a href={url(`/products/${product.name.toLocaleLowerCase()}`)}>{product.name}</a></h2>
-            <p>{product.description}</p>
-          </div>
-          
-        {/* </div> */}
-        <div class="flex flex-col md:flex-row md:items-center md:space-x-4 flex-none">
-          <p class="text-xl font-bold">FREE</p>
-          <a class="bg-blue-500 hover:bg-blue-700 text-white font-bold py-2 px-4 rounded text-center" href={product.uri}>Download</a>
         </div>
       </div>
-    ))}
+    </section>
+
+    <section class="page-section page-section-tint" aria-label="Products">
+      <div class="page-container">
+        <div class="products-grid">
+          {productData.map((product, index) => (
+            <article class="page-card page-card-hover product-card" data-reveal style={`--reveal-delay: ${index * 90}ms`}>
+              <div class="product-card-stage">
+                <a href={url(`/products/${product.name.toLocaleLowerCase()}`)} class="product-icon-link">
+                  <img src={url(product.icon)} alt={product.name} class="product-icon" />
+                </a>
+                <span class="page-pill product-price">FREE</span>
+              </div>
+              <div class="product-body">
+                <h2 class="product-title">
+                  <a href={url(`/products/${product.name.toLocaleLowerCase()}`)}>{product.name}</a>
+                </h2>
+                <p class="product-desc">{product.description}</p>
+                <div class="product-footer">
+                  <a class="page-text-link" href={url(`/products/${product.name.toLocaleLowerCase()}`)}>
+                    Details
+                    <span class="page-btn-icon"><HomeIcon name="arrow-right" /></span>
+                  </a>
+                  <a class="page-btn page-btn-primary product-download" href={product.uri}>
+                    Download
+                    <span class="page-btn-icon"><HomeIcon name="arrow-up-right" /></span>
+                  </a>
+                </div>
+              </div>
+            </article>
+          ))}
+        </div>
+      </div>
+    </section>
+
+    <PageCta />
   </div>
+  <PageReveal />
 </MyLayout>
+
+<style>
+  .products-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.6rem;
+  }
+
+  @media (min-width: 768px) {
+    .products-grid {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+  }
+
+  @media (min-width: 1080px) {
+    .products-grid {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+  }
+
+  .product-card {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .product-card-stage {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 13rem;
+    padding: 1.75rem;
+    background:
+      radial-gradient(circle at 80% 15%, rgba(56, 189, 248, 0.16), transparent 55%),
+      linear-gradient(180deg, #eef7ff 0%, #f5fbf9 100%);
+    border-bottom: 1px solid rgba(13, 35, 64, 0.06);
+  }
+
+  .product-icon-link {
+    display: inline-flex;
+    transition: transform 280ms cubic-bezier(0.22, 1, 0.36, 1);
+  }
+
+  .product-card:hover .product-icon-link {
+    transform: translateY(-4px) scale(1.04);
+  }
+
+  .product-icon {
+    display: block;
+    width: 7rem;
+    height: 7rem;
+    object-fit: contain;
+    border-radius: 1.35rem;
+    box-shadow: 0 18px 36px -16px rgba(8, 30, 56, 0.35);
+  }
+
+  .product-price {
+    position: absolute;
+    top: 1rem;
+    right: 1rem;
+    color: #15803d;
+    background: #effcf4;
+    border-color: rgba(34, 197, 94, 0.2);
+  }
+
+  .product-body {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    padding: 1.5rem;
+  }
+
+  .product-title {
+    margin: 0 0 0.6rem;
+    font-size: 1.3rem;
+    font-weight: 700;
+    letter-spacing: -0.015em;
+    color: #0b1d33;
+  }
+
+  .product-title a {
+    color: inherit;
+    text-decoration: none;
+    transition: color 200ms ease;
+  }
+
+  .product-title a:hover {
+    color: #0071bc;
+  }
+
+  .product-desc {
+    margin: 0;
+    font-size: 0.96rem;
+    line-height: 1.65;
+    color: #45596e;
+    flex-grow: 1;
+  }
+
+  .product-footer {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.85rem;
+    margin-top: 1.5rem;
+    padding-top: 1.15rem;
+    border-top: 1px solid rgba(13, 35, 64, 0.07);
+  }
+
+  .product-download {
+    padding: 0.65rem 1.15rem;
+    font-size: 0.9rem;
+    border-radius: 0.7rem;
+  }
+</style>

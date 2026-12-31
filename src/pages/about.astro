@@ -1,47 +1,266 @@
 ---
 import MyLayout from '../layouts/MyLayout.astro';
-import PageH1 from '../components/PageH1.astro';
+import HomeIcon from '../components/home/HomeIcon.astro';
+import PageCta from '../components/PageCta.astro';
+import PageReveal from '../components/PageReveal.astro';
 import { url } from '../utils/url';
+import '../styles/inner-page.css';
 
 const title = "About FEK.IO"
 ---
-<MyLayout coverImage='/b24-3x.jpg' title={title}>
-  <PageH1>About</PageH1>
-  <div class="space-y-5">
-    <section class="space-y-4">
-      <h2 class="text-lg font-bold">Need an iOS, Android, or Node.js application?</h2>
-      <img src="../DavidFekke.jpg" alt="David Fekke" class="float-left m-1 h-[7rem] w-[7rem] rounded-full border-[1px] border-[#ffa500] drop-shadow-lg" />
-      <p>FEK.IO is the home of David Fekke&apos;s software projects and consulting work. David builds iOS, Android, and Node.js applications, and also works across .NET, and Java web platforms.</p>
-      <p>If you are looking for David&apos;s PowerPoint decks and presentation materials, you can find them on the <a href={url('/slides')}>slides page</a>.</p>
-      <p>If you are interested in custom application development, please get in touch for rates and availability.</p>
-      <p>You can also browse the <a href={url('/flight')}>flight training resources</a> collected on this site.</p>
+<MyLayout title={title} showBanner={false} fullWidthMain={true}>
+  <div class="page-shell">
+    <section class="page-hero">
+      <div class="page-hero-grid" aria-hidden="true"></div>
+      <div class="page-hero-orb page-hero-orb-one" aria-hidden="true"></div>
+      <div class="page-hero-orb page-hero-orb-two" aria-hidden="true"></div>
+      <div class="page-container" data-reveal>
+        <p class="page-hero-eyebrow">
+          <span class="page-hero-eyebrow-dot" aria-hidden="true"></span>
+          FEK.IO
+        </p>
+        <h1 class="page-title">About</h1>
+        <div class="page-cta-row">
+          <a class="page-btn page-btn-primary" href={url('/contact')}>
+            Get in touch
+            <span class="page-btn-icon"><HomeIcon name="arrow-right" /></span>
+          </a>
+          <a class="page-btn page-btn-glass" href={url('/products')}>View products</a>
+        </div>
+      </div>
     </section>
 
-    <section class="space-y-3">
-      <h3 class="text-lg font-bold">Affiliations</h3>
-      <ul class="list-disc pl-6">
-        <li class="font-bold"><a href="https://www.jaxnode.com">JaxNode</a></li>
-        <li class="font-bold"><a href="http://jaxmug.com">JaxMUG</a></li>
-        <li class="font-bold"><a href="https://craigpilots.org">Craig Pilots Airport Association</a></li>
-      </ul>
+    <section class="page-section page-section-white" aria-labelledby="about-intro-heading">
+      <div class="page-container about-intro-grid">
+        <div class="about-portrait-wrap" data-reveal>
+          <div class="about-portrait-frame">
+            <img src="../DavidFekke.jpg" alt="David Fekke" class="about-portrait" />
+          </div>
+        </div>
+        <div class="about-copy" data-reveal style="--reveal-delay: 100ms">
+          <h2 id="about-intro-heading">Need an iOS, Android, or Node.js application?</h2>
+          <p>FEK.IO is the home of David Fekke&apos;s software projects and consulting work. David builds iOS, Android, and Node.js applications, and also works across .NET, and Java web platforms.</p>
+          <p>If you are looking for David&apos;s PowerPoint decks and presentation materials, you can find them on the <a href={url('/slides')}>slides page</a>.</p>
+          <p>If you are interested in custom application development, please get in touch for rates and availability.</p>
+          <p>You can also browse the <a href={url('/flight')}>flight training resources</a> collected on this site.</p>
+        </div>
+      </div>
     </section>
 
-    <section class="space-y-3">
-      <h3 class="text-lg font-bold">Jax Tech Meetups</h3>
-      <p><a href="https://polyglotengineer.com">Polyglot Engineer Channel</a> is a YouTube channel David created for software engineers who want to learn a new language or platform.</p>
+    <section class="page-section page-section-tint" aria-labelledby="about-details-heading">
+      <div class="page-container">
+        <div class="page-section-header" data-reveal>
+          <div class="page-section-header-main">
+            <p class="page-eyebrow">Background &amp; Community</p>
+            <h2 id="about-details-heading" class="page-section-title">Beyond the code</h2>
+          </div>
+        </div>
+
+        <div class="about-card-grid">
+          <section class="page-card page-card-hover about-card" data-reveal>
+            <div class="about-card-head">
+              <span class="page-icon-box"><HomeIcon name="layers" /></span>
+              <h3>Affiliations</h3>
+            </div>
+            <ul class="about-affiliations">
+              <li class="font-bold"><a href="https://www.jaxnode.com">JaxNode</a></li>
+              <li class="font-bold"><a href="http://jaxmug.com">JaxMUG</a></li>
+              <li class="font-bold"><a href="https://craigpilots.org">Craig Pilots Airport Association</a></li>
+            </ul>
+          </section>
+
+          <section class="page-card page-card-hover about-card" data-reveal style="--reveal-delay: 80ms">
+            <div class="about-card-head">
+              <span class="page-icon-box page-icon-box-green"><HomeIcon name="compass" /></span>
+              <h3>Jax Tech Meetups</h3>
+            </div>
+            <p><a href="https://polyglotengineer.com">Polyglot Engineer Channel</a> is a YouTube channel David created for software engineers who want to learn a new language or platform.</p>
+          </section>
+
+          <section class="page-card page-card-hover about-card" data-reveal style="--reveal-delay: 160ms">
+            <div class="about-card-head">
+              <span class="page-icon-box"><HomeIcon name="map-pin" /></span>
+              <h3>Aviation</h3>
+            </div>
+            <p>David is also a commercial pilot and a licensed remote pilot with single-engine and multi-engine land ratings.</p>
+            <p>This site is built with Astro.</p>
+          </section>
+
+          <section class="page-card page-card-hover about-card" data-reveal style="--reveal-delay: 240ms">
+            <div class="about-card-head">
+              <span class="page-icon-box page-icon-box-green"><HomeIcon name="spark" /></span>
+              <h3>Recreation</h3>
+            </div>
+            <p>Sometimes I just like to play a game of <a href={url('/breakout')}><span class="text-blue-500">Breakout</span></a>.</p>
+          </section>
+        </div>
+      </div>
     </section>
 
-    <section class="space-y-3">
-      <h3 class="text-lg font-bold">Aviation</h3>
-      <p>David is also a commercial pilot and a licensed remote pilot with single-engine and multi-engine land ratings.</p>
-      <p>This site is built with Astro.</p>
-    </section>
-
-    <section class="space-y-3">
-      <h3 class="text-lg font-bold">Recreation</h3>
-      <p>Sometimes I just like to play a game of <a href={url('/breakout')}><span class="text-blue-500">Breakout</span></a>.</p>
-      
-    </section>
-
+    <PageCta />
   </div>
+  <PageReveal />
 </MyLayout>
+
+<style>
+  .about-intro-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 2.5rem;
+    align-items: center;
+  }
+
+  @media (min-width: 900px) {
+    .about-intro-grid {
+      grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr);
+      gap: 4rem;
+    }
+  }
+
+  .about-portrait-wrap {
+    position: relative;
+    padding: 1.1rem;
+    border-radius: 1.75rem;
+    background:
+      radial-gradient(circle at 80% 15%, rgba(56, 189, 248, 0.18), transparent 55%),
+      linear-gradient(145deg, #eef7ff 0%, #f5fbf8 100%);
+    border: 1px solid rgba(13, 35, 64, 0.08);
+    box-shadow: 0 24px 50px -28px rgba(8, 30, 56, 0.3);
+  }
+
+  .about-portrait-frame {
+    overflow: hidden;
+    border-radius: 1.25rem;
+    border: 3px solid #ffffff;
+    box-shadow: 0 0 0 1px rgba(0, 113, 188, 0.18), 0 18px 36px -20px rgba(8, 30, 56, 0.35);
+  }
+
+  .about-portrait {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 1;
+    object-fit: cover;
+  }
+
+  .about-copy h2 {
+    margin: 0 0 1.35rem;
+    font-size: clamp(1.65rem, 3vw, 2.4rem);
+    font-weight: 800;
+    line-height: 1.2;
+    letter-spacing: -0.025em;
+    color: #0b1d33;
+  }
+
+  .about-copy p {
+    margin: 0 0 1.1rem;
+    font-size: 1.05rem;
+    line-height: 1.75;
+    color: #45596e;
+  }
+
+  .about-copy p:last-child {
+    margin-bottom: 0;
+  }
+
+  .about-copy a,
+  .about-card a {
+    color: #005c99;
+    font-weight: 700;
+    text-decoration: underline;
+    text-decoration-color: rgba(0, 113, 188, 0.35);
+    text-underline-offset: 3px;
+    transition: color 200ms ease, text-decoration-color 200ms ease;
+  }
+
+  .about-copy a:hover,
+  .about-card a:hover {
+    color: #0071bc;
+    text-decoration-color: #0071bc;
+  }
+
+  .about-card-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.35rem;
+  }
+
+  @media (min-width: 768px) {
+    .about-card-grid {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 1.6rem;
+    }
+  }
+
+  .about-card {
+    display: flex;
+    flex-direction: column;
+    padding: clamp(1.5rem, 3vw, 2.1rem);
+  }
+
+  .about-card-head {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    margin-bottom: 1.35rem;
+  }
+
+  .about-card h3 {
+    margin: 0;
+    font-size: 1.35rem;
+    font-weight: 700;
+    letter-spacing: -0.015em;
+    color: #0b1d33;
+  }
+
+  .about-card p {
+    margin: 0 0 0.9rem;
+    font-size: 1rem;
+    line-height: 1.7;
+    color: #45596e;
+  }
+
+  .about-card p:last-child {
+    margin-bottom: 0;
+  }
+
+  .about-affiliations {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  .about-affiliations li a {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    padding: 0.75rem 1rem;
+    border-radius: 0.75rem;
+    background: #f4f8fc;
+    border: 1px solid rgba(13, 35, 64, 0.06);
+    text-decoration: none;
+    transition: background-color 200ms ease, border-color 200ms ease, transform 200ms ease;
+  }
+
+  .about-affiliations li a::after {
+    content: '→';
+    color: #0071bc;
+    font-weight: 700;
+    transition: transform 200ms ease;
+  }
+
+  .about-affiliations li a:hover {
+    background: #eef7ff;
+    border-color: rgba(0, 113, 188, 0.24);
+    transform: translateX(2px);
+    text-decoration: none;
+  }
+
+  .about-affiliations li a:hover::after {
+    transform: translateX(3px);
+  }
+</style>

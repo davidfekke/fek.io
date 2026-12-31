@@ -1,8 +1,10 @@
 ---
 import MyLayout from '../../layouts/MyLayout.astro';
-import PageH1 from '../../components/PageH1.astro';
+import HomeIcon from '../../components/home/HomeIcon.astro';
+import PageReveal from '../../components/PageReveal.astro';
 import productData from '../../data/products.json';
 import { url } from '../../utils/url';
+import '../../styles/inner-page.css';
 
 // Create a type based on the following example:
 /*
@@ -35,29 +37,150 @@ export async function getStaticPaths() {
 
 const { product } = Astro.props;
 ---
-<MyLayout coverImage="/garmin-3x.jpg" title="Products">
-  <PageH1>{product.name}</PageH1>
-  <div class="bg-white">
-    <div class="flex flex-col md:flex-row md:items-center md:space-x-4 p-4 border-b border-gray-200">
-      <div class="flex flex-col md:flex-row md:items-center md:space-x-4">
-        <img src={url(product.icon)} alt={product.name} class="w-24 h-24 md:w-32 md:h-32 rounded-lg drop-shadow-lg" />
-        <div>
-          <h2 class="text-xl font-bold">{product.name}</h2>
-          <p>{product.description}</p>
+<MyLayout title={product.name} showBanner={false} fullWidthMain={true}>
+  <div class="page-shell">
+    <section class="page-hero">
+      <div class="page-hero-grid" aria-hidden="true"></div>
+      <div class="page-hero-orb page-hero-orb-one" aria-hidden="true"></div>
+      <div class="page-hero-orb page-hero-orb-two" aria-hidden="true"></div>
+      <div class="page-container" data-reveal>
+        <p class="page-hero-eyebrow">
+          <span class="page-hero-eyebrow-dot" aria-hidden="true"></span>
+          FEK.IO | Products
+        </p>
+        <h1 class="page-title">{product.name}</h1>
+        <div class="page-cta-row">
+          <a class="page-btn page-btn-light" href={product.uri}>
+            Download
+            <span class="page-btn-icon"><HomeIcon name="arrow-up-right" /></span>
+          </a>
+          <a class="page-btn page-btn-glass" href={url('/products')}>All products</a>
         </div>
       </div>
-      <div class="flex flex-col md:flex-row md:items-center md:space-x-4">
-        <p class="text-xl font-bold">FREE</p>
-        <a class="bg-blue-500 hover:bg-blue-700 text-white font-bold py-2 px-4 rounded text-center" href={product.uri}>Download</a>
-      </div>
+    </section>
 
+    <section class="page-section page-section-tint" aria-labelledby="product-details-heading">
+      <div class="page-container">
+        <div class="page-card product-overview" data-reveal>
+          <div class="product-overview-icon">
+            <img src={url(product.icon)} alt={product.name} />
+          </div>
+          <div class="product-overview-copy">
+            <span class="page-pill product-price">FREE</span>
+            <h2 id="product-details-heading">{product.name}</h2>
+            <p>{product.description}</p>
+            <div class="product-overview-actions">
+              <a class="page-btn page-btn-primary" href={product.uri}>
+                Download
+                <span class="page-btn-icon"><HomeIcon name="arrow-up-right" /></span>
+              </a>
+              <a class="page-text-link" href={url('/products')}>
+                Back to products
+                <span class="page-btn-icon"><HomeIcon name="arrow-right" /></span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        {product && product.screens.length > 0 && (
+          <div class="product-screens" aria-label={`${product.name} screenshots`}>
+            {product.screens.map((screen, index) => (
+              <figure class="page-card product-screen" data-reveal style={`--reveal-delay: ${index * 80}ms`}>
+                <img src={url(screen)} alt={product.name} loading="lazy" />
+              </figure>
+            ))}
+          </div>
+        )}
+      </div>
+    </section>
   </div>
-  <div class="columns-3">
-  {product && product.screens.map((screen) => (
-    
-      <img src={url(screen)} alt={product.name} class="" />
-    
-  ))}
-  </div>
-  </div>
+  <PageReveal />
 </MyLayout>
+
+<style>
+  .product-overview {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.75rem;
+    align-items: center;
+    padding: clamp(1.5rem, 3.5vw, 2.5rem);
+    margin-bottom: 2.5rem;
+  }
+
+  @media (min-width: 768px) {
+    .product-overview {
+      grid-template-columns: auto minmax(0, 1fr);
+      gap: 2.5rem;
+    }
+  }
+
+  .product-overview-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 1.5rem;
+    border-radius: 1.5rem;
+    background:
+      radial-gradient(circle at 80% 15%, rgba(56, 189, 248, 0.16), transparent 55%),
+      linear-gradient(180deg, #eef7ff 0%, #f5fbf9 100%);
+    border: 1px solid rgba(13, 35, 64, 0.06);
+  }
+
+  .product-overview-icon img {
+    display: block;
+    width: 8rem;
+    height: 8rem;
+    object-fit: contain;
+    border-radius: 1.5rem;
+    box-shadow: 0 18px 36px -16px rgba(8, 30, 56, 0.35);
+  }
+
+  .product-price {
+    color: #15803d;
+    background: #effcf4;
+    border-color: rgba(34, 197, 94, 0.2);
+  }
+
+  .product-overview-copy h2 {
+    margin: 1rem 0 0.75rem;
+    font-size: clamp(1.5rem, 3vw, 2rem);
+    font-weight: 800;
+    letter-spacing: -0.025em;
+    color: #0b1d33;
+  }
+
+  .product-overview-copy p {
+    margin: 0;
+    font-size: 1.05rem;
+    line-height: 1.7;
+    color: #45596e;
+    max-width: 60ch;
+  }
+
+  .product-overview-actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 1.25rem;
+    margin-top: 1.75rem;
+  }
+
+  .product-screens {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr));
+    gap: 1.35rem;
+  }
+
+  .product-screen {
+    margin: 0;
+    padding: 0.75rem;
+    background: #ffffff;
+  }
+
+  .product-screen img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 0.85rem;
+  }
+</style>
