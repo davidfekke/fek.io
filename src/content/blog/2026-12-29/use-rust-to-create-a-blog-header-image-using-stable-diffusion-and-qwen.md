@@ -4,7 +4,7 @@ tags: ["Rust", "Stable Diffusion", "Qwen", "Image Generation"]
 description: "Use Rust to create a Blog Header Image using Stable Diffusion and Qwen3"
 category:
 date: 2026-12-29
-cover_image: "./use-rust-to-create-a-blog-header-image-using-stable-diffusion-and-qwen.png"
+cover_image: "./header-rust.png"
 ---
 
 I have a [VS Code](https://code.visualstudio.com/) extension that I have been using to scaffold new blog posts on my web site. I modified it a couple of years ago to create a markdown file and a header image. Previously I used [Dall-E](https://openai.com/index/dall-e-3/) and [OpenAI Image generation](https://developers.openai.com/api/docs/guides/image-generation) for creating the header images.
