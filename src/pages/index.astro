@@ -1,5 +1,6 @@
 ---
 import { getCollection } from 'astro:content';
+import { Image } from 'astro:assets';
 import { Icon } from 'astro-icon/components';
 import MyLayout from '../layouts/MyLayout.astro';
 import { getBlogPath } from '../utils/blog';
@@ -366,10 +367,23 @@ function postAccentIcon(tags: string[] = []) {
 							post.data.description && post.data.description !== post.data.title;
 						return (
 							<article class="post-card" data-reveal style={`--reveal-delay: ${index * 100}ms`}>
-								<div class="post-banner" aria-hidden="true">
-									<div class="post-banner-icon">
-										<HomeIcon name={postAccentIcon(tags)} strokeWidth={1.4} />
-									</div>
+								<div class:list={['post-banner', { 'has-cover': !!post.data.cover_image }]} aria-hidden="true">
+									{post.data.cover_image ? (
+										<Image
+											class="post-banner-image"
+											src={post.data.cover_image}
+											alt={post.data.title}
+											width={720}
+											height={360}
+											loading="lazy"
+											decoding="async"
+										/>
+									) : (
+										<div class="post-banner-icon">
+											<HomeIcon name={postAccentIcon(tags)} strokeWidth={1.4} />
+										</div>
+									)}
+									<div class="post-banner-overlay"></div>
 									<div class="post-banner-badge">{primaryTag}</div>
 								</div>
 								<div class="post-body">
@@ -1410,6 +1424,10 @@ function postAccentIcon(tags: string[] = []) {
 		overflow: hidden;
 	}
 
+	.post-banner.has-cover {
+		background: #dbe7f3;
+	}
+
 	.post-banner::before {
 		content: '';
 		position: absolute;
@@ -1418,11 +1436,42 @@ function postAccentIcon(tags: string[] = []) {
 		background-size: 16px 16px;
 		-webkit-mask-image: linear-gradient(135deg, #000 10%, transparent 75%);
 		mask-image: linear-gradient(135deg, #000 10%, transparent 75%);
+		z-index: 1;
+	}
+
+	.post-banner.has-cover::before {
+		display: none;
+	}
+
+	.post-banner-image {
+		position: absolute;
+		inset: 0;
+		width: 100%;
+		height: 100%;
+		object-fit: cover;
+		display: block;
+		transition: transform 350ms cubic-bezier(0.22, 1, 0.36, 1);
+	}
+
+	.post-card:hover .post-banner-image {
+		transform: scale(1.03);
+	}
+
+	.post-banner-overlay {
+		position: absolute;
+		inset: 0;
+		background: linear-gradient(to top, rgba(5, 13, 26, 0.45) 0%, rgba(5, 13, 26, 0.08) 55%, rgba(5, 13, 26, 0.02) 100%);
+		z-index: 1;
+		pointer-events: none;
+	}
+
+	.post-banner:not(.has-cover) .post-banner-overlay {
+		display: none;
 	}
 
 	.post-banner-icon {
 		position: relative;
-		z-index: 1;
+		z-index: 2;
 		font-size: 2.9rem;
 		color: rgba(125, 211, 252, 0.85);
 		line-height: 1;
@@ -1435,7 +1484,8 @@ function postAccentIcon(tags: string[] = []) {
 
 	.post-banner-badge {
 		position: relative;
-		z-index: 1;
+		z-index: 2;
+		margin-left: auto;
 		padding: 0.3rem 0.7rem;
 		border-radius: 9999px;
 		font-size: 0.72rem;
@@ -1447,6 +1497,14 @@ function postAccentIcon(tags: string[] = []) {
 		white-space: nowrap;
 		overflow: hidden;
 		text-overflow: ellipsis;
+	}
+
+	.post-banner.has-cover .post-banner-badge {
+		background: rgba(8, 22, 41, 0.55);
+		border-color: rgba(255, 255, 255, 0.22);
+		color: #f8fbff;
+		backdrop-filter: blur(6px);
+		-webkit-backdrop-filter: blur(6px);
 	}
 
 	.post-body {
