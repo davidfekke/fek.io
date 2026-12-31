@@ -1,0 +1,455 @@
+---
+import HomeIcon from './HomeIcon.astro';
+
+const centerX = 280;
+const centerY = 262;
+const ticks = Array.from({ length: 72 }, (_, i) => {
+	const angle = ((i * 5 - 90) * Math.PI) / 180;
+	const isMajor = i % 6 === 0;
+	const r1 = isMajor ? 210 : 216;
+	const r2 = 222;
+	return {
+		x1: (centerX + Math.cos(angle) * r1).toFixed(2),
+		y1: (centerY + Math.sin(angle) * r1).toFixed(2),
+		x2: (centerX + Math.cos(angle) * r2).toFixed(2),
+		y2: (centerY + Math.sin(angle) * r2).toFixed(2),
+		major: isMajor
+	};
+});
+
+const conduits = [
+	{ d: 'M 224 218 C 204 192, 184 166, 166 142', delay: '0s', end: [166, 142], color: '#38bdf8' },
+	{ d: 'M 336 218 C 356 192, 376 166, 394 142', delay: '-1.2s', end: [394, 142], color: '#34d399' },
+	{ d: 'M 280 332 L 280 396', delay: '-2.4s', end: [280, 396], color: '#38bdf8' }
+];
+---
+
+<div class="hero-visual" aria-hidden="true">
+	<div class="hero-visual-glow hero-visual-glow-a"></div>
+	<div class="hero-visual-glow hero-visual-glow-b"></div>
+
+	<div class="hero-visual-stage">
+		<svg class="hero-visual-svg" viewBox="0 0 560 540" fill="none">
+			<defs>
+				<linearGradient id="hv-accent" x1="120" y1="80" x2="440" y2="440" gradientUnits="userSpaceOnUse">
+					<stop offset="0" stop-color="#38bdf8" />
+					<stop offset="0.55" stop-color="#0ea5e9" />
+					<stop offset="1" stop-color="#34d399" />
+				</linearGradient>
+				<linearGradient id="hv-plate" x1="222" y1="204" x2="338" y2="320" gradientUnits="userSpaceOnUse">
+					<stop offset="0" stop-color="#17365f" />
+					<stop offset="1" stop-color="#0b1d36" />
+				</linearGradient>
+				<linearGradient id="hv-core-inner" x1="248" y1="230" x2="312" y2="294" gradientUnits="userSpaceOnUse">
+					<stop offset="0" stop-color="#38bdf8" stop-opacity="0.18" />
+					<stop offset="1" stop-color="#34d399" stop-opacity="0.14" />
+				</linearGradient>
+				<radialGradient id="hv-glow" cx="0.5" cy="0.5" r="0.5">
+					<stop offset="0" stop-color="#38bdf8" stop-opacity="0.3" />
+					<stop offset="0.6" stop-color="#0ea5e9" stop-opacity="0.1" />
+					<stop offset="1" stop-color="#0ea5e9" stop-opacity="0" />
+				</radialGradient>
+				<radialGradient id="hv-mask-fade" cx="0.5" cy="0.5" r="0.5">
+					<stop offset="0" stop-color="#ffffff" stop-opacity="1" />
+					<stop offset="0.62" stop-color="#ffffff" stop-opacity="0.55" />
+					<stop offset="1" stop-color="#ffffff" stop-opacity="0" />
+				</radialGradient>
+				<pattern id="hv-grid" width="28" height="28" patternUnits="userSpaceOnUse">
+					<path d="M 28 0 L 0 0 0 28" fill="none" stroke="currentColor" stroke-width="0.75" />
+				</pattern>
+				<mask id="hv-grid-mask">
+					<rect x="0" y="0" width="560" height="540" fill="url(#hv-mask-fade)" />
+				</mask>
+			</defs>
+
+			<!-- Subtle geometric grid -->
+			<g class="hv-grid-color" mask="url(#hv-grid-mask)">
+				<rect x="20" y="2" width="520" height="520" fill="url(#hv-grid)" />
+			</g>
+
+			<!-- Precision instrument dial -->
+			<g class="hv-ticks-color" stroke="currentColor" stroke-linecap="round">
+				{ticks.map((t) => (
+					<line x1={t.x1} y1={t.y1} x2={t.x2} y2={t.y2} stroke-width={t.major ? '1.5' : '1'} opacity={t.major ? '0.85' : '0.4'} />
+				))}
+			</g>
+
+			<!-- Rotating orbital rings -->
+			<g class="hv-rotor">
+				<circle cx={centerX} cy={centerY} r="176" class="hv-ring-stroke" stroke="currentColor" stroke-width="1" stroke-dasharray="3 8" />
+				<circle cx={centerX} cy={centerY - 176} r="4" fill="#38bdf8" />
+				<circle cx={centerX + 152.4} cy={centerY + 88} r="3.5" fill="#34d399" />
+			</g>
+			<circle cx={centerX} cy={centerY} r="142" class="hv-ring-faint" stroke="currentColor" stroke-width="1" />
+
+			<!-- Cross circuit branches -->
+			<g class="hv-circuit-color" stroke="currentColor" stroke-width="1" opacity="0.55">
+				<path d="M104 262 H176 M384 262 H456" fill="none" />
+				<circle cx="104" cy="262" r="3" fill="currentColor" stroke="none" />
+				<circle cx="456" cy="262" r="3" fill="currentColor" stroke="none" />
+			</g>
+
+			<!-- Data conduits with travelling pulses -->
+			{conduits.map((c) => (
+				<g>
+					<path d={c.d} stroke="url(#hv-accent)" stroke-width="5" stroke-linecap="round" opacity="0.1" />
+					<path d={c.d} stroke="url(#hv-accent)" stroke-width="1.5" stroke-linecap="round" opacity="0.45" />
+					<path d={c.d} class="hv-flow-pulse" style={`animation-delay: ${c.delay}`} stroke="url(#hv-accent)" stroke-width="2.75" stroke-linecap="round" stroke-dasharray="12 118" />
+					<circle cx={c.end[0]} cy={c.end[1]} r="9" fill={c.color} opacity="0.16" />
+					<circle cx={c.end[0]} cy={c.end[1]} r="3.5" fill={c.color} />
+				</g>
+			))}
+
+			<!-- Central AI core chip -->
+			<circle cx={centerX} cy={centerY} r="118" fill="url(#hv-glow)" />
+			<g class="hv-pins" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+				<path d="M244 200v-10M264 200v-10M296 200v-10M316 200v-10" />
+				<path d="M244 324v10M264 324v10M296 324v10M316 324v10" />
+				<path d="M218 244h-10M218 264h-10M218 296h-10M218 316h-10" />
+				<path d="M342 244h10M342 264h10M342 296h10M342 316h10" />
+			</g>
+			<rect x="222" y="204" width="116" height="116" rx="30" fill="url(#hv-plate)" stroke="rgba(125, 211, 252, 0.5)" stroke-width="1.5" />
+			<rect x="230" y="212" width="100" height="100" rx="23" fill="none" stroke="rgba(255, 255, 255, 0.1)" stroke-width="1" />
+			<rect x="246" y="228" width="68" height="68" rx="18" fill="url(#hv-core-inner)" stroke="rgba(56, 189, 248, 0.3)" stroke-width="1" />
+
+			<!-- Neural mesh mark -->
+			<g stroke-linejoin="round">
+				<path d="M280 243 L298 255 L291 279 L269 279 L262 255 Z" stroke="url(#hv-accent)" stroke-width="1.5" fill="none" />
+				<path d="M280 262 L280 243 M280 262 L298 255 M280 262 L291 279 M280 262 L269 279 M280 262 L262 255" stroke="rgba(125, 211, 252, 0.4)" stroke-width="1.1" />
+				<circle cx="280" cy="262" r="12" fill="rgba(56, 189, 248, 0.22)" />
+				<circle cx="280" cy="243" r="3.6" fill="#0d2340" stroke="#38bdf8" stroke-width="1.8" />
+				<circle cx="298" cy="255" r="3.6" fill="#0d2340" stroke="#38bdf8" stroke-width="1.8" />
+				<circle cx="291" cy="279" r="3.6" fill="#0d2340" stroke="#34d399" stroke-width="1.8" />
+				<circle cx="269" cy="279" r="3.6" fill="#0d2340" stroke="#34d399" stroke-width="1.8" />
+				<circle cx="262" cy="255" r="3.6" fill="#0d2340" stroke="#38bdf8" stroke-width="1.8" />
+				<circle cx="280" cy="262" r="5.5" fill="url(#hv-accent)" />
+			</g>
+		</svg>
+
+		<!-- Glass node cards aligned with SVG conduits -->
+		<div class="hero-node-card hero-node-ai">
+			<div class="hero-node-icon hero-node-icon-blue">
+				<HomeIcon name="ai" />
+			</div>
+			<div class="hero-node-copy">
+				<p class="hero-node-title">AI Systems</p>
+				<p class="hero-node-sub">LLMs &amp; RAG</p>
+			</div>
+		</div>
+
+		<div class="hero-node-card hero-node-mobile">
+			<div class="hero-node-icon hero-node-icon-green">
+				<HomeIcon name="mobile" />
+			</div>
+			<div class="hero-node-copy">
+				<p class="hero-node-title">Mobile Apps</p>
+				<p class="hero-node-sub">iOS &amp; Android</p>
+			</div>
+		</div>
+
+		<div class="hero-node-card hero-node-cloud">
+			<div class="hero-node-icon hero-node-icon-cyan">
+				<HomeIcon name="cloud" />
+			</div>
+			<div class="hero-node-copy">
+				<p class="hero-node-title">Cloud &amp; APIs</p>
+				<p class="hero-node-sub">Node.js &amp; .NET</p>
+			</div>
+		</div>
+
+		<div class="hero-status-pill hero-status-left">
+			<span class="hero-status-dot hero-status-dot-green"></span>
+			Production-ready
+		</div>
+		<div class="hero-status-pill hero-status-right">
+			<span class="hero-status-dot hero-status-dot-blue"></span>
+			Native + Cloud
+		</div>
+	</div>
+</div>
+
+<style>
+	.hero-visual {
+		position: relative;
+		width: 100%;
+		max-width: 580px;
+		margin-inline: auto;
+	}
+
+	.hero-visual-glow {
+		position: absolute;
+		border-radius: 9999px;
+		filter: blur(64px);
+		pointer-events: none;
+	}
+
+	.hero-visual-glow-a {
+		width: 58%;
+		height: 50%;
+		top: 18%;
+		left: 8%;
+		background: rgba(14, 165, 233, 0.24);
+	}
+
+	.hero-visual-glow-b {
+		width: 48%;
+		height: 44%;
+		bottom: 8%;
+		right: 4%;
+		background: rgba(52, 211, 153, 0.18);
+	}
+
+	.hero-visual-stage {
+		position: relative;
+		width: 100%;
+		aspect-ratio: 560 / 540;
+	}
+
+	.hero-visual-svg {
+		position: absolute;
+		inset: 0;
+		width: 100%;
+		height: 100%;
+		overflow: visible;
+	}
+
+	.hv-grid-color {
+		color: rgba(125, 211, 252, 0.16);
+	}
+
+	.hv-ticks-color {
+		color: rgba(125, 211, 252, 0.32);
+	}
+
+	.hv-ring-stroke {
+		color: rgba(125, 211, 252, 0.32);
+	}
+
+	.hv-ring-faint {
+		color: rgba(125, 211, 252, 0.12);
+	}
+
+	.hv-circuit-color {
+		color: rgba(56, 189, 248, 0.5);
+	}
+
+	.hv-pins {
+		color: rgba(125, 211, 252, 0.55);
+	}
+
+	.hv-rotor {
+		transform-origin: 280px 262px;
+		animation: hv-spin 80s linear infinite;
+	}
+
+	.hv-flow-pulse {
+		stroke-dashoffset: 130;
+		animation: hv-dash 3.4s linear infinite;
+	}
+
+	.hero-node-card {
+		position: absolute;
+		z-index: 2;
+		display: flex;
+		align-items: center;
+		gap: 0.65rem;
+		padding: 0.72rem 0.9rem;
+		border-radius: 1rem;
+		width: max-content;
+		background: linear-gradient(145deg, rgba(20, 47, 82, 0.92), rgba(9, 24, 44, 0.95));
+		backdrop-filter: blur(12px);
+		-webkit-backdrop-filter: blur(12px);
+		border: 1px solid rgba(125, 211, 252, 0.24);
+		box-shadow:
+			0 22px 44px -20px rgba(0, 0, 0, 0.7),
+			inset 0 1px 0 rgba(255, 255, 255, 0.08);
+		transform: translate(-50%, -50%);
+		animation: hv-float 7s ease-in-out infinite;
+	}
+
+	.hero-node-ai {
+		left: 23%;
+		top: 18.5%;
+	}
+
+	.hero-node-mobile {
+		left: 77%;
+		top: 18.5%;
+		animation-delay: -2.3s;
+	}
+
+	.hero-node-cloud {
+		left: 50%;
+		top: 81%;
+		animation-delay: -4.6s;
+	}
+
+	.hero-node-icon {
+		display: flex;
+		align-items: center;
+		justify-content: center;
+		width: 2.5rem;
+		height: 2.5rem;
+		flex: 0 0 auto;
+		border-radius: 0.75rem;
+		font-size: 1.3rem;
+	}
+
+	.hero-node-icon-blue {
+		background: linear-gradient(140deg, rgba(56, 189, 248, 0.24), rgba(0, 113, 188, 0.2));
+		color: #7dd3fc;
+		border: 1px solid rgba(125, 211, 252, 0.28);
+	}
+
+	.hero-node-icon-green {
+		background: linear-gradient(140deg, rgba(52, 211, 153, 0.24), rgba(34, 197, 94, 0.18));
+		color: #6ee7b7;
+		border: 1px solid rgba(110, 231, 183, 0.28);
+	}
+
+	.hero-node-icon-cyan {
+		background: linear-gradient(140deg, rgba(34, 211, 238, 0.22), rgba(14, 165, 233, 0.2));
+		color: #67e8f9;
+		border: 1px solid rgba(103, 232, 249, 0.28);
+	}
+
+	.hero-node-title {
+		margin: 0;
+		font-size: 0.92rem;
+		font-weight: 700;
+		line-height: 1.2;
+		color: #f0f7ff;
+		white-space: nowrap;
+	}
+
+	.hero-node-sub {
+		margin: 0.22rem 0 0;
+		font-size: 0.73rem;
+		line-height: 1.2;
+		color: #93b4d8;
+		white-space: nowrap;
+	}
+
+	.hero-status-pill {
+		position: absolute;
+		z-index: 2;
+		bottom: 6.5%;
+		display: inline-flex;
+		align-items: center;
+		gap: 0.45rem;
+		padding: 0.4rem 0.7rem;
+		border-radius: 9999px;
+		font-size: 0.7rem;
+		font-weight: 700;
+		letter-spacing: 0.02em;
+		color: #c9def5;
+		background: rgba(10, 28, 50, 0.78);
+		border: 1px solid rgba(125, 211, 252, 0.18);
+		backdrop-filter: blur(8px);
+		-webkit-backdrop-filter: blur(8px);
+		white-space: nowrap;
+	}
+
+	.hero-status-left {
+		left: 2%;
+	}
+
+	.hero-status-right {
+		right: 2%;
+	}
+
+	.hero-status-dot {
+		width: 0.42rem;
+		height: 0.42rem;
+		border-radius: 9999px;
+	}
+
+	.hero-status-dot-green {
+		background: #34d399;
+		box-shadow: 0 0 0 4px rgba(52, 211, 153, 0.16);
+		animation: hv-pulse-dot 2.6s ease-in-out infinite;
+	}
+
+	.hero-status-dot-blue {
+		background: #38bdf8;
+		box-shadow: 0 0 0 4px rgba(56, 189, 248, 0.16);
+		animation: hv-pulse-dot 2.6s ease-in-out infinite 1.3s;
+	}
+
+	@media (max-width: 639px) {
+		.hero-node-card {
+			gap: 0.42rem;
+			padding: 0.48rem 0.6rem;
+			border-radius: 0.8rem;
+		}
+
+		.hero-node-icon {
+			width: 1.85rem;
+			height: 1.85rem;
+			border-radius: 0.55rem;
+			font-size: 1rem;
+		}
+
+		.hero-node-title {
+			font-size: 0.74rem;
+		}
+
+		.hero-node-sub {
+			font-size: 0.62rem;
+			margin-top: 0.14rem;
+		}
+
+		.hero-status-pill {
+			display: none;
+		}
+	}
+
+	@keyframes hv-spin {
+		to {
+			transform: rotate(360deg);
+		}
+	}
+
+	@keyframes hv-dash {
+		from {
+			stroke-dashoffset: 130;
+		}
+		to {
+			stroke-dashoffset: 0;
+		}
+	}
+
+	@keyframes hv-float {
+		0%,
+		100% {
+			transform: translate(-50%, -50%);
+		}
+		50% {
+			transform: translate(-50%, calc(-50% - 6px));
+		}
+	}
+
+	@keyframes hv-pulse-dot {
+		0%,
+		100% {
+			opacity: 1;
+		}
+		50% {
+			opacity: 0.45;
+		}
+	}
+
+	@media (prefers-reduced-motion: reduce) {
+		.hv-rotor,
+		.hv-flow-pulse,
+		.hero-node-card,
+		.hero-status-dot {
+			animation: none !important;
+		}
+
+		.hv-flow-pulse {
+			stroke-dasharray: none;
+			opacity: 0.6;
+		}
+	}
+</style>
