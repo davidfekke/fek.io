@@ -15,13 +15,13 @@
             "/images/icats/icatyears1.jpg",
             "/images/icats/icatyears2.jpg"
         ] },
-    { "name": "iLottoNum",
-        "description": "This program randomly picks a number from the starting value to the end value. It is written as way for groups to quickly pick a number for giveaways at meetings. This is the Ad free version of this application.",
-        "uri": "https://itunes.apple.com/us/app/ilottonumber-paid/id377813705?ls=1&mt=8",
-        "icon": "/images/ilottonum/ilottoicon.png",
+    { "name": "Celery",
+        "description": "Celery – Smarter Shopping Made Easy. Rising food costs, inflation and shortages have made the last few years have made grocery shopping a challenge, making it hard to make the family food budget stretch to the end of the month. What is Celery? Celery is transforming the way consumers shop for groceries by saving time, money, and energy. Whether planning your weekly shopping trip or looking for last-minute deals, Celery makes the experience faster, smarter, and more personalized.",
+        "uri": "https://apps.apple.com/us/app/celery/id6444901784",
+        "icon": "/images/celery/512.png",
         "screens": [
-            "/images/ilottonum/ilottonum1.jpg",
-            "/images/ilottonum/ilottonum2.jpg",
-            "/images/ilottonum/ilottonum3.jpg"
+            "/images/celery/celery1.jpg",
+            "/images/celery/celery2.jpg",
+            "/images/celery/celery3.jpg"
         ]  }
 ]
