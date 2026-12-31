@@ -24,8 +24,9 @@ const description = Astro.props.description;
 const showBanner = Astro.props.showBanner ?? true;
 const fullWidthMain = Astro.props.fullWidthMain ?? false;
 const type = Astro.props.type ?? 'website';
-const imagePath = Astro.props.image ?? url('/downtown3x-60.jpg');
-const imageAlt = Astro.props.imageAlt ?? 'FEK.IO - Mobile, Web, and AI Engineering';
+// Prefer an explicit social image, then the page's cover/banner image, then a branded default.
+const imagePath = Astro.props.image ?? coverImage ?? url('/images/blogheadergraphic-3x.jpg');
+const imageAlt = Astro.props.imageAlt ?? (coverImage ? title : 'FEK.IO - Mobile, Web, and AI Engineering');
 const siteBase = Astro.site ?? new URL('https://fek.io');
 const canonicalURL = new URL(Astro.url.pathname, siteBase).href;
 const ogImage = new URL(imagePath, siteBase).href;
