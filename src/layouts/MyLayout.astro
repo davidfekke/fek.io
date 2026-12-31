@@ -13,6 +13,9 @@ type Props = {
 	description?: string;
 	showBanner?: boolean;
 	fullWidthMain?: boolean;
+	image?: string;
+	imageAlt?: string;
+	type?: 'website' | 'article';
 }
 
 const coverImage = Astro.props.coverImage;
@@ -20,6 +23,12 @@ const title = Astro.props.title || 'FEK.IO';
 const description = Astro.props.description;
 const showBanner = Astro.props.showBanner ?? true;
 const fullWidthMain = Astro.props.fullWidthMain ?? false;
+const type = Astro.props.type ?? 'website';
+const imagePath = Astro.props.image ?? url('/downtown3x-60.jpg');
+const imageAlt = Astro.props.imageAlt ?? 'FEK.IO - Mobile, Web, and AI Engineering';
+const siteBase = Astro.site ?? new URL('https://fek.io');
+const canonicalURL = new URL(Astro.url.pathname, siteBase).href;
+const ogImage = new URL(imagePath, siteBase).href;
 ---
 
 <html lang="en">
@@ -30,6 +39,24 @@ const fullWidthMain = Astro.props.fullWidthMain ?? false;
 		<meta name="generator" content={Astro.generator} />
 		<title>{title}</title>
 		{description && <meta name="description" content={description} />}
+		<link rel="canonical" href={canonicalURL} />
+
+		<!-- Open Graph / Facebook -->
+		<meta property="og:type" content={type} />
+		<meta property="og:url" content={canonicalURL} />
+		<meta property="og:title" content={title} />
+		{description && <meta property="og:description" content={description} />}
+		<meta property="og:image" content={ogImage} />
+		<meta property="og:image:alt" content={imageAlt} />
+		<meta property="og:site_name" content="FEK.IO" />
+
+		<!-- X / Twitter -->
+		<meta name="twitter:card" content="summary_large_image" />
+		<meta name="twitter:url" content={canonicalURL} />
+		<meta name="twitter:title" content={title} />
+		{description && <meta name="twitter:description" content={description} />}
+		<meta name="twitter:image" content={ogImage} />
+		<meta name="twitter:image:alt" content={imageAlt} />
 		<GoogleAnalytics />
 	</head>
 
