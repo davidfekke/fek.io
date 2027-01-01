@@ -1,0 +1,82 @@
+[
+  {
+    "slug": "blog-header",
+    "name": "Blog Header",
+    "tagline": "Generate custom blog header art on your Mac — without the cloud.",
+    "description": "Turn a headline or article into a wide PNG on your Mac. Qwen3 writes and encodes an illustration prompt, FLUX.2 Klein generates the artwork, and an autoencoder decodes it into RGB pixels. Inference runs locally, with no web service, API key, Python environment, or external inference command.",
+    "version": "0.1.1",
+    "platform": "macOS · Apple silicon",
+    "price": "Free · Open source",
+    "icon": "/images/blog-header/icon.png",
+    "screens": [
+      "/images/blog-header/screenshot1.png",
+      
+      "/images/blog-header/screenshot4.png",
+      "/images/blog-header/screenshot5.png"
+    ],
+    "download": "https://github.com/davidfekke/blog-header/releases/download/0.1.1/Blog.Header-notarized.zip",
+    "downloadLabel": "Download for macOS",
+    "source": "https://github.com/davidfekke/blog-header",
+    "releaseNotes": "Version 0.1.1 adds Markdown import: open or drop a .md, .markdown, or .mdx file to pre-populate the Headline and Body fields.",
+    "features": [
+      {
+        "title": "From article to illustration",
+        "description": "Enter a headline and optional body, or import a Markdown file. The app reads the title from YAML frontmatter and copies the rest of the post into the body field."
+      },
+      {
+        "title": "Runs entirely on your Mac",
+        "description": "Qwen3 writes the prompt, FLUX.2 Klein renders the image, and a FLUX.2 autoencoder decodes it using Rust, Candle, Apple Accelerate and Metal. Your article and prompt never leave your machine."
+      },
+      {
+        "title": "Same executable, app or CLI",
+        "description": "The GPUI Mac window and the command line share one Rust executable. Use Finder for interactive work, or run the CLI for scripting and batch generation."
+      },
+      {
+        "title": "Live previews and control",
+        "description": "Watch the model's current prediction after each of the first three Euler steps, or turn previews off to skip three extra decoder passes. Reuse a seed for repeatable artwork, or review and edit the prompt before rendering."
+      },
+      {
+        "title": "Sized for headers",
+        "description": "Defaults to 1024 × 512 pixels. Custom widths and heights can be any multiple of 16 from 128 through 2048, up to 1,048,576 pixels total."
+      },
+      {
+        "title": "Verified local model downloads",
+        "description": "On first generation the app downloads missing model files from Hugging Face into a folder you choose, checking size and SHA-256 checksums before saving. Once present, it works offline."
+      }
+    ],
+    "steps": [
+      {
+        "title": "Add your story",
+        "description": "Type a Headline and an optional Body, or press ⌘O / drag a Markdown file onto Open or drop Markdown…"
+      },
+      {
+        "title": "Generate the header",
+        "description": "Keep the default 1024 × 512 size or set a custom size, pick a model folder if prompted, then click Generate header or press ⌘ Return."
+      },
+      {
+        "title": "Save the PNG",
+        "description": "Follow the progress bar through prompt writing, denoising and decoding, then click Save PNG… or press ⌘ S before generating another image."
+      }
+    ],
+    "specs": [
+      { "label": "Platform", "value": "macOS (Apple silicon)" },
+      { "label": "Current version", "value": "0.1.1" },
+      { "label": "Default image size", "value": "1024 × 512 PNG" },
+      { "label": "Custom sizes", "value": "Multiples of 16, 128–2048, max 1,048,576 px" },
+      { "label": "Model download", "value": "~5.44 GB (or ~2.50 GB for --prompt-only)" },
+      { "label": "License", "value": "MIT + NO CLAUDE" }
+    ],
+    "shortcuts": [
+      { "keys": "⌘ Return", "action": "Generate header" },
+      { "keys": "⌘ O", "action": "Open a Markdown file" },
+      { "keys": "⌘ S", "action": "Save the generated PNG" },
+      { "keys": "Tab / Shift Tab", "action": "Move between fields" }
+    ],
+    "cliExample": "./target/release/blog-header \\\n  --headline \"Flying through a solar eclipse\" \\\n  --body-file examples/eclipse.md \\\n  --seed 137 \\\n  --output ./images/eclipse.png",
+    "models": [
+      { "file": "Qwen3-4B-Q4_K_M.gguf", "role": "Quantized prompt writer, tokenizer and text encoder" },
+      { "file": "flux-2-klein-4b-Q4_K_M.gguf", "role": "Distilled FLUX.2 Klein 4B transformer" },
+      { "file": "flux2_ae.safetensors", "role": "FLUX.2 autoencoder" }
+    ]
+  }
+]

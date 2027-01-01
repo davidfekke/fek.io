@@ -1,0 +1,584 @@
+---
+import MyLayout from '../../layouts/MyLayout.astro';
+import HomeIcon from '../../components/home/HomeIcon.astro';
+import PageCta from '../../components/PageCta.astro';
+import PageReveal from '../../components/PageReveal.astro';
+import appData from '../../data/apps.json';
+import { url } from '../../utils/url';
+import '../../styles/inner-page.css';
+
+type DesktopApp = {
+  slug: string;
+  name: string;
+  tagline: string;
+  description: string;
+  version: string;
+  platform: string;
+  price: string;
+  icon: string;
+  screens?: string[];
+  download: string;
+  downloadLabel: string;
+  source: string;
+  releaseNotes: string;
+  features: { title: string; description: string }[];
+  steps: { title: string; description: string }[];
+  specs: { label: string; value: string }[];
+  shortcuts: { keys: string; action: string }[];
+  cliExample: string;
+  models: { file: string; role: string }[];
+};
+
+export async function getStaticPaths() {
+  return appData.map((app: DesktopApp) => ({
+    params: { name: app.slug },
+    props: { app },
+  }));
+}
+
+const { app } = Astro.props as { app: DesktopApp };
+const featureIcons = ['ai', 'shield', 'layers', 'spark', 'compass', 'check'];
+---
+<MyLayout
+  title={`${app.name} — Mac App | FEK.IO`}
+  description={app.description}
+  showBanner={false}
+  fullWidthMain={true}
+>
+  <div class="page-shell">
+    <section class="page-hero">
+      <div class="page-hero-grid" aria-hidden="true"></div>
+      <div class="page-hero-orb page-hero-orb-one" aria-hidden="true"></div>
+      <div class="page-hero-orb page-hero-orb-two" aria-hidden="true"></div>
+      <div class="page-container" data-reveal>
+        <p class="page-hero-eyebrow">
+          <span class="page-hero-eyebrow-dot" aria-hidden="true"></span>
+          FEK.IO | Mac Apps
+        </p>
+        <h1 class="page-title">{app.name}</h1>
+        <p class="page-hero-lead">{app.tagline}</p>
+        <div class="app-meta-row">
+          <span class="page-pill">{app.platform}</span>
+          <span class="page-pill app-pill-version">v{app.version}</span>
+          <span class="page-pill app-pill-free">{app.price}</span>
+        </div>
+        <div class="page-cta-row">
+          <a class="page-btn page-btn-light" href={app.download}>
+            {app.downloadLabel}
+            <span class="page-btn-icon"><HomeIcon name="arrow-up-right" /></span>
+          </a>
+          <a class="page-btn page-btn-glass" href={app.source} target="_blank" rel="noopener noreferrer">
+            View on GitHub
+            <span class="page-btn-icon"><HomeIcon name="arrow-up-right" /></span>
+          </a>
+          <a class="page-btn page-btn-glass" href={url('/products')}>All products</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="page-section page-section-tint" aria-labelledby="app-overview-heading">
+      <div class="page-container">
+        <div class="page-card app-overview" data-reveal>
+          <div class="app-overview-icon">
+            <img src={url(app.icon)} alt={`${app.name} app icon`} />
+          </div>
+          <div class="app-overview-copy">
+            <span class="page-pill app-pill-mac">Mac app</span>
+            <h2 id="app-overview-heading">{app.name}</h2>
+            <p>{app.description}</p>
+            <div class="app-overview-actions">
+              <a class="page-btn page-btn-primary" href={app.download}>
+                {app.downloadLabel}
+                <span class="page-btn-icon"><HomeIcon name="arrow-up-right" /></span>
+              </a>
+              <a class="page-text-link" href={url('/products')}>
+                Back to products
+                <span class="page-btn-icon"><HomeIcon name="arrow-right" /></span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        {app.screens && app.screens.length > 0 && (
+          <div class="app-screens" aria-label={`${app.name} screenshots`}>
+            {app.screens.map((screen, index) => (
+              <figure class="page-card app-screen" data-reveal style={`--reveal-delay: ${index * 90}ms`}>
+                <a href={url(screen)} target="_blank" rel="noopener noreferrer">
+                  <img src={url(screen)} alt={`${app.name} screenshot ${index + 1}`} loading="lazy" />
+                </a>
+              </figure>
+            ))}
+          </div>
+        )}
+      </div>
+    </section>
+
+    <section class="page-section page-section-white" aria-labelledby="app-features-heading">
+      <div class="page-container">
+        <div class="page-section-header" data-reveal>
+          <div class="page-section-header-main">
+            <p class="page-eyebrow"><HomeIcon name="spark" /> Features</p>
+            <h2 id="app-features-heading" class="page-section-title">Art direction without the round trip</h2>
+          </div>
+          <p class="page-section-lead">
+            A native Mac window for the creative loop, with a command-line interface for everything else.
+          </p>
+        </div>
+        <div class="app-features">
+          {app.features.map((feature, index) => (
+            <article class="page-card page-card-hover app-feature" data-reveal style={`--reveal-delay: ${index * 70}ms`}>
+              <span class="page-icon-box"><HomeIcon name={featureIcons[index % featureIcons.length]} /></span>
+              <h3>{feature.title}</h3>
+              <p>{feature.description}</p>
+            </article>
+          ))}
+        </div>
+      </div>
+    </section>
+
+    <section class="page-section page-section-tint" aria-labelledby="app-steps-heading">
+      <div class="page-container">
+        <div class="page-section-header" data-reveal>
+          <div class="page-section-header-main">
+            <p class="page-eyebrow"><HomeIcon name="compass" /> How it works</p>
+            <h2 id="app-steps-heading" class="page-section-title">From headline to PNG in three steps</h2>
+          </div>
+          <p class="page-section-lead">
+            Unzip the release archive, double-click <strong>Blog Header.app</strong>, and start with an idea.
+          </p>
+        </div>
+        <div class="app-steps">
+          {app.steps.map((step, index) => (
+            <div class="page-card app-step" data-reveal style={`--reveal-delay: ${index * 90}ms`}>
+              <span class="app-step-number" aria-hidden="true">{index + 1}</span>
+              <h3>{step.title}</h3>
+              <p>{step.description}</p>
+            </div>
+          ))}
+        </div>
+
+        <div class="app-details-grid">
+          <div class="page-card app-shortcuts" data-reveal>
+            <h3><HomeIcon name="code" /> Keyboard shortcuts</h3>
+            <dl>
+              {app.shortcuts.map((shortcut) => (
+                <div class="app-shortcut-row">
+                  <dt><kbd>{shortcut.keys}</kbd></dt>
+                  <dd>{shortcut.action}</dd>
+                </div>
+              ))}
+            </dl>
+          </div>
+          <div class="app-code-card" data-reveal style="--reveal-delay: 100ms">
+            <div class="app-code-head">
+              <span><HomeIcon name="code" /> From the terminal</span>
+              <span class="app-code-subtitle">CLI example</span>
+            </div>
+            <pre><code>{app.cliExample}</code></pre>
+            <p>
+              Set <code>GGUF_HOME</code> to your model folder for CLI runs, or pass{' '}
+              <code>--models-dir</code> for a single run. Omit <code>--seed</code> for new artwork.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="page-section page-section-white" aria-labelledby="app-specs-heading">
+      <div class="page-container">
+        <div class="page-section-header" data-reveal>
+          <div class="page-section-header-main">
+            <p class="page-eyebrow"><HomeIcon name="shield" /> Requirements &amp; models</p>
+            <h2 id="app-specs-heading" class="page-section-title">Everything stays local</h2>
+          </div>
+          <p class="page-section-lead">
+            Model weights are downloaded on demand from Hugging Face into a folder you choose. The app verifies
+            each file's size and SHA-256 checksum, then reuses it offline.
+          </p>
+        </div>
+        <div class="app-specs-grid">
+          <div class="page-card app-specs" data-reveal>
+            <h3>At a glance</h3>
+            <dl>
+              {app.specs.map((spec) => (
+                <div class="app-spec-row">
+                  <dt>{spec.label}</dt>
+                  <dd>{spec.value}</dd>
+                </div>
+              ))}
+            </dl>
+          </div>
+          <div class="page-card app-models" data-reveal style="--reveal-delay: 90ms">
+            <h3>Model files</h3>
+            <ul>
+              {app.models.map((model) => (
+                <li>
+                  <code>{model.file}</code>
+                  <span>{model.role}</span>
+                </li>
+              ))}
+            </ul>
+            <p class="app-models-note">
+              Allow about 5.44 GB for all three files, or 2.50 GB for <code>--prompt-only</code>.
+            </p>
+          </div>
+        </div>
+
+        <div class="app-release-note page-card" data-reveal>
+          <span class="page-pill">What's new in v{app.version}</span>
+          <p>{app.releaseNotes}</p>
+          <a class="page-text-link" href={`${app.source}/releases`} target="_blank" rel="noopener noreferrer">
+            All releases
+            <span class="page-btn-icon"><HomeIcon name="arrow-up-right" /></span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <PageCta />
+  </div>
+  <PageReveal />
+</MyLayout>
+
+<style>
+  .app-meta-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.65rem;
+    margin-top: 1.6rem;
+  }
+
+  .app-pill-version {
+    color: #bfe3ff;
+    background: rgba(56, 189, 248, 0.12);
+    border-color: rgba(125, 211, 252, 0.28);
+  }
+
+  .app-pill-free {
+    color: #15803d;
+    background: #effcf4;
+    border-color: rgba(34, 197, 94, 0.2);
+  }
+
+  .app-pill-mac {
+    color: #0066aa;
+    background: #eff7ff;
+    border-color: rgba(0, 113, 188, 0.18);
+  }
+
+  .app-overview {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.75rem;
+    align-items: center;
+    padding: clamp(1.5rem, 3.5vw, 2.5rem);
+  }
+
+  @media (min-width: 768px) {
+    .app-overview {
+      grid-template-columns: auto minmax(0, 1fr);
+      gap: 2.5rem;
+    }
+  }
+
+  .app-overview-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 1.5rem;
+    border-radius: 1.5rem;
+    background:
+      radial-gradient(circle at 80% 15%, rgba(56, 189, 248, 0.16), transparent 55%),
+      linear-gradient(180deg, #eef7ff 0%, #f5fbf9 100%);
+    border: 1px solid rgba(13, 35, 64, 0.06);
+  }
+
+  .app-overview-icon img {
+    display: block;
+    width: 8rem;
+    height: 8rem;
+    object-fit: contain;
+    border-radius: 1.5rem;
+    box-shadow: 0 18px 36px -16px rgba(8, 30, 56, 0.35);
+  }
+
+  .app-overview-copy h2 {
+    margin: 1rem 0 0.75rem;
+    font-size: clamp(1.5rem, 3vw, 2rem);
+    font-weight: 800;
+    letter-spacing: -0.025em;
+    color: #0b1d33;
+  }
+
+  .app-overview-copy p {
+    margin: 0;
+    font-size: 1.05rem;
+    line-height: 1.7;
+    color: #45596e;
+    max-width: 62ch;
+  }
+
+  .app-overview-actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 1.25rem;
+    margin-top: 2rem;
+  }
+
+  .app-screens {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 22rem), 1fr));
+    gap: 1.35rem;
+    margin-top: 2.5rem;
+  }
+
+  .app-screen {
+    margin: 0;
+    padding: 0.75rem;
+    background: #ffffff;
+  }
+
+  .app-screen a {
+    display: block;
+    border-radius: 0.85rem;
+    overflow: hidden;
+  }
+
+  .app-screen img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 0.85rem;
+  }
+
+  .app-features,
+  .app-steps,
+  .app-specs-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.35rem;
+  }
+
+  @media (min-width: 768px) {
+    .app-features {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .app-steps {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+    .app-specs-grid {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+  }
+
+  .app-feature,
+  .app-step,
+  .app-specs,
+  .app-models,
+  .app-shortcuts {
+    padding: 1.65rem;
+  }
+
+  .app-feature h3,
+  .app-step h3,
+  .app-specs h3,
+  .app-models h3,
+  .app-shortcuts h3 {
+    margin: 1.1rem 0 0.6rem;
+    font-size: 1.15rem;
+    font-weight: 800;
+    letter-spacing: -0.015em;
+    color: #0b1d33;
+  }
+
+  .app-feature p,
+  .app-step p {
+    margin: 0;
+    font-size: 0.96rem;
+    line-height: 1.68;
+    color: #45596e;
+  }
+
+  .app-step {
+    position: relative;
+  }
+
+  .app-step-number {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 2.4rem;
+    height: 2.4rem;
+    border-radius: 0.75rem;
+    font-size: 1rem;
+    font-weight: 800;
+    color: #0066aa;
+    background: #eff7ff;
+    border: 1px solid rgba(0, 113, 188, 0.16);
+  }
+
+  .app-details-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.35rem;
+    margin-top: 1.35rem;
+  }
+
+  @media (min-width: 900px) {
+    .app-details-grid {
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr);
+    }
+  }
+
+  .app-shortcuts h3,
+  .app-code-head {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    margin: 0 0 1.1rem;
+    font-size: 1.05rem;
+    font-weight: 800;
+    color: #0b1d33;
+  }
+
+  .app-shortcuts dl,
+  .app-specs dl {
+    margin: 0;
+  }
+
+  .app-shortcut-row,
+  .app-spec-row {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 0.5rem 1rem;
+    padding: 0.7rem 0;
+    border-top: 1px solid rgba(13, 35, 64, 0.07);
+    font-size: 0.94rem;
+  }
+
+  .app-shortcut-row dt,
+  .app-spec-row dt {
+    color: #45596e;
+  }
+
+  .app-shortcut-row dd,
+  .app-spec-row dd {
+    margin: 0;
+    font-weight: 700;
+    color: #0b1d33;
+    text-align: right;
+  }
+
+  kbd {
+    display: inline-block;
+    padding: 0.25rem 0.55rem;
+    border-radius: 0.45rem;
+    font-family: inherit;
+    font-size: 0.85rem;
+    font-weight: 700;
+    color: #0066aa;
+    background: #eff7ff;
+    border: 1px solid rgba(0, 113, 188, 0.18);
+  }
+
+  .app-code-card {
+    padding: 1.65rem;
+    border-radius: 1.25rem;
+    background: #081629;
+    color: #d8e9f8;
+    border: 1px solid rgba(125, 211, 252, 0.16);
+    box-shadow: 0 18px 36px -24px rgba(5, 13, 26, 0.8);
+  }
+
+  .app-code-head {
+    justify-content: space-between;
+    margin-bottom: 0.9rem;
+    color: #eef7ff;
+  }
+
+  .app-code-subtitle {
+    font-size: 0.76rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: #7dd3fc;
+  }
+
+  .app-code-card pre {
+    margin: 0;
+    padding: 1.1rem 1.25rem;
+    overflow-x: auto;
+    border-radius: 0.85rem;
+    background: rgba(5, 13, 26, 0.8);
+    border: 1px solid rgba(125, 211, 252, 0.12);
+    font-size: 0.85rem;
+    line-height: 1.65;
+  }
+
+  .app-code-card p {
+    margin: 1rem 0 0;
+    font-size: 0.9rem;
+    line-height: 1.65;
+    color: #b9cfe5;
+  }
+
+  .app-code-card code,
+  .app-models code {
+    font-size: 0.9em;
+    padding: 0.1rem 0.35rem;
+    border-radius: 0.35rem;
+    background: rgba(125, 211, 252, 0.12);
+  }
+
+  .app-models ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  .app-models li {
+    display: flex;
+    flex-direction: column;
+    gap: 0.35rem;
+    padding: 0.8rem 0;
+    border-top: 1px solid rgba(13, 35, 64, 0.07);
+    font-size: 0.92rem;
+    color: #45596e;
+  }
+
+  .app-models li code {
+    align-self: flex-start;
+    color: #0066aa;
+    background: #eff7ff;
+    word-break: break-all;
+  }
+
+  .app-models-note {
+    margin: 1rem 0 0;
+    font-size: 0.9rem;
+    line-height: 1.6;
+    color: #45596e;
+  }
+
+  .app-release-note {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 1rem 1.5rem;
+    margin-top: 1.35rem;
+    padding: 1.4rem 1.65rem;
+  }
+
+  .app-release-note p {
+    margin: 0;
+    flex: 1 1 24rem;
+    font-size: 0.96rem;
+    line-height: 1.6;
+    color: #45596e;
+  }
+</style>

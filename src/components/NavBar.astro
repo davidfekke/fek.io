@@ -23,7 +23,7 @@ function isActive(link: string) {
     return currentPath.includes('/blog');
   }
   if (target.endsWith('/products')) {
-    return currentPath.includes('/products');
+    return currentPath.includes('/products') || currentPath.includes('/apps');
   }
   return currentPath === target;
 }

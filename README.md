@@ -35,6 +35,24 @@ to check the CLI. Use `npm run build` and `npm run preview` for a production
 preview. Commit source and lockfiles. Generated indexes and caches are ignored.
 Only `dist/` is deployed to Pages.
 
+## Product pages
+
+There are two kinds of product pages:
+
+- `src/data/products.json` drives the original mobile app pages at
+  `/products/<name>` via `src/pages/products/[name].astro`.
+- `src/data/apps.json` drives the custom desktop/Mac app pages at
+  `/apps/<slug>` via `src/pages/apps/[name].astro`. Each entry supplies its own
+  tagline, features, steps, shortcuts, specs and model details, plus download
+  and source links. The icon and screenshots live under `public/images/`.
+
+Both appear on `/products`, with a "Mac app" badge on desktop entries. To list
+another Mac app, add an object to `src/data/apps.json` and put its icon and
+screenshots in `public/images/<app>/`. Screenshots are listed as root-absolute
+paths in the entry's `screens` array and link to the full-size image on click.
+For a one-off hand-written page, add a static `.astro` file under
+`src/pages/apps/` using the same `inner-page.css` design system.
+
 ## Cookie consent
 
 Google Analytics loads only in production with `GA_ID` set and a valid, explicit

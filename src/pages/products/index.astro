@@ -4,6 +4,7 @@ import HomeIcon from '../../components/home/HomeIcon.astro';
 import PageCta from '../../components/PageCta.astro';
 import PageReveal from '../../components/PageReveal.astro';
 import productData from '../../data/products.json';
+import appData from '../../data/apps.json';
 import { url } from '../../utils/url';
 import '../../styles/inner-page.css';
 
@@ -30,8 +31,57 @@ const title = "Products"
       </div>
     </section>
 
-    <section class="page-section page-section-tint" aria-label="Products">
+    <section class="page-section page-section-tint" aria-labelledby="mac-apps-heading">
       <div class="page-container">
+        <div class="page-section-header" data-reveal>
+          <div class="page-section-header-main">
+            <p class="page-eyebrow"><HomeIcon name="layers" /> Desktop</p>
+            <h2 id="mac-apps-heading" class="page-section-title">Mac apps</h2>
+          </div>
+          <p class="page-section-lead">
+            Native macOS tools with their own product pages, download links and source code.
+          </p>
+        </div>
+        <div class="products-grid">
+          {appData.map((app, index) => (
+            <article class="page-card page-card-hover product-card" data-reveal style={`--reveal-delay: ${index * 90}ms`}>
+              <div class="product-card-stage">
+                <a href={url(`/apps/${app.slug}`)} class="product-icon-link">
+                  <img src={url(app.icon)} alt={app.name} class="product-icon" />
+                </a>
+                <span class="page-pill app-badge">Mac app</span>
+              </div>
+              <div class="product-body">
+                <h3 class="product-title">
+                  <a href={url(`/apps/${app.slug}`)}>{app.name}</a>
+                </h3>
+                <p class="product-desc">{app.tagline}</p>
+                <div class="product-footer">
+                  <a class="page-text-link" href={url(`/apps/${app.slug}`)}>
+                    Details
+                    <span class="page-btn-icon"><HomeIcon name="arrow-right" /></span>
+                  </a>
+                  <a class="page-btn page-btn-primary product-download" href={app.download}>
+                    Download
+                    <span class="page-btn-icon"><HomeIcon name="arrow-up-right" /></span>
+                  </a>
+                </div>
+              </div>
+            </article>
+          ))}
+        </div>
+      </div>
+    </section>
+
+    <section class="page-section page-section-white" aria-labelledby="mobile-apps-heading">
+      <div class="page-container">
+        <div class="page-section-header" data-reveal>
+          <div class="page-section-header-main">
+            <p class="page-eyebrow"><HomeIcon name="mobile" /> Mobile</p>
+            <h2 id="mobile-apps-heading" class="page-section-title">iOS apps</h2>
+          </div>
+          <p class="page-section-lead">Apps from the original catalog, available on the App Store.</p>
+        </div>
         <div class="products-grid">
           {productData.map((product, index) => (
             <article class="page-card page-card-hover product-card" data-reveal style={`--reveal-delay: ${index * 90}ms`}>
@@ -42,9 +92,9 @@ const title = "Products"
                 <span class="page-pill product-price">FREE</span>
               </div>
               <div class="product-body">
-                <h2 class="product-title">
+                <h3 class="product-title">
                   <a href={url(`/products/${product.name.toLocaleLowerCase()}`)}>{product.name}</a>
-                </h2>
+                </h3>
                 <p class="product-desc">{product.description}</p>
                 <div class="product-footer">
                   <a class="page-text-link" href={url(`/products/${product.name.toLocaleLowerCase()}`)}>
@@ -130,6 +180,12 @@ const title = "Products"
     color: #15803d;
     background: #effcf4;
     border-color: rgba(34, 197, 94, 0.2);
+  }
+
+  .app-badge {
+    color: #0066aa;
+    background: #eff7ff;
+    border-color: rgba(0, 113, 188, 0.18);
   }
 
   .product-body {
