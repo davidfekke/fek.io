@@ -16,17 +16,30 @@ type DesktopApp = {
   platform: string;
   price: string;
   icon: string;
+  ogImage?: string;
   screens?: string[];
   download: string;
   downloadLabel: string;
   source: string;
   releaseNotes: string;
+  featuresTitle?: string;
+  featuresLead?: string;
   features: { title: string; description: string }[];
+  stepsTitle?: string;
+  stepsLead?: string;
   steps: { title: string; description: string }[];
+  specsEyebrow?: string;
+  specsTitle?: string;
+  specsLead?: string;
   specs: { label: string; value: string }[];
-  shortcuts: { keys: string; action: string }[];
-  cliExample: string;
-  models: { file: string; role: string }[];
+  shortcuts?: { keys: string; action: string }[];
+  cliTitle?: string;
+  cliSubtitle?: string;
+  cliExample?: string;
+  cliNote?: string;
+  modelsTitle?: string;
+  modelsNote?: string;
+  models?: { file: string; role: string }[];
 };
 
 export async function getStaticPaths() {
@@ -42,6 +55,8 @@ const featureIcons = ['ai', 'shield', 'layers', 'spark', 'compass', 'check'];
 <MyLayout
   title={`${app.name} — Mac App | FEK.IO`}
   description={app.description}
+  image={app.ogImage ? url(app.ogImage) : url(`/og/${app.slug}.png`)}
+  imageAlt={`${app.name} — ${app.tagline}`}
   showBanner={false}
   fullWidthMain={true}
 >
@@ -118,11 +133,9 @@ const featureIcons = ['ai', 'shield', 'layers', 'spark', 'compass', 'check'];
         <div class="page-section-header" data-reveal>
           <div class="page-section-header-main">
             <p class="page-eyebrow"><HomeIcon name="spark" /> Features</p>
-            <h2 id="app-features-heading" class="page-section-title">Art direction without the round trip</h2>
+            <h2 id="app-features-heading" class="page-section-title">{app.featuresTitle || 'Features'}</h2>
           </div>
-          <p class="page-section-lead">
-            A native Mac window for the creative loop, with a command-line interface for everything else.
-          </p>
+          <p class="page-section-lead" set:html={app.featuresLead || ''} />
         </div>
         <div class="app-features">
           {app.features.map((feature, index) => (
@@ -141,11 +154,9 @@ const featureIcons = ['ai', 'shield', 'layers', 'spark', 'compass', 'check'];
         <div class="page-section-header" data-reveal>
           <div class="page-section-header-main">
             <p class="page-eyebrow"><HomeIcon name="compass" /> How it works</p>
-            <h2 id="app-steps-heading" class="page-section-title">From headline to PNG in three steps</h2>
+            <h2 id="app-steps-heading" class="page-section-title">{app.stepsTitle || 'How it works'}</h2>
           </div>
-          <p class="page-section-lead">
-            Unzip the release archive, double-click <strong>Blog Header.app</strong>, and start with an idea.
-          </p>
+          <p class="page-section-lead" set:html={app.stepsLead || ''} />
         </div>
         <div class="app-steps">
           {app.steps.map((step, index) => (
@@ -157,30 +168,33 @@ const featureIcons = ['ai', 'shield', 'layers', 'spark', 'compass', 'check'];
           ))}
         </div>
 
-        <div class="app-details-grid">
-          <div class="page-card app-shortcuts" data-reveal>
-            <h3><HomeIcon name="code" /> Keyboard shortcuts</h3>
-            <dl>
-              {app.shortcuts.map((shortcut) => (
-                <div class="app-shortcut-row">
-                  <dt><kbd>{shortcut.keys}</kbd></dt>
-                  <dd>{shortcut.action}</dd>
+        {(app.shortcuts?.length || app.cliExample) && (
+          <div class="app-details-grid">
+            {app.shortcuts && app.shortcuts.length > 0 && (
+              <div class="page-card app-shortcuts" data-reveal>
+                <h3><HomeIcon name="code" /> Keyboard shortcuts</h3>
+                <dl>
+                  {app.shortcuts.map((shortcut) => (
+                    <div class="app-shortcut-row">
+                      <dt><kbd>{shortcut.keys}</kbd></dt>
+                      <dd>{shortcut.action}</dd>
+                    </div>
+                  ))}
+                </dl>
+              </div>
+            )}
+            {app.cliExample && (
+              <div class="app-code-card" data-reveal style="--reveal-delay: 100ms">
+                <div class="app-code-head">
+                  <span><HomeIcon name="code" /> {app.cliTitle || 'From the terminal'}</span>
+                  <span class="app-code-subtitle">{app.cliSubtitle || 'CLI example'}</span>
                 </div>
-              ))}
-            </dl>
+                <pre><code>{app.cliExample}</code></pre>
+                {app.cliNote && <p set:html={app.cliNote} />}
+              </div>
+            )}
           </div>
-          <div class="app-code-card" data-reveal style="--reveal-delay: 100ms">
-            <div class="app-code-head">
-              <span><HomeIcon name="code" /> From the terminal</span>
-              <span class="app-code-subtitle">CLI example</span>
-            </div>
-            <pre><code>{app.cliExample}</code></pre>
-            <p>
-              Set <code>GGUF_HOME</code> to your model folder for CLI runs, or pass{' '}
-              <code>--models-dir</code> for a single run. Omit <code>--seed</code> for new artwork.
-            </p>
-          </div>
-        </div>
+        )}
       </div>
     </section>
 
@@ -188,13 +202,10 @@ const featureIcons = ['ai', 'shield', 'layers', 'spark', 'compass', 'check'];
       <div class="page-container">
         <div class="page-section-header" data-reveal>
           <div class="page-section-header-main">
-            <p class="page-eyebrow"><HomeIcon name="shield" /> Requirements &amp; models</p>
-            <h2 id="app-specs-heading" class="page-section-title">Everything stays local</h2>
+            <p class="page-eyebrow"><HomeIcon name="shield" /> {app.specsEyebrow || 'Requirements'}</p>
+            <h2 id="app-specs-heading" class="page-section-title">{app.specsTitle || 'At a glance'}</h2>
           </div>
-          <p class="page-section-lead">
-            Model weights are downloaded on demand from Hugging Face into a folder you choose. The app verifies
-            each file's size and SHA-256 checksum, then reuses it offline.
-          </p>
+          <p class="page-section-lead" set:html={app.specsLead || ''} />
         </div>
         <div class="app-specs-grid">
           <div class="page-card app-specs" data-reveal>
@@ -208,20 +219,20 @@ const featureIcons = ['ai', 'shield', 'layers', 'spark', 'compass', 'check'];
               ))}
             </dl>
           </div>
-          <div class="page-card app-models" data-reveal style="--reveal-delay: 90ms">
-            <h3>Model files</h3>
-            <ul>
-              {app.models.map((model) => (
-                <li>
-                  <code>{model.file}</code>
-                  <span>{model.role}</span>
-                </li>
-              ))}
-            </ul>
-            <p class="app-models-note">
-              Allow about 5.44 GB for all three files, or 2.50 GB for <code>--prompt-only</code>.
-            </p>
-          </div>
+          {app.models && app.models.length > 0 && (
+            <div class="page-card app-models" data-reveal style="--reveal-delay: 90ms">
+              <h3>{app.modelsTitle || 'Model files'}</h3>
+              <ul>
+                {app.models.map((model) => (
+                  <li>
+                    <code>{model.file}</code>
+                    <span>{model.role}</span>
+                  </li>
+                ))}
+              </ul>
+              {app.modelsNote && <p class="app-models-note" set:html={app.modelsNote} />}
+            </div>
+          )}
         </div>
 
         <div class="app-release-note page-card" data-reveal>

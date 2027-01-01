@@ -37,7 +37,14 @@ export async function getStaticPaths() {
 
 const { product } = Astro.props;
 ---
-<MyLayout title={product.name} showBanner={false} fullWidthMain={true}>
+<MyLayout
+  title={`${product.name} — iOS App | FEK.IO`}
+  description={product.description}
+  image={url(`/og/${product.name.toLocaleLowerCase()}.png`)}
+  imageAlt={`${product.name} — FEK.IO iOS app`}
+  showBanner={false}
+  fullWidthMain={true}
+>
   <div class="page-shell">
     <section class="page-hero">
       <div class="page-hero-grid" aria-hidden="true"></div>

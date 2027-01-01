@@ -53,6 +53,15 @@ paths in the entry's `screens` array and link to the full-size image on click.
 For a one-off hand-written page, add a static `.astro` file under
 `src/pages/apps/` using the same `inner-page.css` design system.
 
+### Social preview images
+
+`npm run og` (`scripts/build-og-images.mjs`) generates 1200×630 PNG cards in
+`public/og/<slug>.png` from the app/product data and icons; `npm run build`
+runs it automatically. Every product page and `/products` passes its card to
+`MyLayout`, which emits `og:image`, `og:image:alt`, dimensions and `twitter:image`
+for LinkedIn, Facebook, X and Bluesky. A Mac app entry can set an optional
+`ogImage` path to override its generated card.
+
 ## Cookie consent
 
 Google Analytics loads only in production with `GA_ID` set and a valid, explicit
